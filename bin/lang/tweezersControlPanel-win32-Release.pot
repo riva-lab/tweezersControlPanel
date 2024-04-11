@@ -1,0 +1,1359 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8"
+
+#: appabout.about_bit
+#, object-pascal-format
+msgid "%s-bit"
+msgstr ""
+
+#: appabout.about_build
+#, object-pascal-format
+msgid "build #%d, %s"
+msgstr ""
+
+#: appabout.about_version
+#, object-pascal-format
+msgid "version %s"
+msgstr ""
+
+#: apptuner.at_theme_allowdark
+msgid "System"
+msgstr ""
+
+#: apptuner.at_theme_dark
+msgid "Dark"
+msgstr ""
+
+#: apptuner.at_theme_light
+msgid "Light"
+msgstr ""
+
+#: i18n.keymap_01
+msgid "Operating mode"
+msgstr ""
+
+#: i18n.keymap_02
+msgid "Generator parameter set"
+msgstr ""
+
+#: i18n.keymap_03
+msgid "Values"
+msgstr ""
+
+#: i18n.keymap_04
+msgid "font size"
+msgstr ""
+
+#: i18n.keymap_05
+msgctxt "i18n.keymap_05"
+msgid "Settings"
+msgstr ""
+
+#: i18n.keymap_06
+msgid "Relative"
+msgstr ""
+
+#: i18n.keymap_07
+msgid "Reset counter"
+msgstr ""
+
+#: i18n.keymap_08
+msgid "On top"
+msgstr ""
+
+#: i18n.keymap_09
+msgctxt "i18n.keymap_09"
+msgid "Connection"
+msgstr ""
+
+#: i18n.keymap_10
+msgid "Disconnect"
+msgstr ""
+
+#: i18n.keymap_11
+msgctxt "i18n.keymap_11"
+msgid "About"
+msgstr ""
+
+#: i18n.keymap_12
+msgctxt "i18n.keymap_12"
+msgid "Hold"
+msgstr ""
+
+#: i18n.keymap_13
+msgctxt "i18n.keymap_13"
+msgid "Logging"
+msgstr ""
+
+#: i18n.keymap_14
+msgid "RLC table row"
+msgstr ""
+
+#: i18n.keymap_15
+msgid "select"
+msgstr ""
+
+#: i18n.keymap_16
+msgctxt "i18n.keymap_16"
+msgid "Grouped switches on page control"
+msgstr ""
+
+#: i18n.keymap_17
+msgctxt "i18n.keymap_17"
+msgid "First switch on page"
+msgstr ""
+
+#: i18n.keymap_18
+msgctxt "i18n.keymap_18"
+msgid "control"
+msgstr ""
+
+#: i18n.keymap_19
+msgid "Show this"
+msgstr ""
+
+#: i18n.keymap_20
+msgid "keymap"
+msgstr ""
+
+#: i18n.keymap_21
+msgctxt "i18n.keymap_21"
+msgid "Exit"
+msgstr ""
+
+#: i18n.loc_unit_b1
+msgid "bps"
+msgstr ""
+
+#: i18n.loc_unit_c1
+msgid "pF"
+msgstr ""
+
+#: i18n.loc_unit_c2
+msgid "nF"
+msgstr ""
+
+#: i18n.loc_unit_c3
+msgid "uF"
+msgstr ""
+
+#: i18n.loc_unit_c4
+msgid "mF"
+msgstr ""
+
+#: i18n.loc_unit_c5
+msgid " F"
+msgstr ""
+
+#: i18n.loc_unit_d1
+msgid "%"
+msgstr ""
+
+#: i18n.loc_unit_f1
+msgid "kHz"
+msgstr ""
+
+#: i18n.loc_unit_f2
+msgid "MHz"
+msgstr ""
+
+#: i18n.loc_unit_f3
+msgid " Hz"
+msgstr ""
+
+#: i18n.loc_unit_l1
+msgid "nH"
+msgstr ""
+
+#: i18n.loc_unit_l2
+msgid "uH"
+msgstr ""
+
+#: i18n.loc_unit_l3
+msgid "mH"
+msgstr ""
+
+#: i18n.loc_unit_l4
+msgid "kH"
+msgstr ""
+
+#: i18n.loc_unit_l5
+msgid " H"
+msgstr ""
+
+#: i18n.loc_unit_r1
+msgid "mΩ"
+msgstr ""
+
+#: i18n.loc_unit_r2
+msgid "kΩ"
+msgstr ""
+
+#: i18n.loc_unit_r3
+msgid "MΩ"
+msgstr ""
+
+#: i18n.loc_unit_r4
+msgid "GΩ"
+msgstr ""
+
+#: i18n.loc_unit_r5
+msgid " Ω"
+msgstr ""
+
+#: i18n.loc_unit_t1
+msgid "ns"
+msgstr ""
+
+#: i18n.loc_unit_t2
+msgid "us"
+msgstr ""
+
+#: i18n.loc_unit_t3
+msgid "ms"
+msgstr ""
+
+#: i18n.loc_unit_t4
+msgid " s"
+msgstr ""
+
+#: i18n.loc_unit_v1
+msgid "mV"
+msgstr ""
+
+#: i18n.loc_unit_v2
+msgid " V"
+msgstr ""
+
+#: i18n.txt_autoscan
+msgid "Auto search"
+msgstr ""
+
+#: i18n.txt_cal_0
+msgid "Open tweezers tips while holding it in position in which measurements will normally be taken."
+msgstr ""
+
+#: i18n.txt_cal_1
+msgid "Securely close tweezer tips and hold it stationary."
+msgstr ""
+
+#: i18n.txt_cal_2
+msgid "Securely connect 150 Ohm reference resistor for ranges 1 && 2 to tweezers tips."
+msgstr ""
+
+#: i18n.txt_cal_3
+msgid "Securely connect 20 kOhm reference resistor for range 3 to tweezers tips."
+msgstr ""
+
+#: i18n.txt_cal_5
+msgid "RLC-meter calibration complete. You can close this window."
+msgstr ""
+
+#: i18n.txt_cal_6
+msgid "Something went wrong. Please try calibration again."
+msgstr ""
+
+#: i18n.txt_copied
+#, object-pascal-format
+msgid "Value \"%s\" has been copied to clipboard."
+msgstr ""
+
+#: i18n.txt_decimal_1
+msgctxt "i18n.txt_decimal_1"
+msgid "Dot"
+msgstr ""
+
+#: i18n.txt_decimal_2
+msgctxt "i18n.txt_decimal_2"
+msgid "Comma"
+msgstr ""
+
+#: i18n.txt_eq_par
+msgid "Parallel"
+msgstr ""
+
+#: i18n.txt_eq_ser
+msgid "Serial"
+msgstr ""
+
+#: i18n.txt_gen_noi
+msgid "amplitude"
+msgstr ""
+
+#: i18n.txt_gen_pwm
+msgctxt "i18n.txt_gen_pwm"
+msgid "duty cycle"
+msgstr ""
+
+#: i18n.txt_gen_ser
+msgid "serial, 8-N-1, baudrate"
+msgstr ""
+
+#: i18n.txt_gen_sin
+msgctxt "i18n.txt_gen_sin"
+msgid "frequency"
+msgstr ""
+
+#: i18n.txt_item_c
+msgctxt "i18n.txt_item_c"
+msgid "capacitance, C"
+msgstr ""
+
+#: i18n.txt_item_l
+msgid "inductance, L"
+msgstr ""
+
+#: i18n.txt_item_q
+msgctxt "i18n.txt_item_q"
+msgid "quality factor, Q"
+msgstr ""
+
+#: i18n.txt_item_tg
+msgid "loss tangent, tan"
+msgstr ""
+
+#: i18n.txt_log_add
+msgid "LOG +"
+msgstr ""
+
+#: i18n.txt_log_begin
+msgid "LOGGING STARTED"
+msgstr ""
+
+#: i18n.txt_log_doing
+#, object-pascal-format
+msgid "Logging: %s"
+msgstr ""
+
+#: i18n.txt_log_end
+msgid "LOGGING FINISHED"
+msgstr ""
+
+#: i18n.txt_rst_caption
+msgctxt "i18n.txt_rst_caption"
+msgid "Confirm settings reset"
+msgstr ""
+
+#: i18n.txt_rst_message
+msgid ""
+"App will be closed and current settings will be reverted to their defaults.\n"
+"Do you really want to reset it?"
+msgstr ""
+
+#: i18n.txt_status_of
+msgid "offline"
+msgstr ""
+
+#: i18n.txt_status_on
+msgctxt "i18n.txt_status_on"
+msgid "online"
+msgstr ""
+
+#: i18n.txt_status_sc
+msgid "searching..."
+msgstr ""
+
+#: i18n.txt_thousand_1
+msgctxt "i18n.txt_thousand_1"
+msgid "Original"
+msgstr ""
+
+#: i18n.txt_thousand_2
+msgid "None"
+msgstr ""
+
+#: i18n.txt_thousand_3
+msgctxt "i18n.txt_thousand_3"
+msgid "Comma"
+msgstr ""
+
+#: i18n.txt_thousand_4
+msgctxt "i18n.txt_thousand_4"
+msgid "Dot"
+msgstr ""
+
+#: i18n.txt_thousand_5
+msgid "Space"
+msgstr ""
+
+#: i18n.txt_unitspref_1
+msgctxt "i18n.txt_unitspref_1"
+msgid "Original"
+msgstr ""
+
+#: i18n.txt_unitspref_2
+msgctxt "i18n.txt_unitspref_2"
+msgid "International"
+msgstr ""
+
+#: i18n.txt_unitspref_3
+msgid "Cyrillic"
+msgstr ""
+
+#: i18n.txt_unitspref_4
+msgid "Localized"
+msgstr ""
+
+#: i18n.txt_val_active
+msgid "active"
+msgstr ""
+
+#: i18n.txt_val_hold
+msgid "HOLDED"
+msgstr ""
+
+#: i18n.txt_wincal_exit
+msgctxt "i18n.txt_wincal_exit"
+msgid "Exit"
+msgstr ""
+
+#: i18n.txt_wincal_go
+msgctxt "i18n.txt_wincal_go"
+msgid "Continue"
+msgstr ""
+
+#: i18n.txt_wincal_os
+msgid "RLC \"Open-Short\" Calibration"
+msgstr ""
+
+#: i18n.txt_wincal_osl
+msgid "RLC \"Open-Short-Load\" Calibration"
+msgstr ""
+
+#: tfmcalibration.lbwait.caption
+msgid "Wait a bit..."
+msgstr ""
+
+#: tfmconfirm.bbcancel.caption
+msgid "Cancel"
+msgstr ""
+
+#: tfmconfirm.bbno.caption
+msgid "No"
+msgstr ""
+
+#: tfmconfirm.bbyes.caption
+msgid "Yes"
+msgstr ""
+
+#: tfmmain.acabout.caption
+msgctxt "tfmmain.acabout.caption"
+msgid "About"
+msgstr ""
+
+#: tfmmain.acabout.hint
+msgid "About this application"
+msgstr ""
+
+#: tfmmain.acallowdrag.caption
+msgid "Allow drag by mouse"
+msgstr ""
+
+#: tfmmain.acbandauto.caption
+msgctxt "tfmmain.acbandauto.caption"
+msgid "AUTO"
+msgstr ""
+
+#: tfmmain.acborderless.caption
+msgid "Borderless window"
+msgstr ""
+
+#: tfmmain.accalibrate.caption
+msgid "Device debug && calibration"
+msgstr ""
+
+#: tfmmain.accalos.caption
+msgid "OPEN-SHORT"
+msgstr ""
+
+#: tfmmain.accalosl.caption
+msgid "OPEN-SHORT-LOAD"
+msgstr ""
+
+#: tfmmain.accalrhigh.caption
+msgctxt "tfmmain.accalrhigh.caption"
+msgid "SET"
+msgstr ""
+
+#: tfmmain.accalrlow.caption
+msgctxt "tfmmain.accalrlow.caption"
+msgid "SET"
+msgstr ""
+
+#: tfmmain.accaluhigh.caption
+msgctxt "tfmmain.accaluhigh.caption"
+msgid "SET"
+msgstr ""
+
+#: tfmmain.accalulow.caption
+msgctxt "tfmmain.accalulow.caption"
+msgid "SET"
+msgstr ""
+
+#: tfmmain.accalxtal.caption
+msgctxt "tfmmain.accalxtal.caption"
+msgid "SET"
+msgstr ""
+
+#: tfmmain.acconnect.caption
+msgctxt "tfmmain.acconnect.caption"
+msgid "Connection"
+msgstr ""
+
+#: tfmmain.acconnect.hint
+msgid "Go to connection page"
+msgstr ""
+
+#: tfmmain.acdiodebias26v.caption
+msgid "+26 V"
+msgstr ""
+
+#: tfmmain.acdiodebias26v.hint
+msgid "Apply 26V voltage limit"
+msgstr ""
+
+#: tfmmain.acdiodebias6v.caption
+msgid "+6 V"
+msgstr ""
+
+#: tfmmain.acdiodebias6v.hint
+msgid "Apply 6V voltage limit"
+msgstr ""
+
+#: tfmmain.acdiodebiasoff.caption
+msgctxt "tfmmain.acdiodebiasoff.caption"
+msgid "0 V"
+msgstr ""
+
+#: tfmmain.acdiodebiasoff.hint
+msgid "Do not apply voltage"
+msgstr ""
+
+#: tfmmain.aceqauto.caption
+msgctxt "tfmmain.aceqauto.caption"
+msgid "AUTO"
+msgstr ""
+
+#: tfmmain.aceqauto.hint
+msgid "Set automatic selection of equivalent circuit"
+msgstr ""
+
+#: tfmmain.aceqpar.caption
+msgid "PARALLEL"
+msgstr ""
+
+#: tfmmain.aceqpar.hint
+msgid "Set parallel equivalent circuit"
+msgstr ""
+
+#: tfmmain.aceqser.caption
+msgid "SERIAL"
+msgstr ""
+
+#: tfmmain.aceqser.hint
+msgid "Set serial equivalent circuit"
+msgstr ""
+
+#: tfmmain.acgendec.caption
+msgid "-1 step"
+msgstr ""
+
+#: tfmmain.acgendec.hint
+msgid "Decrease the parameter by 1 step"
+msgstr ""
+
+#: tfmmain.acgendec10.caption
+msgctxt "tfmmain.acgendec10.caption"
+msgid "-10 steps"
+msgstr ""
+
+#: tfmmain.acgendec10.hint
+msgid "Decrease the parameter by 10 steps"
+msgstr ""
+
+#: tfmmain.acgeninc.caption
+msgid "+1 step"
+msgstr ""
+
+#: tfmmain.acgeninc.hint
+msgid "Increase the parameter by 1 step"
+msgstr ""
+
+#: tfmmain.acgeninc10.caption
+msgctxt "tfmmain.acgeninc10.caption"
+msgid "+10 steps"
+msgstr ""
+
+#: tfmmain.acgeninc10.hint
+msgid "Increase the parameter by 10 steps"
+msgstr ""
+
+#: tfmmain.acgennoise.caption
+msgctxt "tfmmain.acgennoise.caption"
+msgid "ON"
+msgstr ""
+
+#: tfmmain.acgennoise.hint
+msgid "Generate white noise"
+msgstr ""
+
+#: tfmmain.acgenpwm2k.caption
+msgid "2 kHz"
+msgstr ""
+
+#: tfmmain.acgenpwm2k.hint
+msgid "Generate 2 kHz PWM signal"
+msgstr ""
+
+#: tfmmain.acgenpwm50.caption
+msgid "50 Hz"
+msgstr ""
+
+#: tfmmain.acgenpwm50.hint
+msgid "Generate 50 Hz PWM signal"
+msgstr ""
+
+#: tfmmain.acgenpwm50k.caption
+msgid "50 kHz"
+msgstr ""
+
+#: tfmmain.acgenpwm50k.hint
+msgid "Generate 50 kHz PWM signal"
+msgstr ""
+
+#: tfmmain.acgenserial.caption
+msgctxt "tfmmain.acgenserial.caption"
+msgid "ON"
+msgstr ""
+
+#: tfmmain.acgenserial.hint
+msgid "Generate UART sample packet \"Rlc + \\n\\r\""
+msgstr ""
+
+#: tfmmain.acgensine30.caption
+msgid "30 mV"
+msgstr ""
+
+#: tfmmain.acgensine30.hint
+msgid "Generate sine wave with amplitude of 30 mV"
+msgstr ""
+
+#: tfmmain.acgensine300.caption
+msgid "300 mV"
+msgstr ""
+
+#: tfmmain.acgensine300.hint
+msgid "Generate sine wave with amplitude of 300 mV"
+msgstr ""
+
+#: tfmmain.acgensine3000.caption
+msgid "3 V"
+msgstr ""
+
+#: tfmmain.acgensine3000.hint
+msgid "Generate sine wave with amplitude of 3 V"
+msgstr ""
+
+#: tfmmain.achelp.caption
+msgid "Help"
+msgstr ""
+
+#: tfmmain.achold.caption
+msgctxt "tfmmain.achold.caption"
+msgid "Hold"
+msgstr ""
+
+#: tfmmain.achold.hint
+msgid "Freeze current values"
+msgstr ""
+
+#: tfmmain.ackeymap.caption
+msgctxt "tfmmain.ackeymap.caption"
+msgid "Shortcuts map"
+msgstr ""
+
+#: tfmmain.aclogopen.caption
+msgctxt "tfmmain.aclogopen.caption"
+msgid "Open log file (if it exists)"
+msgstr ""
+
+#: tfmmain.aclogwrite.caption
+msgid "Write to log"
+msgstr ""
+
+#: tfmmain.acmf10k.caption
+msgid "10k"
+msgstr ""
+
+#: tfmmain.acmf10k.hint
+msgid "Measure permanently on 10 kHz"
+msgstr ""
+
+#: tfmmain.acmf160k.caption
+msgid "160k"
+msgstr ""
+
+#: tfmmain.acmf160k.hint
+msgid "Measure permanently on 160 kHz"
+msgstr ""
+
+#: tfmmain.acmf1k.caption
+msgid "1k"
+msgstr ""
+
+#: tfmmain.acmf1k.hint
+msgid "Measure permanently on 1 kHz"
+msgstr ""
+
+#: tfmmain.acmf95.caption
+msgid "95"
+msgstr ""
+
+#: tfmmain.acmf95.hint
+msgid "Measure permanently on 95 Hz"
+msgstr ""
+
+#: tfmmain.acmf95k.caption
+msgid "95k"
+msgstr ""
+
+#: tfmmain.acmf95k.hint
+msgid "Measure permanently on 95 kHz"
+msgstr ""
+
+#: tfmmain.acmfauto.caption
+msgctxt "tfmmain.acmfauto.caption"
+msgid "AUTO"
+msgstr ""
+
+#: tfmmain.acmfauto.hint
+msgid "Measure by cycling through all frequencies"
+msgstr ""
+
+#: tfmmain.acmodediode.caption
+msgid "Semiconductor tester mode"
+msgstr ""
+
+#: tfmmain.acmodediode.hint
+msgctxt "tfmmain.acmodediode.hint"
+msgid "Semiconductor tester"
+msgstr ""
+
+#: tfmmain.acmodegenerator.caption
+msgid "Generator mode"
+msgstr ""
+
+#: tfmmain.acmodegenerator.hint
+msgctxt "tfmmain.acmodegenerator.hint"
+msgid "Simple functional generator"
+msgstr ""
+
+#: tfmmain.acmoderlc.caption
+msgid "RLC-meter mode"
+msgstr ""
+
+#: tfmmain.acmoderlc.hint
+msgid "Measure R, L, C"
+msgstr ""
+
+#: tfmmain.acmodevoltmeter.caption
+msgid "Voltmeter mode"
+msgstr ""
+
+#: tfmmain.acmodevoltmeter.hint
+msgid "Voltmeter and frequency meter"
+msgstr ""
+
+#: tfmmain.acontop.caption
+msgid "Show on top"
+msgstr ""
+
+#: tfmmain.acontop.hint
+msgid "Show window on top of others"
+msgstr ""
+
+#: tfmmain.acquit.caption
+msgid "Quit"
+msgstr ""
+
+#: tfmmain.acquit.hint
+msgid "Quit the application"
+msgstr ""
+
+#: tfmmain.acrelative.caption
+msgid "RELATIVE MODE"
+msgstr ""
+
+#: tfmmain.acrelative.hint
+msgid "Set relative measurement mode"
+msgstr ""
+
+#: tfmmain.acresetcounter.caption
+msgid "RESET COUNTER"
+msgstr ""
+
+#: tfmmain.acresetcounter.hint
+msgid "Reset pulse counter"
+msgstr ""
+
+#: tfmmain.acsettings.caption
+msgctxt "tfmmain.acsettings.caption"
+msgid "Settings"
+msgstr ""
+
+#: tfmmain.acsettings.hint
+msgid "Go to settings page"
+msgstr ""
+
+#: tfmmain.acsettingsreset.caption
+msgctxt "tfmmain.acsettingsreset.caption"
+msgid "Settings reset"
+msgstr ""
+
+#: tfmmain.acstop.caption
+msgid "DISCONNECT (Esc)"
+msgstr ""
+
+#: tfmmain.acstop.hint
+msgid ""
+"Disconnect from current port\n"
+"Stop automatic port searching"
+msgstr ""
+
+#: tfmmain.aczoomin.caption
+msgid "Zoom in"
+msgstr ""
+
+#: tfmmain.aczoomin.hint
+msgid "Increase values font size"
+msgstr ""
+
+#: tfmmain.aczoomout.caption
+msgid "Zoom out"
+msgstr ""
+
+#: tfmmain.aczoomout.hint
+msgid "Decrease values font size"
+msgstr ""
+
+#: tfmmain.cbcalautoclose.caption
+msgid "Close calibration window automatically"
+msgstr ""
+
+#: tfmmain.cbcalautoclose.hint
+msgid ""
+"If checked then RLC calibration window will be automatically closed\n"
+"after successful finish of calibration procedure"
+msgstr ""
+
+#: tfmmain.cbcalread.caption
+msgid "Read device calibration info after successful connection"
+msgstr ""
+
+#: tfmmain.cbcalrlc.caption
+msgid "Enable debug && calibration tools"
+msgstr ""
+
+#: tfmmain.cbcalu26out.caption
+msgid "26 V out"
+msgstr ""
+
+#: tfmmain.cbcalu26out.hint
+msgid ""
+"This check box enables the output of voltage of 26 V\n"
+"at constant current of 1 mA. This can be used to calibrate\n"
+"against reference voltmeter (using potentiometer if necessary)"
+msgstr ""
+
+#: tfmmain.cbcaluf.caption
+msgid "Enable calibration tools"
+msgstr ""
+
+#: tfmmain.cbdecimal.text
+msgctxt "tfmmain.cbdecimal.text"
+msgid "Dot"
+msgstr ""
+
+#: tfmmain.cbhintshow.caption
+msgid "Show copying popup hints"
+msgstr ""
+
+#: tfmmain.cbhintshow.hint
+msgid "Show popup hints when value was copied to clipboard"
+msgstr ""
+
+#: tfmmain.cbholdonspace.caption
+msgid "Hold by Spacebar click"
+msgstr ""
+
+#: tfmmain.cbholdonspace.hint
+msgid ""
+"Freeze current values when spacebar pressed\n"
+"Press spacebar again to continue"
+msgstr ""
+
+#: tfmmain.cblogcontinuous.caption
+msgid "Continuous log writing"
+msgstr ""
+
+#: tfmmain.cblogcontinuous.hint
+msgid ""
+"If checked then Enter click starts log writing with timeout or finishes it.\n"
+"Otherwise each Enter click logs only one current record"
+msgstr ""
+
+#: tfmmain.cblogenable.caption
+msgid "Log by Enter click"
+msgstr ""
+
+#: tfmmain.cbmodego.caption
+msgid "Go to current mode after successful connection"
+msgstr ""
+
+#: tfmmain.cbmodego.hint
+msgid "RLC-meter mode is default at startup"
+msgstr ""
+
+#: tfmmain.cbsticky.caption
+msgid "\"Sticky\" window"
+msgstr ""
+
+#: tfmmain.cbsticky.hint
+msgid "If checked then window will \"stick\" to edges of desktop"
+msgstr ""
+
+#: tfmmain.cbtableshow.caption
+msgctxt "tfmmain.cbtableshow.caption"
+msgid "Always show RLC table"
+msgstr ""
+
+#: tfmmain.cbtableshow.hint
+msgctxt "tfmmain.cbtableshow.hint"
+msgid "Show RLC table when specific measuring frequency is set"
+msgstr ""
+
+#: tfmmain.cbtooltips.caption
+msgid "Show page tooltips"
+msgstr ""
+
+#: tfmmain.cbtooltips.hint
+msgid "If checked then tooltips are shown at bottom of mode pages"
+msgstr ""
+
+#: tfmmain.cbunitssep.caption
+msgid "units from values"
+msgstr ""
+
+#: tfmmain.cbunitssep.hint
+msgid "Show space between value and its unit"
+msgstr ""
+
+#: tfmmain.dlgfilelog.buttonhint
+msgid "Set log file"
+msgstr ""
+
+#: tfmmain.edcalulow.text
+msgctxt "tfmmain.edcalulow.text"
+msgid "0 V"
+msgstr ""
+
+#: tfmmain.gbcalrhigh.caption
+msgid "High Band Resistor"
+msgstr ""
+
+#: tfmmain.gbcalrlow.caption
+msgid "Low Band Resistor"
+msgstr ""
+
+#: tfmmain.gbcaltoolsrlc.caption
+msgctxt "tfmmain.gbcaltoolsrlc.caption"
+msgid "RLC-meter"
+msgstr ""
+
+#: tfmmain.gbcaltoolsuf.caption
+msgid "Voltmeter && frequency meter"
+msgstr ""
+
+#: tfmmain.gbcaluhigh.caption
+msgid "Voltmeter high point"
+msgstr ""
+
+#: tfmmain.gbcalulow.caption
+msgid "Voltmeter zero point"
+msgstr ""
+
+#: tfmmain.gbcalxtal.caption
+msgid "Xtal frequency"
+msgstr ""
+
+#: tfmmain.imgeq.hint
+msgctxt "tfmmain.imgeq.hint"
+msgid "Equivalent circuit"
+msgstr ""
+
+#: tfmmain.lbcalbandget.caption
+msgid "Gotten meas. band/U/I:"
+msgstr ""
+
+#: tfmmain.lbcalbandset.caption
+msgid "Set measuring band:"
+msgstr ""
+
+#: tfmmain.lbcalibration.caption
+msgid "Device debug && calibration (Ctrl+Alt+A)"
+msgstr ""
+
+#: tfmmain.lbcalnotice.caption
+msgid ""
+"Warning. YOU CANNOT UNDO CALIBRATION ACTIONS AND CANNOT RESTORE DEFAULT VALUES!\n"
+"Notice that all checkboxes set on this page have effect only in current work session.\n"
+"They will be reset to unchecked state on application next startup."
+msgstr ""
+
+#: tfmmain.lbcalrcaption.caption
+msgid "RLC calibrating resistors"
+msgstr ""
+
+#: tfmmain.lbcalrhigh.caption
+msgid "Band 3 calibrating resistor value, should be in range of 18–22 kΩ"
+msgstr ""
+
+#: tfmmain.lbcalrlcdo.caption
+msgid "RLC-meter calibration:"
+msgstr ""
+
+#: tfmmain.lbcalrlow.caption
+msgid "Band 1 && 2 calibrating resistor value, should be in range of 130–170 Ω"
+msgstr ""
+
+#: tfmmain.lbcaltoolscaption.caption
+msgid "Debug && calibration tools"
+msgstr ""
+
+#: tfmmain.lbcaltoolsrlc.caption
+msgid ""
+"If checked then debug && calibration tools will be shown on RLC page.\n"
+"Warning. Make sure you have set RLC calibrating resistors before starting Open-Short-Load calibration procedure."
+msgstr ""
+
+#: tfmmain.lbcaltoolsuf.caption
+msgid "If checked then calibration tools will be shown on Voltmeter page."
+msgstr ""
+
+#: tfmmain.lbcaluhigh.caption
+msgid ""
+"1. Apply external voltage specified above in range of 5–27 V to tweezers tips.\n"
+"2. Wait a few seconds.\n"
+"3. Press button below."
+msgstr ""
+
+#: tfmmain.lbcalulow.caption
+msgid ""
+"1. Short tweezers tips.\n"
+"2. Wait a few seconds.\n"
+"3. Press button below."
+msgstr ""
+
+#: tfmmain.lbcalxtal.caption
+msgid "Set reference Xtal true frequency in 7990–8010 kHz range"
+msgstr ""
+
+#: tfmmain.lbdecimal.caption
+msgid "Integer / fraction"
+msgstr ""
+
+#: tfmmain.lbdiode.caption
+msgctxt "tfmmain.lbdiode.caption"
+msgid "Semiconductor tester"
+msgstr ""
+
+#: tfmmain.lbfonts.caption
+msgid "Values font"
+msgstr ""
+
+#: tfmmain.lbfrequency.caption
+msgctxt "tfmmain.lbfrequency.caption"
+msgid "Frequency meter"
+msgstr ""
+
+#: tfmmain.lbgendec.caption
+msgid "decrease"
+msgstr ""
+
+#: tfmmain.lbgendec10.caption
+msgctxt "tfmmain.lbgendec10.caption"
+msgid "-10 steps"
+msgstr ""
+
+#: tfmmain.lbgenerator.caption
+msgctxt "tfmmain.lbgenerator.caption"
+msgid "Simple functional generator"
+msgstr ""
+
+#: tfmmain.lbgeninc.caption
+msgid "increase"
+msgstr ""
+
+#: tfmmain.lbgeninc10.caption
+msgctxt "tfmmain.lbgeninc10.caption"
+msgid "+10 steps"
+msgstr ""
+
+#: tfmmain.lbhintd.caption
+msgid ""
+"Set preferred offset voltage limit to correctly test sc device\n"
+"Press Space to freeze current values. Shortcuts [ A-S-D ]\n"
+"Click on the value to copy it to clipboard"
+msgstr ""
+
+#: tfmmain.lbhintg.caption
+msgid ""
+"Select generator mode and set variable parameter by +/- buttons\n"
+"Press Space to freeze current values. Shortcuts [ A-S-D-F-G-H-J-K | M-<->-? ]\n"
+"Click on the value to copy it to clipboard"
+msgstr ""
+
+#: tfmmain.lbhintport.caption
+msgid ""
+"Select port to which your hardware connected\n"
+"Use Auto search for automatic port detection"
+msgstr ""
+
+#: tfmmain.lbhintr.caption
+msgid ""
+"Press Space to freeze current values. Shortcuts [ A-S-D-F-G-H | J-K-L | R ]\n"
+"Big numbers are displaying data from the selected row\n"
+"Click on the value to copy it to clipboard"
+msgstr ""
+
+#: tfmmain.lbhintv.caption
+msgid ""
+"Click Reset button [ R ] to clear pulse counter\n"
+"Press Space to freeze current values\n"
+"Click on the value to copy it to clipboard"
+msgstr ""
+
+#: tfmmain.lbkeymap.caption
+msgid "Shortcuts map (F12)"
+msgstr ""
+
+#: tfmmain.lbkeymap.hint
+msgid "Show map of shortcuts"
+msgstr ""
+
+#: tfmmain.lbkeymapcaption.caption
+msgctxt "tfmmain.lbkeymapcaption.caption"
+msgid "Shortcuts map"
+msgstr ""
+
+#: tfmmain.lblabeld.caption
+msgctxt "tfmmain.lblabeld.caption"
+msgid "duty cycle"
+msgstr ""
+
+#: tfmmain.lblabeleq.caption
+msgid "equivalent circuit"
+msgstr ""
+
+#: tfmmain.lblabelf.caption
+msgctxt "tfmmain.lblabelf.caption"
+msgid "frequency"
+msgstr ""
+
+#: tfmmain.lblabelmf.caption
+msgid "measuring frequency"
+msgstr ""
+
+#: tfmmain.lblabeln.caption
+msgid "pulse counter"
+msgstr ""
+
+#: tfmmain.lblabelr.caption
+msgid "active resistance, R"
+msgstr ""
+
+#: tfmmain.lblabelrs.caption
+msgid "reset"
+msgstr ""
+
+#: tfmmain.lblabelt.caption
+msgid "period"
+msgstr ""
+
+#: tfmmain.lblabelvavg.caption
+msgid "average"
+msgstr ""
+
+#: tfmmain.lblabelvd.caption
+msgid "junction voltage drop"
+msgstr ""
+
+#: tfmmain.lblabelvpp.caption
+msgid "peak-to-peak"
+msgstr ""
+
+#: tfmmain.lblabelvrms.caption
+msgid "RMS"
+msgstr ""
+
+#: tfmmain.lblabelz.caption
+msgid "full impedance, Z"
+msgstr ""
+
+#: tfmmain.lblanguage.caption
+msgid "Language"
+msgstr ""
+
+#: tfmmain.lblinkandr.caption
+msgid "Android app"
+msgstr ""
+
+#: tfmmain.lblinkdev.caption
+msgid "hardware"
+msgstr ""
+
+#: tfmmain.lblinkdriver.caption
+msgid "CH341 driver"
+msgstr ""
+
+#: tfmmain.lblinkhelp.caption
+msgid "help"
+msgstr ""
+
+#: tfmmain.lblinklic.caption
+msgid "license"
+msgstr ""
+
+#: tfmmain.lblinkpage.caption
+msgid "homepage"
+msgstr ""
+
+#: tfmmain.lblinkreadme.caption
+msgid "readme"
+msgstr ""
+
+#: tfmmain.lblinkrep.caption
+msgid "repository"
+msgstr ""
+
+#: tfmmain.lblogtime.caption
+msgid "Logging timeout, mm:ss"
+msgstr ""
+
+#: tfmmain.lboffset.caption
+msgid "Constant current (+1 mA) voltage limit"
+msgstr ""
+
+#: tfmmain.lbresetsettings.caption
+msgid "Reset application settings"
+msgstr ""
+
+#: tfmmain.lbscale.caption
+msgid "Scale"
+msgstr ""
+
+#: tfmmain.lbseparation.caption
+msgid "Separation:"
+msgstr ""
+
+#: tfmmain.lbsettingstc1.caption
+msgid "Interface"
+msgstr ""
+
+#: tfmmain.lbsettingstc2.caption
+msgid "Miscellaneous"
+msgstr ""
+
+#: tfmmain.lbsettingstc3.caption
+msgid "Values && units"
+msgstr ""
+
+#: tfmmain.lbsettingstc4.caption
+msgctxt "tfmmain.lbsettingstc4.caption"
+msgid "Logging"
+msgstr ""
+
+#: tfmmain.lbswitchgl2.caption
+msgid "SINE"
+msgstr ""
+
+#: tfmmain.lbswitchgl5.caption
+msgid "PWM"
+msgstr ""
+
+#: tfmmain.lbswitchgl7.caption
+msgid "UART"
+msgstr ""
+
+#: tfmmain.lbswitchgl8.caption
+msgid "NOISE"
+msgstr ""
+
+#: tfmmain.lbtheme.caption
+msgid "Theme (Windows 1809+ only)"
+msgstr ""
+
+#: tfmmain.lbtheme.hint
+msgid "Theme will be applied on next app startup!"
+msgstr ""
+
+#: tfmmain.lbthousand.caption
+msgid "Thousands"
+msgstr ""
+
+#: tfmmain.lbunits.caption
+msgid "Units and prefixes"
+msgstr ""
+
+#: tfmmain.lbvaluegp.caption
+msgctxt "tfmmain.lbvaluegp.caption"
+msgid "frequency"
+msgstr ""
+
+#: tfmmain.lbvoltage.caption
+msgid "Voltage"
+msgstr ""
+
+#: tfmmain.lbwelcome.caption
+msgid ""
+"Welcome to BM8232 Tweezers Control Panel\n"
+"Connect your hardware to the computer via USB cable"
+msgstr ""
+
+#: tfmmain.pnoports.caption
+msgid "No ports detected"
+msgstr ""
+
+#: tfmmain.sgrlc.columns[0].title.caption
+msgctxt "tfmmain.sgrlc.columns[0].title.caption"
+msgid "Frequency"
+msgstr ""
+
+#: tfmmain.sgrlc.columns[1].title.caption
+msgid "   Circuit"
+msgstr ""
+
+#: tfmmain.sgrlc.columns[2].title.caption
+msgid "R"
+msgstr ""
+
+#: tfmmain.sgrlc.columns[3].title.caption
+msgid "C / L"
+msgstr ""
+
+#: tfmmain.sgrlc.columns[4].title.caption
+msgid "Behavior"
+msgstr ""
+
+#: tfmmain.sgrlc.columns[5].title.caption
+msgid "tan / Q"
+msgstr ""
+
+#: tfmmain.sgrlc.columns[6].title.caption
+msgid "Z"
+msgstr ""
+
+#: tfmmain.sgrlc.columns[7].title.caption
+msgid "Band:U:I"
+msgstr ""
+

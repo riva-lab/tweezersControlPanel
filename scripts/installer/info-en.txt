@@ -1,0 +1,37 @@
+﻿tweezersControlPanel
+====================
+
+Control panel for measuring tweezers model BM8232.
+
+Features:
+
+- full support for all functions of the BM8232 tweezers,
+- automatic search for tweezers connected to the host,
+- control of the tweezers' operating modes,
+- convenient display of measured values,
+- support for tweezers calibration,
+- Pause function — freezing of current values,
+- recording of measured values in a log file,
+- flexible customization of the interface appearance and functionality,
+- dark theme support,
+- interface localization support.
+
+Excerpt from the BM8232 tweezer specifications:
+
+1. Measure parameters R, L, C and several others of passive two-pole device.
+2. DC and AC voltmeter.
+3. Advanced frequency meter.
+4. Test of semiconductor devices.
+5. Simple functional signal generator.
+
+
+Responsibility
+--------------
+The application is provided for free use, without any warranty or technical support. You use the application at your own discretion and are solely responsible for the results of its functioning.
+
+
+See more at
+https://riva-lab.gitlab.io/en/apps/tweezersControlPanel/
+
+Project source code
+https://gitlab.com/riva-lab/tweezersControlPanel/

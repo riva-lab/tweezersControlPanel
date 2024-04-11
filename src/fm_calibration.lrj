@@ -1,0 +1,5 @@
+{"version":1,"strings":[
+{"hash":119992404,"name":"tfmcalibration.lbhint.caption","sourcebytes":[108,98,72,105,110,116],"value":"lbHint"},
+{"hash":185603950,"name":"tfmcalibration.lbwait.caption","sourcebytes":[87,97,105,116,32,97,32,98,105,116,46,46,46],"value":"Wait a bit..."},
+{"hash":106627349,"name":"tfmcalibration.btnok.caption","sourcebytes":[67,111,110,116,105,110,117,101],"value":"Continue"}
+]}

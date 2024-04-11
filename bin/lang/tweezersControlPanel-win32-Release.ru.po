@@ -1,0 +1,1408 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.4\n"
+
+#: appabout.about_bit
+#, object-pascal-format
+msgid "%s-bit"
+msgstr "%s-битная"
+
+#: appabout.about_build
+#, object-pascal-format
+msgid "build #%d, %s"
+msgstr "сборка #%d, %s"
+
+#: appabout.about_version
+#, object-pascal-format
+msgid "version %s"
+msgstr "версия %s"
+
+#: apptuner.at_theme_allowdark
+msgid "System"
+msgstr "Системная"
+
+#: apptuner.at_theme_dark
+msgid "Dark"
+msgstr "Темная"
+
+#: apptuner.at_theme_light
+msgid "Light"
+msgstr "Светлая"
+
+#: i18n.keymap_01
+msgid "Operating mode"
+msgstr "Режим работы"
+
+#: i18n.keymap_02
+msgid "Generator parameter set"
+msgstr "Уст. параметра генератора"
+
+#: i18n.keymap_03
+msgid "Values"
+msgstr "Разм. шриф-"
+
+#: i18n.keymap_04
+msgid "font size"
+msgstr "та значений"
+
+#: i18n.keymap_05
+msgctxt "i18n.keymap_05"
+msgid "Settings"
+msgstr "Настройки"
+
+#: i18n.keymap_06
+msgid "Relative"
+msgstr "Относит. изм."
+
+#: i18n.keymap_07
+msgid "Reset counter"
+msgstr "Сброс счетч."
+
+#: i18n.keymap_08
+msgid "On top"
+msgstr "Поверх всех окон"
+
+#: i18n.keymap_09
+msgctxt "i18n.keymap_09"
+msgid "Connection"
+msgstr "Соединение"
+
+#: i18n.keymap_10
+msgid "Disconnect"
+msgstr "Отключение"
+
+#: i18n.keymap_11
+msgctxt "i18n.keymap_11"
+msgid "About"
+msgstr "О приложении"
+
+#: i18n.keymap_12
+msgctxt "i18n.keymap_12"
+msgid "Hold"
+msgstr "Пауза"
+
+#: i18n.keymap_13
+msgctxt "i18n.keymap_13"
+msgid "Logging"
+msgstr "Журнал"
+
+#: i18n.keymap_14
+msgid "RLC table row"
+msgstr "Выбор строки"
+
+#: i18n.keymap_15
+msgid "select"
+msgstr "таблицы RLC"
+
+#: i18n.keymap_16
+msgctxt "i18n.keymap_16"
+msgid "Grouped switches on page control"
+msgstr "Управление сгруппированными переключателями"
+
+#: i18n.keymap_17
+msgctxt "i18n.keymap_17"
+msgid "First switch on page"
+msgstr "Упр. первым"
+
+#: i18n.keymap_18
+msgctxt "i18n.keymap_18"
+msgid "control"
+msgstr "перекл. на странице"
+
+#: i18n.keymap_19
+msgid "Show this"
+msgstr "Показать"
+
+#: i18n.keymap_20
+msgid "keymap"
+msgstr "эту схему"
+
+#: i18n.keymap_21
+msgctxt "i18n.keymap_21"
+msgid "Exit"
+msgstr "Выход"
+
+#: i18n.loc_unit_b1
+msgid "bps"
+msgstr "бит/с"
+
+#: i18n.loc_unit_c1
+msgid "pF"
+msgstr " пФ"
+
+#: i18n.loc_unit_c2
+msgid "nF"
+msgstr " нФ"
+
+#: i18n.loc_unit_c3
+msgid "uF"
+msgstr "мкФ"
+
+#: i18n.loc_unit_c4
+msgid "mF"
+msgstr " мФ"
+
+#: i18n.loc_unit_c5
+msgid " F"
+msgstr "  Ф"
+
+#: i18n.loc_unit_d1
+msgid "%"
+msgstr "%"
+
+#: i18n.loc_unit_f1
+msgid "kHz"
+msgstr "кГц"
+
+#: i18n.loc_unit_f2
+msgid "MHz"
+msgstr "МГц"
+
+#: i18n.loc_unit_f3
+msgid " Hz"
+msgstr " Гц"
+
+#: i18n.loc_unit_l1
+msgid "nH"
+msgstr " нГн"
+
+#: i18n.loc_unit_l2
+msgid "uH"
+msgstr "мкГн"
+
+#: i18n.loc_unit_l3
+msgid "mH"
+msgstr " мГн"
+
+#: i18n.loc_unit_l4
+msgid "kH"
+msgstr " кГн"
+
+#: i18n.loc_unit_l5
+msgid " H"
+msgstr "  Гн"
+
+#: i18n.loc_unit_r1
+msgid "mΩ"
+msgstr "мОм"
+
+#: i18n.loc_unit_r2
+msgid "kΩ"
+msgstr "кОм"
+
+#: i18n.loc_unit_r3
+msgid "MΩ"
+msgstr "МОм"
+
+#: i18n.loc_unit_r4
+msgid "GΩ"
+msgstr "ГОм"
+
+#: i18n.loc_unit_r5
+msgid " Ω"
+msgstr " Ом"
+
+#: i18n.loc_unit_t1
+msgid "ns"
+msgstr " нс"
+
+#: i18n.loc_unit_t2
+msgid "us"
+msgstr "мкс"
+
+#: i18n.loc_unit_t3
+msgid "ms"
+msgstr " мс"
+
+#: i18n.loc_unit_t4
+msgid " s"
+msgstr "  с"
+
+#: i18n.loc_unit_v1
+msgid "mV"
+msgstr "мВ"
+
+#: i18n.loc_unit_v2
+msgid " V"
+msgstr " В"
+
+#: i18n.txt_autoscan
+msgid "Auto search"
+msgstr "Автоматический поиск"
+
+#: i18n.txt_cal_0
+msgid "Open tweezers tips while holding it in position in which measurements will normally be taken."
+msgstr "Разведите концы пинцета и удерживайте его в положении, в котором обычно проводятся измерения."
+
+#: i18n.txt_cal_1
+msgid "Securely close tweezer tips and hold it stationary."
+msgstr "Надёжно сомкните концы пинцета и удерживайте его неподвижно."
+
+#: i18n.txt_cal_2
+msgid "Securely connect 150 Ohm reference resistor for ranges 1 && 2 to tweezers tips."
+msgstr "Надёжно подключите к концам пинцета образцовый резистор сопротивлением 150 Ом (калибровка диапазонов 1 и 2)."
+
+#: i18n.txt_cal_3
+msgid "Securely connect 20 kOhm reference resistor for range 3 to tweezers tips."
+msgstr "Надёжно подключите к концам пинцета образцовый резистор сопротивлением 20 кОм (калибровка диапазона 3)."
+
+#: i18n.txt_cal_5
+msgid "RLC-meter calibration complete. You can close this window."
+msgstr "Калибровка измерителя RLC завершена. Это окно можно закрыть."
+
+#: i18n.txt_cal_6
+msgid "Something went wrong. Please try calibration again."
+msgstr "Ошибка калибровки. Попробуйте провести процедуру снова."
+
+#: i18n.txt_copied
+#, object-pascal-format
+msgid "Value \"%s\" has been copied to clipboard."
+msgstr "Значение «%s» скопировано в буфер обмена."
+
+#: i18n.txt_decimal_1
+msgctxt "i18n.txt_decimal_1"
+msgid "Dot"
+msgstr "Точка"
+
+#: i18n.txt_decimal_2
+msgctxt "i18n.txt_decimal_2"
+msgid "Comma"
+msgstr "Запятая"
+
+#: i18n.txt_eq_par
+msgid "Parallel"
+msgstr "Параллел."
+
+#: i18n.txt_eq_ser
+msgid "Serial"
+msgstr "Последов."
+
+#: i18n.txt_gen_noi
+msgid "amplitude"
+msgstr "амплитуда"
+
+#: i18n.txt_gen_pwm
+msgctxt "i18n.txt_gen_pwm"
+msgid "duty cycle"
+msgstr "скважность"
+
+#: i18n.txt_gen_ser
+msgid "serial, 8-N-1, baudrate"
+msgstr "скорость (формат 8-N-1)"
+
+#: i18n.txt_gen_sin
+msgctxt "i18n.txt_gen_sin"
+msgid "frequency"
+msgstr "частота"
+
+#: i18n.txt_item_c
+msgctxt "i18n.txt_item_c"
+msgid "capacitance, C"
+msgstr "ёмкость, C"
+
+#: i18n.txt_item_l
+msgid "inductance, L"
+msgstr "индуктивность, L"
+
+#: i18n.txt_item_q
+msgctxt "i18n.txt_item_q"
+msgid "quality factor, Q"
+msgstr "добротность, Q"
+
+#: i18n.txt_item_tg
+msgid "loss tangent, tan"
+msgstr "тангенс угла потерь, tg"
+
+#: i18n.txt_log_add
+msgid "LOG +"
+msgstr "ЖУРНАЛ+"
+
+#: i18n.txt_log_begin
+msgid "LOGGING STARTED"
+msgstr "ЖУРНАЛ: НАЧАЛО"
+
+#: i18n.txt_log_doing
+#, object-pascal-format
+msgid "Logging: %s"
+msgstr "Журнал: %s"
+
+#: i18n.txt_log_end
+msgid "LOGGING FINISHED"
+msgstr "ЖУРНАЛ: ОКОНЧАНИЕ"
+
+#: i18n.txt_rst_caption
+msgctxt "i18n.txt_rst_caption"
+msgid "Confirm settings reset"
+msgstr "Подтвердите сброс настроек"
+
+#: i18n.txt_rst_message
+msgid ""
+"App will be closed and current settings will be reverted to their defaults.\n"
+"Do you really want to reset it?"
+msgstr ""
+"Приложение будет закрыто, а текущие настройки вернутся к значениям по умолчанию.\n"
+"Вы действительно хотите сбросить настройки?"
+
+#: i18n.txt_status_of
+msgid "offline"
+msgstr "отключено"
+
+#: i18n.txt_status_on
+msgctxt "i18n.txt_status_on"
+msgid "online"
+msgstr "подключено"
+
+#: i18n.txt_status_sc
+msgid "searching..."
+msgstr "поиск..."
+
+#: i18n.txt_thousand_1
+msgctxt "i18n.txt_thousand_1"
+msgid "Original"
+msgstr "Оригинальный"
+
+#: i18n.txt_thousand_2
+msgid "None"
+msgstr "Нет"
+
+#: i18n.txt_thousand_3
+msgctxt "i18n.txt_thousand_3"
+msgid "Comma"
+msgstr "Запятая"
+
+#: i18n.txt_thousand_4
+msgctxt "i18n.txt_thousand_4"
+msgid "Dot"
+msgstr "Точка"
+
+#: i18n.txt_thousand_5
+msgid "Space"
+msgstr "Пробел"
+
+#: i18n.txt_unitspref_1
+msgctxt "i18n.txt_unitspref_1"
+msgid "Original"
+msgstr "Оригинальные"
+
+#: i18n.txt_unitspref_2
+msgctxt "i18n.txt_unitspref_2"
+msgid "International"
+msgstr "Международные"
+
+#: i18n.txt_unitspref_3
+msgid "Cyrillic"
+msgstr "Кириллические"
+
+#: i18n.txt_unitspref_4
+msgid "Localized"
+msgstr "Локализованные"
+
+#: i18n.txt_val_active
+msgid "active"
+msgstr "активно"
+
+#: i18n.txt_val_hold
+msgid "HOLDED"
+msgstr "ПАУЗА"
+
+#: i18n.txt_wincal_exit
+msgctxt "i18n.txt_wincal_exit"
+msgid "Exit"
+msgstr "Закрыть"
+
+#: i18n.txt_wincal_go
+msgctxt "i18n.txt_wincal_go"
+msgid "Continue"
+msgstr "Продолжить"
+
+#: i18n.txt_wincal_os
+msgid "RLC \"Open-Short\" Calibration"
+msgstr "Калибровка RLC \"Open-Short\""
+
+#: i18n.txt_wincal_osl
+msgid "RLC \"Open-Short-Load\" Calibration"
+msgstr "Калибровка RLC \"Open-Short-Load\""
+
+#: tfmcalibration.lbwait.caption
+msgid "Wait a bit..."
+msgstr "Подождите немного..."
+
+#: tfmconfirm.bbcancel.caption
+msgid "Cancel"
+msgstr "Отмена"
+
+#: tfmconfirm.bbno.caption
+msgid "No"
+msgstr "Нет"
+
+#: tfmconfirm.bbyes.caption
+msgid "Yes"
+msgstr "Да"
+
+#: tfmmain.acabout.caption
+msgctxt "tfmmain.acabout.caption"
+msgid "About"
+msgstr "О приложении"
+
+#: tfmmain.acabout.hint
+msgid "About this application"
+msgstr "Информация о приложении"
+
+#: tfmmain.acallowdrag.caption
+msgid "Allow drag by mouse"
+msgstr "Разрешить перетаскивание мышью"
+
+#: tfmmain.acbandauto.caption
+msgctxt "tfmmain.acbandauto.caption"
+msgid "AUTO"
+msgstr "АВТО"
+
+#: tfmmain.acborderless.caption
+msgid "Borderless window"
+msgstr "Окно без рамки"
+
+#: tfmmain.accalibrate.caption
+msgid "Device debug && calibration"
+msgstr "Отладка и калибровка"
+
+#: tfmmain.accalos.caption
+msgid "OPEN-SHORT"
+msgstr "OPEN-SHORT"
+
+#: tfmmain.accalosl.caption
+msgid "OPEN-SHORT-LOAD"
+msgstr "OPEN-SHORT-LOAD"
+
+#: tfmmain.accalrhigh.caption
+msgctxt "tfmmain.accalrhigh.caption"
+msgid "SET"
+msgstr "ЗАДАТЬ"
+
+#: tfmmain.accalrlow.caption
+msgctxt "tfmmain.accalrlow.caption"
+msgid "SET"
+msgstr "ЗАДАТЬ"
+
+#: tfmmain.accaluhigh.caption
+msgctxt "tfmmain.accaluhigh.caption"
+msgid "SET"
+msgstr "ЗАДАТЬ"
+
+#: tfmmain.accalulow.caption
+msgctxt "tfmmain.accalulow.caption"
+msgid "SET"
+msgstr "ЗАДАТЬ"
+
+#: tfmmain.accalxtal.caption
+msgctxt "tfmmain.accalxtal.caption"
+msgid "SET"
+msgstr "ЗАДАТЬ"
+
+#: tfmmain.acconnect.caption
+msgctxt "tfmmain.acconnect.caption"
+msgid "Connection"
+msgstr "Соединение"
+
+#: tfmmain.acconnect.hint
+msgid "Go to connection page"
+msgstr "Страница подключения"
+
+#: tfmmain.acdiodebias26v.caption
+msgid "+26 V"
+msgstr "+26 В"
+
+#: tfmmain.acdiodebias26v.hint
+msgid "Apply 26V voltage limit"
+msgstr "Ограничить напряжение 26В"
+
+#: tfmmain.acdiodebias6v.caption
+msgid "+6 V"
+msgstr "+6 В"
+
+#: tfmmain.acdiodebias6v.hint
+msgid "Apply 6V voltage limit"
+msgstr "Ограничить напряжение 6В"
+
+#: tfmmain.acdiodebiasoff.caption
+msgctxt "tfmmain.acdiodebiasoff.caption"
+msgid "0 V"
+msgstr "0 В"
+
+#: tfmmain.acdiodebiasoff.hint
+msgid "Do not apply voltage"
+msgstr "Отключить ток смещения"
+
+#: tfmmain.aceqauto.caption
+msgctxt "tfmmain.aceqauto.caption"
+msgid "AUTO"
+msgstr "АВТО"
+
+#: tfmmain.aceqauto.hint
+msgid "Set automatic selection of equivalent circuit"
+msgstr "Автоматический выбор схемы замещения"
+
+#: tfmmain.aceqpar.caption
+msgid "PARALLEL"
+msgstr "ПАРАЛЛЕЛ."
+
+#: tfmmain.aceqpar.hint
+msgid "Set parallel equivalent circuit"
+msgstr "Параллельная схема замещения"
+
+#: tfmmain.aceqser.caption
+msgid "SERIAL"
+msgstr "ПОСЛЕДОВ."
+
+#: tfmmain.aceqser.hint
+msgid "Set serial equivalent circuit"
+msgstr "Последовательная схема замещения"
+
+#: tfmmain.acgendec.caption
+msgid "-1 step"
+msgstr "-1 шаг"
+
+#: tfmmain.acgendec.hint
+msgid "Decrease the parameter by 1 step"
+msgstr "Уменьшить параметр на 1 шаг"
+
+#: tfmmain.acgendec10.caption
+msgctxt "tfmmain.acgendec10.caption"
+msgid "-10 steps"
+msgstr "-10 шагов"
+
+#: tfmmain.acgendec10.hint
+msgid "Decrease the parameter by 10 steps"
+msgstr "Уменьшить параметр на 10 шагов"
+
+#: tfmmain.acgeninc.caption
+msgid "+1 step"
+msgstr "+1 шаг"
+
+#: tfmmain.acgeninc.hint
+msgid "Increase the parameter by 1 step"
+msgstr "Увеличить параметр на 1 шаг"
+
+#: tfmmain.acgeninc10.caption
+msgctxt "tfmmain.acgeninc10.caption"
+msgid "+10 steps"
+msgstr "+10 шаг"
+
+#: tfmmain.acgeninc10.hint
+msgid "Increase the parameter by 10 steps"
+msgstr "Увеличить параметр на 10 шагов"
+
+#: tfmmain.acgennoise.caption
+msgctxt "tfmmain.acgennoise.caption"
+msgid "ON"
+msgstr "ВКЛ"
+
+#: tfmmain.acgennoise.hint
+msgid "Generate white noise"
+msgstr "Генерировать белый шум"
+
+#: tfmmain.acgenpwm2k.caption
+msgid "2 kHz"
+msgstr "2 кГц"
+
+#: tfmmain.acgenpwm2k.hint
+msgid "Generate 2 kHz PWM signal"
+msgstr "Генерировать ШИМ-сигнал частотой 2 кГц"
+
+#: tfmmain.acgenpwm50.caption
+msgid "50 Hz"
+msgstr "50 Гц"
+
+#: tfmmain.acgenpwm50.hint
+msgid "Generate 50 Hz PWM signal"
+msgstr "Генерировать ШИМ-сигнал частотой 50 Гц"
+
+#: tfmmain.acgenpwm50k.caption
+msgid "50 kHz"
+msgstr "50 кГц"
+
+#: tfmmain.acgenpwm50k.hint
+msgid "Generate 50 kHz PWM signal"
+msgstr "Генерировать ШИМ-сигнал частотой 50 кГц"
+
+#: tfmmain.acgenserial.caption
+msgctxt "tfmmain.acgenserial.caption"
+msgid "ON"
+msgstr "ВКЛ"
+
+#: tfmmain.acgenserial.hint
+msgid "Generate UART sample packet \"Rlc + \\n\\r\""
+msgstr "Генерировать UART-последовательность «Rlc + \\n\\r»"
+
+#: tfmmain.acgensine30.caption
+msgid "30 mV"
+msgstr "30 мВ"
+
+#: tfmmain.acgensine30.hint
+msgid "Generate sine wave with amplitude of 30 mV"
+msgstr "Генерировать синусоидальный сигнал амплитудой 30 мВ"
+
+#: tfmmain.acgensine300.caption
+msgid "300 mV"
+msgstr "300 мВ"
+
+#: tfmmain.acgensine300.hint
+msgid "Generate sine wave with amplitude of 300 mV"
+msgstr "Генерировать синусоидальный сигнал амплитудой 300 мВ"
+
+#: tfmmain.acgensine3000.caption
+msgid "3 V"
+msgstr "3 В"
+
+#: tfmmain.acgensine3000.hint
+msgid "Generate sine wave with amplitude of 3 V"
+msgstr "Генерировать синусоидальный сигнал амплитудой 3 В"
+
+#: tfmmain.achelp.caption
+msgid "Help"
+msgstr "Помощь"
+
+#: tfmmain.achold.caption
+msgctxt "tfmmain.achold.caption"
+msgid "Hold"
+msgstr "Пауза"
+
+#: tfmmain.achold.hint
+msgid "Freeze current values"
+msgstr "Заморозить текущее значение"
+
+#: tfmmain.ackeymap.caption
+msgctxt "tfmmain.ackeymap.caption"
+msgid "Shortcuts map"
+msgstr "Карта горячих клавиш"
+
+#: tfmmain.aclogopen.caption
+msgctxt "tfmmain.aclogopen.caption"
+msgid "Open log file (if it exists)"
+msgstr "Открыть журнал (если существует)"
+
+#: tfmmain.aclogwrite.caption
+msgid "Write to log"
+msgstr "Запись журнала"
+
+#: tfmmain.acmf10k.caption
+msgid "10k"
+msgstr "10к"
+
+#: tfmmain.acmf10k.hint
+msgid "Measure permanently on 10 kHz"
+msgstr "Постоянное измерение на частоте 10 кГц"
+
+#: tfmmain.acmf160k.caption
+msgid "160k"
+msgstr "160к"
+
+#: tfmmain.acmf160k.hint
+msgid "Measure permanently on 160 kHz"
+msgstr "Постоянное измерение на частоте 160 кГц"
+
+#: tfmmain.acmf1k.caption
+msgid "1k"
+msgstr "1к"
+
+#: tfmmain.acmf1k.hint
+msgid "Measure permanently on 1 kHz"
+msgstr "Постоянное измерение на частоте 1 кГц"
+
+#: tfmmain.acmf95.caption
+msgid "95"
+msgstr "95"
+
+#: tfmmain.acmf95.hint
+msgid "Measure permanently on 95 Hz"
+msgstr "Постоянное измерение на частоте 95 Гц"
+
+#: tfmmain.acmf95k.caption
+msgid "95k"
+msgstr "95к"
+
+#: tfmmain.acmf95k.hint
+msgid "Measure permanently on 95 kHz"
+msgstr "Постоянное измерение на частоте 95 кГц"
+
+#: tfmmain.acmfauto.caption
+msgctxt "tfmmain.acmfauto.caption"
+msgid "AUTO"
+msgstr "АВТО"
+
+#: tfmmain.acmfauto.hint
+msgid "Measure by cycling through all frequencies"
+msgstr "Последовательное измерение на всех частотах"
+
+#: tfmmain.acmodediode.caption
+msgid "Semiconductor tester mode"
+msgstr "Режим тестирования полупроводников"
+
+#: tfmmain.acmodediode.hint
+msgctxt "tfmmain.acmodediode.hint"
+msgid "Semiconductor tester"
+msgstr "Тестер полупроводников"
+
+#: tfmmain.acmodegenerator.caption
+msgid "Generator mode"
+msgstr "Режим генератора"
+
+#: tfmmain.acmodegenerator.hint
+msgctxt "tfmmain.acmodegenerator.hint"
+msgid "Simple functional generator"
+msgstr "Функциональный генератор"
+
+#: tfmmain.acmoderlc.caption
+msgid "RLC-meter mode"
+msgstr "Режим измерителя RLC"
+
+#: tfmmain.acmoderlc.hint
+msgid "Measure R, L, C"
+msgstr "Измерение R, L, C"
+
+#: tfmmain.acmodevoltmeter.caption
+msgid "Voltmeter mode"
+msgstr "Режим вольтметра/частотомера"
+
+#: tfmmain.acmodevoltmeter.hint
+msgid "Voltmeter and frequency meter"
+msgstr "Вольтметр и частотомер"
+
+#: tfmmain.acontop.caption
+msgid "Show on top"
+msgstr "Поверх всех окон"
+
+#: tfmmain.acontop.hint
+msgid "Show window on top of others"
+msgstr "Окно приложения поверх остальных окон"
+
+#: tfmmain.acquit.caption
+msgid "Quit"
+msgstr "Выход"
+
+#: tfmmain.acquit.hint
+msgid "Quit the application"
+msgstr "Закрыть приложение"
+
+#: tfmmain.acrelative.caption
+msgid "RELATIVE MODE"
+msgstr "ОТНОСИТ. ИЗМ."
+
+#: tfmmain.acrelative.hint
+msgid "Set relative measurement mode"
+msgstr "Режим относительных измерений"
+
+#: tfmmain.acresetcounter.caption
+msgid "RESET COUNTER"
+msgstr "СБРОС СЧЁТЧИКА"
+
+#: tfmmain.acresetcounter.hint
+msgid "Reset pulse counter"
+msgstr "Сброс счётчика импульсов"
+
+#: tfmmain.acsettings.caption
+msgctxt "tfmmain.acsettings.caption"
+msgid "Settings"
+msgstr "Настройки"
+
+#: tfmmain.acsettings.hint
+msgid "Go to settings page"
+msgstr "Страница настроек"
+
+#: tfmmain.acsettingsreset.caption
+msgctxt "tfmmain.acsettingsreset.caption"
+msgid "Settings reset"
+msgstr "Сброс настроек"
+
+#: tfmmain.acstop.caption
+msgid "DISCONNECT (Esc)"
+msgstr "ОТКЛЮЧИТЬСЯ (Esc)"
+
+#: tfmmain.acstop.hint
+msgid ""
+"Disconnect from current port\n"
+"Stop automatic port searching"
+msgstr ""
+"Отключиться от текущего порта\n"
+"Остановить автоматический поиск портов"
+
+#: tfmmain.aczoomin.caption
+msgid "Zoom in"
+msgstr "Увеличить"
+
+#: tfmmain.aczoomin.hint
+msgid "Increase values font size"
+msgstr "Увеличить размер шрифта"
+
+#: tfmmain.aczoomout.caption
+msgid "Zoom out"
+msgstr "Уменьшить"
+
+#: tfmmain.aczoomout.hint
+msgid "Decrease values font size"
+msgstr "Уменьшить размер шрифта"
+
+#: tfmmain.cbcalautoclose.caption
+msgid "Close calibration window automatically"
+msgstr "Закрывать окно калибровки автоматически"
+
+#: tfmmain.cbcalautoclose.hint
+msgid ""
+"If checked then RLC calibration window will be automatically closed\n"
+"after successful finish of calibration procedure"
+msgstr ""
+"Если установлено, окно калибровки RLC будет автоматически закрываться\n"
+"после успешного завершения процедуры"
+
+#: tfmmain.cbcalread.caption
+msgid "Read device calibration info after successful connection"
+msgstr "Считывать калибровочную информацию из устройства после успешного подключения"
+
+#: tfmmain.cbcalrlc.caption
+msgid "Enable debug && calibration tools"
+msgstr "Включить инструменты отладки и калибровки"
+
+#: tfmmain.cbcalu26out.caption
+msgid "26 V out"
+msgstr "Вкл. 26 В"
+
+#: tfmmain.cbcalu26out.hint
+msgid ""
+"This check box enables the output of voltage of 26 V\n"
+"at constant current of 1 mA. This can be used to calibrate\n"
+"against reference voltmeter (using potentiometer if necessary)"
+msgstr ""
+"Включает выходной ток 1 мА с ограничением напряжения 26 В.\n"
+"Совместно с потенциометром и образцовым вольтметром это можно\n"
+"использовать для калибровки."
+
+#: tfmmain.cbcaluf.caption
+msgid "Enable calibration tools"
+msgstr "Включить инструменты калибровки"
+
+#: tfmmain.cbdecimal.text
+msgctxt "tfmmain.cbdecimal.text"
+msgid "Dot"
+msgstr "Точка"
+
+#: tfmmain.cbhintshow.caption
+msgid "Show copying popup hints"
+msgstr "Всплывающие подсказки при копировании"
+
+#: tfmmain.cbhintshow.hint
+msgid "Show popup hints when value was copied to clipboard"
+msgstr "Показывать всплывающие подсказки при копировании значения в буфер обмена"
+
+#: tfmmain.cbholdonspace.caption
+msgid "Hold by Spacebar click"
+msgstr "Пауза по пробелу"
+
+#: tfmmain.cbholdonspace.hint
+msgid ""
+"Freeze current values when spacebar pressed\n"
+"Press spacebar again to continue"
+msgstr "Заморозить/разморозить текущие значения при нажатии пробела"
+
+#: tfmmain.cblogcontinuous.caption
+msgid "Continuous log writing"
+msgstr "Непрерывная запись журнала"
+
+#: tfmmain.cblogcontinuous.hint
+msgid ""
+"If checked then Enter click starts log writing with timeout or finishes it.\n"
+"Otherwise each Enter click logs only one current record"
+msgstr ""
+"Если установлено, то нажатие Enter запускает запись журнала с таймаутом или завершает ее.\n"
+"Если снято, то при каждом нажатии Enter регистрируется только одна текущая запись"
+
+#: tfmmain.cblogenable.caption
+msgid "Log by Enter click"
+msgstr "Запись журнала по Enter"
+
+#: tfmmain.cbmodego.caption
+msgid "Go to current mode after successful connection"
+msgstr "Перейти в текущий режим после успешного подключения"
+
+#: tfmmain.cbmodego.hint
+msgid "RLC-meter mode is default at startup"
+msgstr "По умолчанию после запуска режим RLC"
+
+#: tfmmain.cbsticky.caption
+msgid "\"Sticky\" window"
+msgstr "«Липкое» окно"
+
+#: tfmmain.cbsticky.hint
+msgid "If checked then window will \"stick\" to edges of desktop"
+msgstr "Если установлено, окно будет «прилипать» к краям рабочего стола"
+
+#: tfmmain.cbtableshow.caption
+msgctxt "tfmmain.cbtableshow.caption"
+msgid "Always show RLC table"
+msgstr "Всегда отображать таблицу RLC"
+
+#: tfmmain.cbtableshow.hint
+msgctxt "tfmmain.cbtableshow.hint"
+msgid "Show RLC table when specific measuring frequency is set"
+msgstr "Отображать таблицу RLC, когда установлена постоянная частота измерения"
+
+#: tfmmain.cbtooltips.caption
+msgid "Show page tooltips"
+msgstr "Подсказки внизу страницы"
+
+#: tfmmain.cbtooltips.hint
+msgid "If checked then tooltips are shown at bottom of mode pages"
+msgstr ""
+"Если установлено, то внизу страниц режима\n"
+"будут отображаться подсказки"
+
+#: tfmmain.cbunitssep.caption
+msgid "units from values"
+msgstr "единицы и значения"
+
+#: tfmmain.cbunitssep.hint
+msgid "Show space between value and its unit"
+msgstr "Показывать пробел между значением и единицей измерения"
+
+#: tfmmain.dlgfilelog.buttonhint
+msgid "Set log file"
+msgstr "Задать файл журнала"
+
+#: tfmmain.edcalulow.text
+msgctxt "tfmmain.edcalulow.text"
+msgid "0 V"
+msgstr "0 В"
+
+#: tfmmain.gbcalrhigh.caption
+msgid "High Band Resistor"
+msgstr "Для диапазона 3"
+
+#: tfmmain.gbcalrlow.caption
+msgid "Low Band Resistor"
+msgstr "Для диапазонов 1 и 2"
+
+#: tfmmain.gbcaltoolsrlc.caption
+msgctxt "tfmmain.gbcaltoolsrlc.caption"
+msgid "RLC-meter"
+msgstr "Измеритель RLC"
+
+#: tfmmain.gbcaltoolsuf.caption
+msgid "Voltmeter && frequency meter"
+msgstr "Вольтметр и частотомер"
+
+#: tfmmain.gbcaluhigh.caption
+msgid "Voltmeter high point"
+msgstr "Верхняя точка вольтметра"
+
+#: tfmmain.gbcalulow.caption
+msgid "Voltmeter zero point"
+msgstr "Нулевая точка вольтметра"
+
+#: tfmmain.gbcalxtal.caption
+msgid "Xtal frequency"
+msgstr "Частота кварцевого рез."
+
+#: tfmmain.imgeq.hint
+msgctxt "tfmmain.imgeq.hint"
+msgid "Equivalent circuit"
+msgstr "Эквивалентная схема"
+
+#: tfmmain.lbcalbandget.caption
+msgid "Gotten meas. band/U/I:"
+msgstr "Отладка (Band/U/I):"
+
+#: tfmmain.lbcalbandset.caption
+msgid "Set measuring band:"
+msgstr "Диапазон измерения:"
+
+#: tfmmain.lbcalibration.caption
+msgid "Device debug && calibration (Ctrl+Alt+A)"
+msgstr "Отладка и калибровка (Ctrl+Alt+A)"
+
+#: tfmmain.lbcalnotice.caption
+msgid ""
+"Warning. YOU CANNOT UNDO CALIBRATION ACTIONS AND CANNOT RESTORE DEFAULT VALUES!\n"
+"Notice that all checkboxes set on this page have effect only in current work session.\n"
+"They will be reset to unchecked state on application next startup."
+msgstr ""
+"Внимание. ОТМЕНИТЬ КАЛИБРОВКУ И ВОССТАНОВИТЬ ЗНАЧЕНИЯ ПО УМОЛЧАНИЮ НЕВОЗМОЖНО!\n"
+"Примечание. Установленные на этой странице флажки действуют только в текущем сеансе.\n"
+"Они не будут восстановлены при следующем запуске приложения."
+
+#: tfmmain.lbcalrcaption.caption
+msgid "RLC calibrating resistors"
+msgstr "Калибровочные резисторы RLC"
+
+#: tfmmain.lbcalrhigh.caption
+msgid "Band 3 calibrating resistor value, should be in range of 18–22 kΩ"
+msgstr "Сопротивление должно быть в диапазоне 18–22 кОм"
+
+#: tfmmain.lbcalrlcdo.caption
+msgid "RLC-meter calibration:"
+msgstr "Запуск процедур калибровки RLC:"
+
+#: tfmmain.lbcalrlow.caption
+msgid "Band 1 && 2 calibrating resistor value, should be in range of 130–170 Ω"
+msgstr "Сопротивление должно быть в диапазоне 130–170 Ом"
+
+#: tfmmain.lbcaltoolscaption.caption
+msgid "Debug && calibration tools"
+msgstr "Инструменты отладки и калибровки"
+
+#: tfmmain.lbcaltoolsrlc.caption
+msgid ""
+"If checked then debug && calibration tools will be shown on RLC page.\n"
+"Warning. Make sure you have set RLC calibrating resistors before starting Open-Short-Load calibration procedure."
+msgstr ""
+"Если установлено, на странице RLC будут отображаться инструменты отладки и калибровки.\n"
+"Внимание. Перед началом калибровки OPEN-SHORT-LOAD убедитесь, что заданы значения калибровочных резисторов."
+
+#: tfmmain.lbcaltoolsuf.caption
+msgid "If checked then calibration tools will be shown on Voltmeter page."
+msgstr "Если установлено, на странице вольтметра будут отображаться инструменты калибровки."
+
+#: tfmmain.lbcaluhigh.caption
+msgid ""
+"1. Apply external voltage specified above in range of 5–27 V to tweezers tips.\n"
+"2. Wait a few seconds.\n"
+"3. Press button below."
+msgstr ""
+"1. Подайте на концы пинцета указанное выше напряжение в диапазоне 5–27 В.\n"
+"2. Подождите немного, до стабилизации показаний.\n"
+"3. Нажмите кнопку ниже."
+
+#: tfmmain.lbcalulow.caption
+msgid ""
+"1. Short tweezers tips.\n"
+"2. Wait a few seconds.\n"
+"3. Press button below."
+msgstr ""
+"1. Замкните концы пинцета.\n"
+"2. Подождите немного, до стабилизации показаний.\n"
+"3. Нажмите кнопку ниже."
+
+#: tfmmain.lbcalxtal.caption
+msgid "Set reference Xtal true frequency in 7990–8010 kHz range"
+msgstr "Задайте истинную частоту кварцевого резонатора в диапазоне 7990–8010 кГц"
+
+#: tfmmain.lbdecimal.caption
+msgid "Integer / fraction"
+msgstr "Десятичный разделитель"
+
+#: tfmmain.lbdiode.caption
+msgctxt "tfmmain.lbdiode.caption"
+msgid "Semiconductor tester"
+msgstr "Тестер полупроводников"
+
+#: tfmmain.lbfonts.caption
+msgid "Values font"
+msgstr "Шрифт"
+
+#: tfmmain.lbfrequency.caption
+msgctxt "tfmmain.lbfrequency.caption"
+msgid "Frequency meter"
+msgstr "Частотомер"
+
+#: tfmmain.lbgendec.caption
+msgid "decrease"
+msgstr "уменьшить"
+
+#: tfmmain.lbgendec10.caption
+msgctxt "tfmmain.lbgendec10.caption"
+msgid "-10 steps"
+msgstr "-10 шагов"
+
+#: tfmmain.lbgenerator.caption
+msgctxt "tfmmain.lbgenerator.caption"
+msgid "Simple functional generator"
+msgstr "Функциональный генератор"
+
+#: tfmmain.lbgeninc.caption
+msgid "increase"
+msgstr "увеличить"
+
+#: tfmmain.lbgeninc10.caption
+msgctxt "tfmmain.lbgeninc10.caption"
+msgid "+10 steps"
+msgstr "+10 шагов"
+
+#: tfmmain.lbhintd.caption
+msgid ""
+"Set preferred offset voltage limit to correctly test sc device\n"
+"Press Space to freeze current values. Shortcuts [ A-S-D ]\n"
+"Click on the value to copy it to clipboard"
+msgstr ""
+"Установите ограничение напряжения смещения для правильного тестирования п/п\n"
+"Пауза по пробелу. Горячие клавиши [ A-S-D ]\n"
+"Щелчок по значению копирует его в буфер обмена"
+
+#: tfmmain.lbhintg.caption
+msgid ""
+"Select generator mode and set variable parameter by +/- buttons\n"
+"Press Space to freeze current values. Shortcuts [ A-S-D-F-G-H-J-K | M-<->-? ]\n"
+"Click on the value to copy it to clipboard"
+msgstr ""
+"Выберите тип выходного сигнала генератора и настройте параметр кнопками +/-\n"
+"Пауза по пробелу. Горячие клавиши [ A-S-D-F-G-H-J-K | М-<->-? ]\n"
+"Щелчок по значению копирует его в буфер обмена"
+
+#: tfmmain.lbhintport.caption
+msgid ""
+"Select port to which your hardware connected\n"
+"Use Auto search for automatic port detection"
+msgstr ""
+"Выберите порт, к которому подключен пинцет\n"
+"Используйте Автопоиск для автоматического обнаружения"
+
+#: tfmmain.lbhintr.caption
+msgid ""
+"Press Space to freeze current values. Shortcuts [ A-S-D-F-G-H | J-K-L | R ]\n"
+"Big numbers are displaying data from the selected row\n"
+"Click on the value to copy it to clipboard"
+msgstr ""
+"Пауза по пробелу. Горячие клавиши [ A-S-D-F-G-H | J-K-L | R ]\n"
+"Большие числа отображают данные из выбранной строки\n"
+"Щелчок по значению копирует его в буфер обмена"
+
+#: tfmmain.lbhintv.caption
+msgid ""
+"Click Reset button [ R ] to clear pulse counter\n"
+"Press Space to freeze current values\n"
+"Click on the value to copy it to clipboard"
+msgstr ""
+"Нажмите кнопку «Сброс» [ R ] для обнуления счетчика импульсов\n"
+"Пауза по пробелу\n"
+"Щелчок по значению копирует его в буфер обмена"
+
+#: tfmmain.lbkeymap.caption
+msgid "Shortcuts map (F12)"
+msgstr "Карта горячих клавиш (F12)"
+
+#: tfmmain.lbkeymap.hint
+msgid "Show map of shortcuts"
+msgstr "Показать карту горячих клавиш"
+
+#: tfmmain.lbkeymapcaption.caption
+msgctxt "tfmmain.lbkeymapcaption.caption"
+msgid "Shortcuts map"
+msgstr "Карта горячих клавиш"
+
+#: tfmmain.lblabeld.caption
+msgctxt "tfmmain.lblabeld.caption"
+msgid "duty cycle"
+msgstr "скважность"
+
+#: tfmmain.lblabeleq.caption
+msgid "equivalent circuit"
+msgstr "эквивалентная схема"
+
+#: tfmmain.lblabelf.caption
+msgctxt "tfmmain.lblabelf.caption"
+msgid "frequency"
+msgstr "частота"
+
+#: tfmmain.lblabelmf.caption
+msgid "measuring frequency"
+msgstr "частота измерения"
+
+#: tfmmain.lblabeln.caption
+msgid "pulse counter"
+msgstr "счётчик импульсов"
+
+#: tfmmain.lblabelr.caption
+msgid "active resistance, R"
+msgstr "активное сопротивление, R"
+
+#: tfmmain.lblabelrs.caption
+msgid "reset"
+msgstr "сброс"
+
+#: tfmmain.lblabelt.caption
+msgid "period"
+msgstr "период"
+
+#: tfmmain.lblabelvavg.caption
+msgid "average"
+msgstr "среднее"
+
+#: tfmmain.lblabelvd.caption
+msgid "junction voltage drop"
+msgstr "падение напряжения на переходе"
+
+#: tfmmain.lblabelvpp.caption
+msgid "peak-to-peak"
+msgstr "пик-пик"
+
+#: tfmmain.lblabelvrms.caption
+msgid "RMS"
+msgstr "среднеквадратичное"
+
+#: tfmmain.lblabelz.caption
+msgid "full impedance, Z"
+msgstr "полное сопротивление, Z"
+
+#: tfmmain.lblanguage.caption
+msgid "Language"
+msgstr "Язык / Language"
+
+#: tfmmain.lblinkandr.caption
+msgid "Android app"
+msgstr "Android-приложение"
+
+#: tfmmain.lblinkdev.caption
+msgid "hardware"
+msgstr "железо"
+
+#: tfmmain.lblinkdriver.caption
+msgid "CH341 driver"
+msgstr "драйвер CH341"
+
+#: tfmmain.lblinkhelp.caption
+msgid "help"
+msgstr "справка"
+
+#: tfmmain.lblinklic.caption
+msgid "license"
+msgstr "лицензия"
+
+#: tfmmain.lblinkpage.caption
+msgid "homepage"
+msgstr "домашняя страница"
+
+#: tfmmain.lblinkreadme.caption
+msgid "readme"
+msgstr "readme"
+
+#: tfmmain.lblinkrep.caption
+msgid "repository"
+msgstr "репозиторий"
+
+#: tfmmain.lblogtime.caption
+msgid "Logging timeout, mm:ss"
+msgstr "Время записи, мин:сек"
+
+#: tfmmain.lboffset.caption
+msgid "Constant current (+1 mA) voltage limit"
+msgstr "Ограничение напряжения стабильного тока (+1 мА)"
+
+#: tfmmain.lbresetsettings.caption
+msgid "Reset application settings"
+msgstr "Сброс настроек приложения"
+
+#: tfmmain.lbscale.caption
+msgid "Scale"
+msgstr "Масштаб"
+
+#: tfmmain.lbseparation.caption
+msgid "Separation:"
+msgstr "Разделять:"
+
+#: tfmmain.lbsettingstc1.caption
+msgid "Interface"
+msgstr "Интерфейс"
+
+#: tfmmain.lbsettingstc2.caption
+msgid "Miscellaneous"
+msgstr "Разное"
+
+#: tfmmain.lbsettingstc3.caption
+msgid "Values && units"
+msgstr "Значения и единицы измерения"
+
+#: tfmmain.lbsettingstc4.caption
+msgctxt "tfmmain.lbsettingstc4.caption"
+msgid "Logging"
+msgstr "Журнал"
+
+#: tfmmain.lbswitchgl2.caption
+msgid "SINE"
+msgstr "СИНУС"
+
+#: tfmmain.lbswitchgl5.caption
+msgid "PWM"
+msgstr "ШИМ"
+
+#: tfmmain.lbswitchgl7.caption
+msgid "UART"
+msgstr "UART"
+
+#: tfmmain.lbswitchgl8.caption
+msgid "NOISE"
+msgstr "ШУМ"
+
+#: tfmmain.lbtheme.caption
+msgid "Theme (Windows 1809+ only)"
+msgstr "Тема (только Windows 1809+)"
+
+#: tfmmain.lbtheme.hint
+msgid "Theme will be applied on next app startup!"
+msgstr "Тема будет применена при следующем запуске приложения!"
+
+#: tfmmain.lbthousand.caption
+msgid "Thousands"
+msgstr "Тысячный разделитель"
+
+#: tfmmain.lbunits.caption
+msgid "Units and prefixes"
+msgstr "Единицы и префиксы"
+
+#: tfmmain.lbvaluegp.caption
+msgctxt "tfmmain.lbvaluegp.caption"
+msgid "frequency"
+msgstr "частота"
+
+#: tfmmain.lbvoltage.caption
+msgid "Voltage"
+msgstr "Напряжение"
+
+#: tfmmain.lbwelcome.caption
+msgid ""
+"Welcome to BM8232 Tweezers Control Panel\n"
+"Connect your hardware to the computer via USB cable"
+msgstr ""
+"Добро пожаловать в панель управления пинцета BM8232\n"
+"Подключите пинцет к компьютеру USB кабелем"
+
+#: tfmmain.pnoports.caption
+msgid "No ports detected"
+msgstr "Порты не найдены"
+
+#: tfmmain.sgrlc.columns[0].title.caption
+msgctxt "tfmmain.sgrlc.columns[0].title.caption"
+msgid "Frequency"
+msgstr "Частота"
+
+#: tfmmain.sgrlc.columns[1].title.caption
+msgid "   Circuit"
+msgstr "   Схема"
+
+#: tfmmain.sgrlc.columns[2].title.caption
+msgid "R"
+msgstr "R"
+
+#: tfmmain.sgrlc.columns[3].title.caption
+msgid "C / L"
+msgstr "C / L"
+
+#: tfmmain.sgrlc.columns[4].title.caption
+msgid "Behavior"
+msgstr "Характер"
+
+#: tfmmain.sgrlc.columns[5].title.caption
+msgid "tan / Q"
+msgstr "tg / Q"
+
+#: tfmmain.sgrlc.columns[6].title.caption
+msgid "Z"
+msgstr "Z"
+
+#: tfmmain.sgrlc.columns[7].title.caption
+msgid "Band:U:I"
+msgstr "Band:U:I"

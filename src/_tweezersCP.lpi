@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectOptions>
+    <Version Value="12"/>
+    <PathDelim Value="\"/>
+    <General>
+      <SessionStorage Value="InProjectDir"/>
+      <Title Value="tweezersControlPanel"/>
+      <Scaled Value="True"/>
+      <ResourceType Value="res"/>
+      <UseXPManifest Value="True"/>
+      <XPManifest>
+        <DpiAware Value="True"/>
+      </XPManifest>
+      <Icon Value="0"/>
+      <Resources Count="4">
+        <Resource_0 FileName="..\resources\tweezers-keymap.svg" Type="RCDATA" ResourceName="KEYMAP"/>
+        <Resource_1 FileName="..\resources\riva-logo.png" Type="RCDATA" ResourceName="LOGO"/>
+        <Resource_2 FileName="..\license.md" Type="RCDATA" ResourceName="LICENSE"/>
+        <Resource_3 FileName="..\readme.md" Type="RCDATA" ResourceName="README"/>
+      </Resources>
+    </General>
+    <i18n>
+      <EnableI18N Value="True"/>
+      <OutDir Value="..\bin\lang"/>
+      <ExcludedIdentifiers Count="66">
+        <Item1 Value="tfmcalibration.btnok.caption"/>
+        <Item2 Value="tfmcalibration.caption"/>
+        <Item3 Value="tfmcalibration.lbhint.caption"/>
+        <Item4 Value="tfmconfirm.lbmessage.caption"/>
+        <Item5 Value="tfmmain.acband1.caption"/>
+        <Item6 Value="tfmmain.acband2.caption"/>
+        <Item7 Value="tfmmain.acband3.caption"/>
+        <Item8 Value="tfmmain.caption"/>
+        <Item9 Value="tfmmain.cblanguage.text"/>
+        <Item10 Value="tfmmain.cbtheme.text"/>
+        <Item11 Value="tfmmain.cbunits.text"/>
+        <Item12 Value="tfmmain.cbthousand.text"/>
+        <Item13 Value="tfmmain.dlgfilelog.text"/>
+        <Item14 Value="tfmmain.lbconnect.caption"/>
+        <Item15 Value="tfmmain.lbgenhint.caption"/>
+        <Item16 Value="tfmmain.lbhold.caption"/>
+        <Item17 Value="tfmmain.lblabellc.caption"/>
+        <Item18 Value="tfmmain.lblabelq.caption"/>
+        <Item19 Value="tfmmain.lblogged.caption"/>
+        <Item20 Value="tfmmain.lblogopen.caption"/>
+        <Item21 Value="tfmmain.lblogtimecolon.caption"/>
+        <Item22 Value="tfmmain.lbswitchgl1.caption"/>
+        <Item23 Value="tfmmain.lbswitchgl3.caption"/>
+        <Item24 Value="tfmmain.lbswitchgl4.caption"/>
+        <Item25 Value="tfmmain.lbswitchgl6.caption"/>
+        <Item26 Value="tfmmain.lbsysinfo.caption"/>
+        <Item27 Value="tfmmain.lbtitle.caption"/>
+        <Item28 Value="tfmmain.lbvaluebui.caption"/>
+        <Item29 Value="tfmmain.lbvalued.caption"/>
+        <Item30 Value="tfmmain.lbvalueeq.caption"/>
+        <Item31 Value="tfmmain.lbvaluef.caption"/>
+        <Item32 Value="tfmmain.lbvaluegv.caption"/>
+        <Item33 Value="tfmmain.lbvaluelc.caption"/>
+        <Item34 Value="tfmmain.lbvaluemf.caption"/>
+        <Item35 Value="tfmmain.lbvaluen.caption"/>
+        <Item36 Value="tfmmain.lbvalueq.caption"/>
+        <Item37 Value="tfmmain.lbvaluer.caption"/>
+        <Item38 Value="tfmmain.lbvaluet.caption"/>
+        <Item39 Value="tfmmain.lbvaluevavg.caption"/>
+        <Item40 Value="tfmmain.lbvaluevd.caption"/>
+        <Item41 Value="tfmmain.lbvaluevpp.caption"/>
+        <Item42 Value="tfmmain.lbvaluevrms.caption"/>
+        <Item43 Value="tfmmain.lbvaluez.caption"/>
+        <Item44 Value="tfmmain.stbstatus.panels[1].text"/>
+        <Item45 Value="tfmmain.stbstatus.panels[2].text"/>
+        <Item46 Value="tfmmain.stbstatus.panels[3].text"/>
+        <Item47 Value="tfmmain.stbstatus.panels[4].text"/>
+        <Item48 Value="tfmmain.stbstatus.panels[5].text"/>
+        <Item49 Value="tfmmain.svgkeymap.caption"/>
+        <Item50 Value="tfmmain.tbmode.caption"/>
+        <Item51 Value="tfmmain.tbswitcheq.caption"/>
+        <Item52 Value="tfmmain.tbswitchgen.caption"/>
+        <Item53 Value="tfmmain.tbswitchoffset.caption"/>
+        <Item54 Value="tfmmain.tbswitchrel.caption"/>
+        <Item55 Value="tfmmain.tbsystem.caption"/>
+        <Item56 Value="tfmmain.tbtnSep1.caption"/>
+        <Item57 Value="tfmmain.tbtnSep2.caption"/>
+        <Item58 Value="tfmmain.tsabout.caption"/>
+        <Item59 Value="tfmmain.tscalibration.caption"/>
+        <Item60 Value="tfmmain.tsconnect.caption"/>
+        <Item61 Value="tfmmain.tsdiodetest.caption"/>
+        <Item62 Value="tfmmain.tsgenerator.caption"/>
+        <Item63 Value="tfmmain.tsrlcmeter.caption"/>
+        <Item64 Value="tfmmain.tssettings.caption"/>
+        <Item65 Value="tfmmain.tsshortcuts.caption"/>
+        <Item66 Value="tfmmain.tsvoltmeter.caption"/>
+      </ExcludedIdentifiers>
+    </i18n>
+    <VersionInfo>
+      <UseVersionInfo Value="True"/>
+      <AutoIncrementBuild Value="True"/>
+      <RevisionNr Value="1"/>
+      <BuildNr Value="29"/>
+      <StringTable CompanyName="Riva Lab :: riva-lab.gitlab.io" FileDescription="Control Panel for measuring tweezers model BM8232. General idea and hardware developed by a_biv @ list.ru" InternalName="tweezersControlPanel" LegalCopyright="Riva, 2024" ProductName="BM8232 Tweezers Control Panel"/>
+    </VersionInfo>
+    <BuildModes>
+      <Item Name="win64-Debug" Default="True"/>
+      <Item Name="win32-Debug">
+        <CompilerOptions>
+          <Version Value="11"/>
+          <PathDelim Value="\"/>
+          <Target>
+            <Filename Value="..\bin\tweezersControlPanel-$BuildMode()"/>
+          </Target>
+          <SearchPaths>
+            <IncludeFiles Value="$(ProjOutDir)"/>
+            <OtherUnitFiles Value="comm;misc;i18n;settings"/>
+            <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+          </SearchPaths>
+          <Parsing>
+            <SyntaxOptions>
+              <IncludeAssertionCode Value="True"/>
+            </SyntaxOptions>
+          </Parsing>
+          <CodeGeneration>
+            <Checks>
+              <IOChecks Value="True"/>
+              <RangeChecks Value="True"/>
+              <OverflowChecks Value="True"/>
+              <StackChecks Value="True"/>
+            </Checks>
+            <VerifyObjMethodCallValidity Value="True"/>
+            <TargetCPU Value="i386"/>
+            <TargetOS Value="win32"/>
+          </CodeGeneration>
+          <Linking>
+            <Debugging>
+              <DebugInfoType Value="dsDwarf2"/>
+              <TrashVariables Value="True"/>
+            </Debugging>
+            <Options>
+              <Win32>
+                <GraphicApplication Value="True"/>
+              </Win32>
+            </Options>
+          </Linking>
+          <Other>
+            <CustomOptions Value="-dDEBUG"/>
+            <OtherDefines Count="1">
+              <Define0 Value="DEBUG"/>
+            </OtherDefines>
+          </Other>
+        </CompilerOptions>
+      </Item>
+      <Item Name="win64-Release">
+        <CompilerOptions>
+          <Version Value="11"/>
+          <PathDelim Value="\"/>
+          <Target>
+            <Filename Value="..\bin\tweezersControlPanel-$BuildMode()"/>
+          </Target>
+          <SearchPaths>
+            <IncludeFiles Value="$(ProjOutDir)"/>
+            <OtherUnitFiles Value="comm;misc;i18n;settings"/>
+            <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+          </SearchPaths>
+          <CodeGeneration>
+            <SmartLinkUnit Value="True"/>
+            <TargetCPU Value="x86_64"/>
+            <TargetOS Value="win64"/>
+          </CodeGeneration>
+          <Linking>
+            <Debugging>
+              <GenerateDebugInfo Value="False"/>
+              <DebugInfoType Value="dsDwarf3"/>
+            </Debugging>
+            <LinkSmart Value="True"/>
+            <Options>
+              <Win32>
+                <GraphicApplication Value="True"/>
+              </Win32>
+            </Options>
+          </Linking>
+        </CompilerOptions>
+      </Item>
+      <Item Name="win32-Release">
+        <CompilerOptions>
+          <Version Value="11"/>
+          <PathDelim Value="\"/>
+          <Target>
+            <Filename Value="..\bin\tweezersControlPanel-$BuildMode()"/>
+          </Target>
+          <SearchPaths>
+            <IncludeFiles Value="$(ProjOutDir)"/>
+            <OtherUnitFiles Value="comm;misc;i18n;settings"/>
+            <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+          </SearchPaths>
+          <CodeGeneration>
+            <SmartLinkUnit Value="True"/>
+            <TargetCPU Value="i386"/>
+            <TargetOS Value="win32"/>
+          </CodeGeneration>
+          <Linking>
+            <Debugging>
+              <GenerateDebugInfo Value="False"/>
+              <DebugInfoType Value="dsDwarf3"/>
+            </Debugging>
+            <LinkSmart Value="True"/>
+            <Options>
+              <Win32>
+                <GraphicApplication Value="True"/>
+              </Win32>
+            </Options>
+          </Linking>
+          <Other>
+            <OtherDefines Count="1">
+              <Define0 Value="DEBUG"/>
+            </OtherDefines>
+          </Other>
+        </CompilerOptions>
+      </Item>
+    </BuildModes>
+    <PublishOptions>
+      <Version Value="2"/>
+      <UseFileFilters Value="True"/>
+    </PublishOptions>
+    <RunParams>
+      <FormatVersion Value="2"/>
+    </RunParams>
+    <RequiredPackages>
+      <Item>
+        <PackageName Value="MetaDarkStyle"/>
+      </Item>
+      <Item>
+        <PackageName Value="OnlineUpdaterPkg"/>
+      </Item>
+      <Item>
+        <PackageName Value="bgracontrols"/>
+      </Item>
+      <Item>
+        <PackageName Value="FCL"/>
+      </Item>
+      <Item>
+        <PackageName Value="laz_synapse"/>
+      </Item>
+      <Item>
+        <PackageName Value="ImageSVGListDsgn"/>
+      </Item>
+      <Item>
+        <PackageName Value="LCL"/>
+      </Item>
+    </RequiredPackages>
+    <Units>
+      <Unit>
+        <Filename Value="_tweezersCP.lpr"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="fm_main.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="fmMain"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="comm\packets.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="comm\model.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="comm\comm.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="comm\serialportutils.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="SerialPortUtils"/>
+      </Unit>
+      <Unit>
+        <Filename Value="comm\modeltypes.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="modelTypes"/>
+      </Unit>
+      <Unit>
+        <Filename Value="misc\u_helpers.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="comm\deviceunits.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="deviceUnits"/>
+      </Unit>
+      <Unit>
+        <Filename Value="i18n\i18n.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="comm\devicenumbers.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="deviceNumbers"/>
+      </Unit>
+      <Unit>
+        <Filename Value="misc\utf8logger.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="UTF8Logger"/>
+      </Unit>
+      <Unit>
+        <Filename Value="fm_main_controls.inc"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="misc\reshelper.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="resHelper"/>
+      </Unit>
+      <Unit>
+        <Filename Value="misc\appabout.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="appAbout"/>
+      </Unit>
+      <Unit>
+        <Filename Value="fm_calibration.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="fmCalibration"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+      <Unit>
+        <Filename Value="i18n\applocalizer.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="AppLocalizer"/>
+      </Unit>
+      <Unit>
+        <Filename Value="settings\appsettings.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="AppSettings"/>
+      </Unit>
+      <Unit>
+        <Filename Value="settings\config_record.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="misc\apptuner.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="AppTuner"/>
+      </Unit>
+      <Unit>
+        <Filename Value="comm\controlwindevice.pas"/>
+        <IsPartOfProject Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="fm_confirm.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="fmConfirm"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+      </Unit>
+    </Units>
+  </ProjectOptions>
+  <CompilerOptions>
+    <Version Value="11"/>
+    <PathDelim Value="\"/>
+    <Target>
+      <Filename Value="..\bin\tweezersControlPanel-$BuildMode()"/>
+    </Target>
+    <SearchPaths>
+      <IncludeFiles Value="$(ProjOutDir)"/>
+      <OtherUnitFiles Value="comm;misc;i18n;settings"/>
+      <UnitOutputDirectory Value="lib\$(TargetCPU)-$(TargetOS)"/>
+    </SearchPaths>
+    <Parsing>
+      <SyntaxOptions>
+        <IncludeAssertionCode Value="True"/>
+      </SyntaxOptions>
+    </Parsing>
+    <CodeGeneration>
+      <Checks>
+        <IOChecks Value="True"/>
+        <RangeChecks Value="True"/>
+        <OverflowChecks Value="True"/>
+        <StackChecks Value="True"/>
+      </Checks>
+      <VerifyObjMethodCallValidity Value="True"/>
+      <TargetCPU Value="x86_64"/>
+      <TargetOS Value="win64"/>
+    </CodeGeneration>
+    <Linking>
+      <Debugging>
+        <DebugInfoType Value="dsDwarf2"/>
+        <TrashVariables Value="True"/>
+      </Debugging>
+      <Options>
+        <Win32>
+          <GraphicApplication Value="True"/>
+        </Win32>
+      </Options>
+    </Linking>
+    <Other>
+      <CustomOptions Value="-dDEBUG"/>
+      <OtherDefines Count="1">
+        <Define0 Value="DEBUG"/>
+      </OtherDefines>
+    </Other>
+  </CompilerOptions>
+  <Debugging>
+    <Exceptions>
+      <Item>
+        <Name Value="EAbort"/>
+      </Item>
+      <Item>
+        <Name Value="ECodetoolError"/>
+      </Item>
+      <Item>
+        <Name Value="EFOpenError"/>
+      </Item>
+    </Exceptions>
+  </Debugging>
+</CONFIG>

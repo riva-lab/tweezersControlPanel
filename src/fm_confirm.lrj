@@ -1,0 +1,6 @@
+{"version":1,"strings":[
+{"hash":12285,"name":"tfmconfirm.lbmessage.caption","sourcebytes":[45,45,45],"value":"---"},
+{"hash":24515,"name":"tfmconfirm.bbyes.caption","sourcebytes":[89,101,115],"value":"Yes"},
+{"hash":1359,"name":"tfmconfirm.bbno.caption","sourcebytes":[78,111],"value":"No"},
+{"hash":77089212,"name":"tfmconfirm.bbcancel.caption","sourcebytes":[67,97,110,99,101,108],"value":"Cancel"}
+]}

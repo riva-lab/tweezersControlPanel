@@ -1,0 +1,15 @@
+[submodule "libraries/AraratSynapse"]
+	path = libraries/AraratSynapse
+	url = https://github.com/ultibohub/AraratSynapse
+[submodule "libraries/TRegExpr"]
+	path = libraries/TRegExpr
+	url = https://github.com/andgineer/TRegExpr
+[submodule "libraries/metadarkstyle"]
+	path = libraries/metadarkstyle
+	url = https://github.com/zamtmn/metadarkstyle
+[submodule "libraries/ImageSVGListDsgn"]
+	path = libraries/ImageSVGListDsgn
+	url = https://gitlab.com/riva-lab/ImageSVGListDsgn
+[submodule "libraries/OnlineUpdater"]
+	path = libraries/OnlineUpdater
+	url = https://gitlab.com/riva-lab/OnlineUpdater

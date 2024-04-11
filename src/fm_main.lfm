@@ -1,0 +1,4368 @@
+object fmMain: TfmMain
+  Left = 338
+  Height = 752
+  Top = 135
+  Width = 872
+  Caption = 'Tweezers Control Panel'
+  ClientHeight = 752
+  ClientWidth = 872
+  DesignTimePPI = 120
+  OnClose = FormClose
+  OnCreate = FormCreate
+  OnMouseDown = FormMouseDown
+  OnMouseMove = FormMouseMove
+  OnMouseUp = FormMouseUp
+  OnMouseWheel = FormMouseWheel
+  OnShow = FormShow
+  Position = poScreenCenter
+  ShowHint = True
+  SnapOptions.Distance = 16
+  LCLVersion = '3.0.0.3'
+  object pMenu: TPanel
+    Left = 0
+    Height = 40
+    Top = 0
+    Width = 872
+    Align = alTop
+    AutoSize = True
+    BevelOuter = bvNone
+    ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+    ClientHeight = 40
+    ClientWidth = 872
+    TabOrder = 0
+    object pSystem: TPanel
+      Left = 475
+      Height = 40
+      Top = 0
+      Width = 397
+      Align = alRight
+      AutoSize = True
+      BevelOuter = bvNone
+      ChildSizing.HorizontalSpacing = 10
+      ChildSizing.Layout = cclTopToBottomThenLeftToRight
+      ClientHeight = 40
+      ClientWidth = 397
+      ParentBackground = False
+      PopupMenu = pmPopup
+      TabOrder = 1
+      object pConnect: TPanel
+        Left = 0
+        Height = 40
+        Top = 0
+        Width = 96
+        BevelOuter = bvNone
+        ChildSizing.TopBottomSpacing = 6
+        ChildSizing.EnlargeVertical = crsScaleChilds
+        ChildSizing.Layout = cclTopToBottomThenLeftToRight
+        ClientHeight = 40
+        ClientWidth = 96
+        ParentBackground = False
+        TabOrder = 0
+        object lbConnect: TLabel
+          Left = 0
+          Height = 28
+          Top = 6
+          Width = 96
+          Alignment = taCenter
+          Caption = 'online'
+          Color = 11206570
+          Constraints.MinWidth = 96
+          Layout = tlCenter
+          ParentColor = False
+          Transparent = False
+        end
+      end
+      object tbSystem: TToolBar
+        Left = 106
+        Height = 40
+        Top = 0
+        Width = 291
+        Align = alNone
+        ButtonHeight = 40
+        ButtonWidth = 40
+        Caption = 'ToolBar1'
+        DisabledImages = imDisabled
+        EdgeBorders = []
+        Images = imActive
+        TabOrder = 1
+        Transparent = True
+        object ToolButton7: TToolButton
+          Left = 1
+          Top = 0
+          Action = acConnect
+        end
+        object ToolButton26: TToolButton
+          Left = 41
+          Top = 0
+          Action = acSettings
+        end
+        object tbtnSep1: TToolButton
+          Left = 121
+          Height = 40
+          Top = 0
+          Caption = 'tbtnSep1'
+          Style = tbsDivider
+        end
+        object ToolButton9: TToolButton
+          Left = 206
+          Top = 0
+          Action = acOnTop
+        end
+        object ToolButton29: TToolButton
+          Left = 251
+          Top = 0
+          Action = acQuit
+        end
+        object ToolButton8: TToolButton
+          Left = 81
+          Top = 0
+          Action = acAbout
+        end
+        object ToolButton28: TToolButton
+          Left = 126
+          Top = 0
+          Action = acZoomIn
+        end
+        object ToolButton33: TToolButton
+          Left = 166
+          Top = 0
+          Action = acZoomOut
+        end
+        object tbtnSep2: TToolButton
+          Left = 246
+          Height = 40
+          Top = 0
+          Caption = 'tbtnSep2'
+          Style = tbsDivider
+        end
+      end
+    end
+    object pMode: TPanel
+      Left = 0
+      Height = 40
+      Top = 0
+      Width = 161
+      Align = alLeft
+      AutoSize = True
+      BevelOuter = bvNone
+      ClientHeight = 40
+      ClientWidth = 161
+      ParentBackground = False
+      TabOrder = 0
+      object tbMode: TToolBar
+        Left = 0
+        Height = 40
+        Top = 0
+        Width = 161
+        AutoSize = True
+        ButtonHeight = 40
+        ButtonWidth = 40
+        Caption = 'ToolBar1'
+        DisabledImages = imDisabled
+        EdgeBorders = []
+        Images = imActive
+        TabOrder = 0
+        Transparent = True
+        object ToolButton2: TToolButton
+          Left = 1
+          Top = 0
+          Action = acModeRLC
+        end
+        object ToolButton3: TToolButton
+          Left = 41
+          Top = 0
+          Action = acModeVoltmeter
+        end
+        object ToolButton4: TToolButton
+          Left = 81
+          Top = 0
+          Action = acModeDiode
+        end
+        object ToolButton5: TToolButton
+          Left = 121
+          Top = 0
+          Action = acModeGenerator
+        end
+      end
+    end
+    object lbTitle: TLabel
+      Left = 169
+      Height = 40
+      Top = 0
+      Width = 298
+      Align = alClient
+      Alignment = taCenter
+      BorderSpacing.Left = 8
+      BorderSpacing.Right = 8
+      Caption = 'BM8232 Tweezers CP'
+      Constraints.MinWidth = 96
+      Font.Style = [fsBold]
+      Layout = tlCenter
+      ParentFont = False
+      PopupMenu = pmPopup
+    end
+  end
+  object stbStatus: TStatusBar
+    Left = 0
+    Height = 29
+    Top = 723
+    Width = 872
+    AutoHint = True
+    Panels = <    
+      item
+        Width = 300
+      end    
+      item
+        Alignment = taCenter
+        Text = 'App'
+        Width = 80
+      end    
+      item
+        Alignment = taCenter
+        Text = 'FW'
+        Width = 80
+      end    
+      item
+        Alignment = taCenter
+        Text = 'COM1'
+        Width = 80
+      end    
+      item
+        Alignment = taCenter
+        Text = 'online'
+        Width = 50
+      end    
+      item
+        Text = 'hold'
+        Width = 50
+      end>
+    SimplePanel = False
+    OnResize = stbStatusResize
+  end
+  object pMain: TPanel
+    Left = 0
+    Height = 681
+    Top = 42
+    Width = 872
+    Align = alClient
+    BevelOuter = bvNone
+    ClientHeight = 681
+    ClientWidth = 872
+    Color = clWindow
+    ParentBackground = False
+    ParentColor = False
+    TabOrder = 1
+    object pcPages: TPageControl
+      Left = 0
+      Height = 681
+      Top = 0
+      Width = 872
+      ActivePage = tsConnect
+      Align = alClient
+      AutoSize = True
+      TabIndex = 6
+      TabOrder = 0
+      object tsRLCmeter: TTabSheet
+        Caption = 'RLC-meter'
+        ChildSizing.LeftRightSpacing = 8
+        ChildSizing.TopBottomSpacing = 16
+        ChildSizing.HorizontalSpacing = 6
+        ChildSizing.VerticalSpacing = 16
+        ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+        ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ClientHeight = 648
+        ClientWidth = 864
+        object pRLCZ: TPanel
+          Left = 8
+          Height = 62
+          Top = 31
+          Width = 848
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.HorizontalSpacing = 16
+          ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ChildSizing.ControlsPerLine = 2
+          ClientHeight = 62
+          ClientWidth = 848
+          FullRepaint = False
+          ParentBackground = False
+          TabOrder = 0
+          object lbValueR: TLabel
+            Left = 55
+            Height = 42
+            Top = 0
+            Width = 167
+            Alignment = taCenter
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            Caption = '+1 234.5 kΩ'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelR: TLabel
+            Left = 0
+            Height = 20
+            Top = 42
+            Width = 277
+            Alignment = taCenter
+            Caption = 'active resistance, R'
+            ParentColor = False
+          end
+          object lbValueLC: TLabel
+            Left = 348
+            Height = 42
+            Top = 0
+            Width = 162
+            Alignment = taCenter
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            Caption = '+1 234.5 pF'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelLC: TLabel
+            Left = 293
+            Height = 20
+            Top = 42
+            Width = 272
+            Alignment = taCenter
+            Caption = 'capacitance'
+            Transparent = False
+          end
+          object lbValueZ: TLabel
+            Left = 635
+            Height = 42
+            Top = 0
+            Width = 159
+            Alignment = taCenter
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            Caption = '1 345.6 MΩ'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelZ: TLabel
+            Left = 581
+            Height = 20
+            Top = 42
+            Width = 267
+            Alignment = taCenter
+            Caption = 'full impedance, Z'
+            ParentColor = False
+          end
+        end
+        object pFQE: TPanel
+          Left = 8
+          Height = 62
+          Top = 124
+          Width = 848
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.HorizontalSpacing = 16
+          ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ChildSizing.ControlsPerLine = 2
+          ClientHeight = 62
+          ClientWidth = 848
+          ParentBackground = False
+          TabOrder = 1
+          object lbValueMF: TLabel
+            Left = 93
+            Height = 42
+            Top = 0
+            Width = 110
+            Alignment = taCenter
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            Caption = '160 kHz'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelMF: TLabel
+            Left = 0
+            Height = 20
+            Top = 42
+            Width = 296
+            Alignment = taCenter
+            Caption = 'measuring frequency'
+            ParentColor = False
+          end
+          object lbValueQ: TLabel
+            Left = 391
+            Height = 42
+            Top = 0
+            Width = 92
+            Alignment = taCenter
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            Caption = '12.345'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelQ: TLabel
+            Left = 312
+            Height = 20
+            Top = 42
+            Width = 250
+            Alignment = taCenter
+            Caption = 'quality factor'
+            ParentColor = False
+          end
+          object lbValueEq: TLabel
+            Left = 662
+            Height = 42
+            Top = 0
+            Width = 101
+            Alignment = taCenter
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            Caption = 'parallel'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelEq: TLabel
+            Left = 578
+            Height = 20
+            Top = 42
+            Width = 270
+            Alignment = taCenter
+            Caption = 'equivalent circuit'
+            ParentColor = False
+          end
+        end
+        object pCtrls: TPanel
+          Left = 8
+          Height = 92
+          Top = 217
+          Width = 848
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.HorizontalSpacing = 16
+          ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ChildSizing.ControlsPerLine = 1
+          ClientHeight = 92
+          ClientWidth = 848
+          ParentBackground = False
+          TabOrder = 2
+          object pSwitchMF: TPanel
+            Left = 50
+            Height = 92
+            Top = 0
+            Width = 208
+            AutoSize = True
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            BevelOuter = bvNone
+            ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+            ChildSizing.Layout = cclTopToBottomThenLeftToRight
+            ChildSizing.ControlsPerLine = 2
+            ClientHeight = 92
+            ClientWidth = 208
+            ParentBackground = False
+            TabOrder = 0
+            object tbSwitchMF: TToolBar
+              Left = 0
+              Height = 28
+              Top = 16
+              Width = 208
+              Align = alNone
+              BorderSpacing.Top = 16
+              BorderSpacing.CellAlignHorizontal = ccaRightBottom
+              ButtonHeight = 28
+              ButtonWidth = 28
+              EdgeBorders = []
+              Indent = 0
+              ShowCaptions = True
+              TabOrder = 0
+              object ToolButton19: TToolButton
+                Cursor = crHandPoint
+                Left = 0
+                Top = 0
+                Action = acMFAuto
+              end
+              object ToolButton20: TToolButton
+                Cursor = crHandPoint
+                Left = 48
+                Top = 0
+                Action = acMF95
+              end
+              object ToolButton21: TToolButton
+                Cursor = crHandPoint
+                Left = 76
+                Top = 0
+                Action = acMF1k
+              end
+              object ToolButton22: TToolButton
+                Cursor = crHandPoint
+                Left = 104
+                Top = 0
+                Action = acMF10k
+              end
+              object ToolButton23: TToolButton
+                Cursor = crHandPoint
+                Left = 136
+                Top = 0
+                Action = acMF95k
+              end
+              object ToolButton24: TToolButton
+                Cursor = crHandPoint
+                Left = 168
+                Top = 0
+                Action = acMF160k
+              end
+            end
+          end
+          object pSwitchRel: TPanel
+            Left = 325
+            Height = 92
+            Top = 0
+            Width = 229
+            BevelOuter = bvNone
+            ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ClientHeight = 92
+            ClientWidth = 229
+            ParentBackground = False
+            TabOrder = 1
+            object imgEq: TImage
+              Tag = 4
+              Left = 50
+              Height = 64
+              Hint = 'Equivalent circuit'
+              Top = 0
+              Width = 128
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Center = True
+              Constraints.MaxHeight = 64
+              Constraints.MaxWidth = 128
+              Constraints.MinHeight = 64
+              Constraints.MinWidth = 128
+              Proportional = True
+              StretchOutEnabled = False
+              StretchInEnabled = False
+            end
+            object tbSwitchRel: TToolBar
+              Left = 54
+              Height = 28
+              Top = 64
+              Width = 120
+              Align = alNone
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Caption = 'tbSwitchRel'
+              EdgeBorders = []
+              ShowCaptions = True
+              TabOrder = 0
+              Transparent = True
+              object ToolButton1: TToolButton
+                Left = 1
+                Top = 0
+                Action = acRelative
+              end
+            end
+          end
+          object pSwitchEq: TPanel
+            Left = 619
+            Height = 92
+            Top = 0
+            Width = 179
+            AutoSize = True
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            BevelOuter = bvNone
+            ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+            ChildSizing.Layout = cclTopToBottomThenLeftToRight
+            ClientHeight = 92
+            ClientWidth = 179
+            ParentBackground = False
+            TabOrder = 2
+            object tbSwitchEq: TToolBar
+              Left = 0
+              Height = 28
+              Top = 16
+              Width = 179
+              Align = alNone
+              BorderSpacing.Top = 16
+              BorderSpacing.CellAlignHorizontal = ccaLeftTop
+              ButtonHeight = 28
+              ButtonWidth = 28
+              Caption = 'tbSwitchEq'
+              EdgeBorders = []
+              ShowCaptions = True
+              TabOrder = 0
+              Transparent = True
+              object ToolButton14: TToolButton
+                Left = 1
+                Top = 0
+                Action = acEqAuto
+              end
+              object ToolButton15: TToolButton
+                Left = 49
+                Top = 0
+                Action = acEqPar
+              end
+              object ToolButton16: TToolButton
+                Left = 124
+                Top = 0
+                Action = acEqSer
+              end
+            end
+          end
+        end
+        object sgRLC: TStringGrid
+          Left = 8
+          Height = 63
+          Top = 340
+          Width = 848
+          AlternateColor = clForm
+          AutoFillColumns = True
+          BorderStyle = bsNone
+          Color = cl3DLight
+          ColCount = 8
+          Columns = <          
+            item
+              Alignment = taRightJustify
+              Title.Alignment = taRightJustify
+              Title.Caption = 'Frequency'
+              Width = 104
+            end          
+            item
+              Title.Caption = '   Circuit'
+              Width = 104
+            end          
+            item
+              Alignment = taCenter
+              Title.Alignment = taCenter
+              Title.Caption = 'R'
+              Width = 104
+            end          
+            item
+              Alignment = taCenter
+              Title.Alignment = taCenter
+              Title.Caption = 'C / L'
+              Width = 104
+            end          
+            item
+              Alignment = taCenter
+              Title.Alignment = taCenter
+              Title.Caption = 'Behavior'
+              Width = 104
+            end          
+            item
+              Alignment = taCenter
+              Title.Alignment = taCenter
+              Title.Caption = 'tan / Q'
+              Width = 104
+            end          
+            item
+              Alignment = taCenter
+              Title.Alignment = taCenter
+              Title.Caption = 'Z'
+              Width = 103
+            end          
+            item
+              Title.Caption = 'Band:U:I'
+              Width = 103
+            end>
+          FadeUnfocusedSelection = True
+          FixedColor = clGradientInactiveCaption
+          FixedCols = 0
+          Flat = True
+          Options = [goFixedHorzLine, goRowSelect, goThumbTracking, goSmoothScroll]
+          ParentFont = False
+          RowCount = 6
+          TabOrder = 3
+          UseXORFeatures = True
+          OnAfterSelection = sgRLCAfterSelection
+          OnDrawCell = sgRLCDrawCell
+          OnKeyDown = sgRLCKeyDown
+          OnPrepareCanvas = sgRLCPrepareCanvas
+          ColWidths = (
+            104
+            104
+            104
+            104
+            104
+            104
+            103
+            103
+          )
+        end
+        object bvRLC: TBevel
+          Left = 8
+          Height = 2
+          Top = 434
+          Width = 848
+          Constraints.MaxHeight = 2
+          Shape = bsTopLine
+        end
+        object lbHintR: TLabel
+          Left = 8
+          Height = 60
+          Top = 467
+          Width = 848
+          Alignment = taCenter
+          Caption = 'Press Space to freeze current values. Shortcuts [ A-S-D-F-G-H | J-K-L | R ]'#13#10'Big numbers are displaying data from the selected row'#13#10'Click on the value to copy it to clipboard'
+          ParentColor = False
+        end
+        object lbLogged: TLabel
+          Left = 8
+          Height = 616
+          Top = 16
+          Width = 52
+          Align = alLeft
+          Caption = 'log add'
+          Font.Color = clHighlight
+          Layout = tlBottom
+          ParentFont = False
+          Visible = False
+        end
+        object pCalRLC: TPanel
+          Left = 116
+          Height = 66
+          Top = 558
+          Width = 631
+          AutoSize = True
+          BorderSpacing.CellAlignHorizontal = ccaCenter
+          BevelOuter = bvNone
+          ChildSizing.LeftRightSpacing = 20
+          ChildSizing.TopBottomSpacing = 6
+          ChildSizing.HorizontalSpacing = 30
+          ChildSizing.VerticalSpacing = 6
+          ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ChildSizing.ControlsPerLine = 2
+          ClientHeight = 66
+          ClientWidth = 631
+          Color = clForm
+          ParentBackground = False
+          ParentColor = False
+          TabOrder = 4
+          Visible = False
+          object lbCalBandSet: TLabel
+            Left = 20
+            Height = 20
+            Top = 6
+            Width = 135
+            Caption = 'Set measuring band:'
+            Color = clForm
+            Layout = tlCenter
+            ParentColor = False
+          end
+          object pSwitchBand: TPanel
+            Left = 21
+            Height = 28
+            Top = 32
+            Width = 132
+            AutoSize = True
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            BevelOuter = bvNone
+            ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+            ChildSizing.Layout = cclTopToBottomThenLeftToRight
+            ChildSizing.ControlsPerLine = 2
+            ClientHeight = 28
+            ClientWidth = 132
+            ParentBackground = False
+            TabOrder = 0
+            object tbSwitchBand: TToolBar
+              Left = 0
+              Height = 28
+              Top = 0
+              Width = 132
+              Align = alNone
+              ButtonHeight = 28
+              ButtonWidth = 28
+              Color = cl3DLight
+              EdgeBorders = []
+              Indent = 0
+              ParentColor = False
+              ShowCaptions = True
+              TabOrder = 0
+              object ToolButton35: TToolButton
+                Cursor = crHandPoint
+                Left = 0
+                Top = 0
+                Action = acBandAuto
+              end
+              object ToolButton36: TToolButton
+                Cursor = crHandPoint
+                Left = 48
+                Top = 0
+                Action = acBand1
+              end
+              object ToolButton37: TToolButton
+                Cursor = crHandPoint
+                Left = 76
+                Top = 0
+                Action = acBand2
+              end
+              object ToolButton38: TToolButton
+                Cursor = crHandPoint
+                Left = 104
+                Top = 0
+                Action = acBand3
+              end
+            end
+          end
+          object lbCalBandGet: TLabel
+            Left = 185
+            Height = 20
+            Top = 6
+            Width = 154
+            Caption = 'Gotten meas. band/U/I:'
+            Color = clForm
+            Layout = tlCenter
+            ParentColor = False
+            Visible = False
+          end
+          object lbValueBUI: TLabel
+            Left = 185
+            Height = 28
+            Top = 32
+            Width = 154
+            Caption = 'Bui=1234'
+            Color = clForm
+            Layout = tlCenter
+            ParentColor = False
+            Visible = False
+          end
+          object lbCalRLCDo: TLabel
+            Left = 369
+            Height = 20
+            Top = 6
+            Width = 242
+            Caption = 'RLC-meter calibration:'
+            Layout = tlCenter
+          end
+          object pCalibrateRLC: TPanel
+            Left = 369
+            Height = 28
+            Top = 32
+            Width = 242
+            AutoSize = True
+            BevelOuter = bvNone
+            ChildSizing.HorizontalSpacing = 10
+            ChildSizing.VerticalSpacing = 10
+            ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+            ChildSizing.EnlargeVertical = crsHomogenousChildResize
+            ChildSizing.Layout = cclTopToBottomThenLeftToRight
+            ChildSizing.ControlsPerLine = 1
+            ClientHeight = 28
+            ClientWidth = 242
+            ParentBackground = False
+            TabOrder = 1
+            object sbCalibrateOS: TSpeedButton
+              Cursor = crHandPoint
+              Left = 0
+              Height = 28
+              Top = 0
+              Width = 94
+              Action = acCalOS
+              AutoSize = True
+              Flat = True
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              ParentFont = False
+            end
+            object sbCalibrateOSL: TSpeedButton
+              Cursor = crHandPoint
+              Left = 104
+              Height = 28
+              Top = 0
+              Width = 138
+              Action = acCalOSL
+              AutoSize = True
+              Flat = True
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              ParentFont = False
+            end
+          end
+        end
+        object lbHold: TLabel
+          Left = 809
+          Height = 616
+          Top = 16
+          Width = 47
+          Align = alRight
+          Alignment = taRightJustify
+          Caption = 'holded'
+          Font.Color = clHighlight
+          Layout = tlBottom
+          ParentFont = False
+          Visible = False
+        end
+      end
+      object tsVoltmeter: TTabSheet
+        Caption = 'Voltmeter'
+        ChildSizing.LeftRightSpacing = 4
+        ChildSizing.TopBottomSpacing = 16
+        ChildSizing.HorizontalSpacing = 4
+        ChildSizing.VerticalSpacing = 8
+        ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+        ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ClientHeight = 648
+        ClientWidth = 864
+        object lbVoltage: TLabel
+          Left = 4
+          Height = 36
+          Top = 9
+          Width = 856
+          Alignment = taCenter
+          Caption = 'Voltage'
+          Font.Height = 36
+          ParentColor = False
+          ParentFont = False
+        end
+        object pVoltage: TPanel
+          Left = 4
+          Height = 62
+          Top = 54
+          Width = 856
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.LeftRightSpacing = 32
+          ChildSizing.HorizontalSpacing = 32
+          ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ChildSizing.ControlsPerLine = 2
+          ClientHeight = 62
+          ClientWidth = 856
+          FullRepaint = False
+          ParentBackground = False
+          TabOrder = 0
+          object lbValueVrms: TLabel
+            Left = 122
+            Height = 42
+            Top = 0
+            Width = 119
+            Alignment = taCenter
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            Caption = '12.345 V'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelVrms: TLabel
+            Left = 122
+            Height = 20
+            Top = 42
+            Width = 119
+            Alignment = taCenter
+            Caption = 'RMS'
+            ParentColor = False
+          end
+          object lbValueVavg: TLabel
+            Left = 363
+            Height = 42
+            Top = 0
+            Width = 131
+            Alignment = taCenter
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            Caption = '-12.345 V'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelVavg: TLabel
+            Left = 363
+            Height = 20
+            Top = 42
+            Width = 131
+            Alignment = taCenter
+            Caption = 'average'
+            ParentColor = False
+          end
+          object lbValueVpp: TLabel
+            Left = 616
+            Height = 42
+            Top = 0
+            Width = 119
+            Alignment = taCenter
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            Caption = '12.345 V'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelVpp: TLabel
+            Left = 616
+            Height = 20
+            Top = 42
+            Width = 119
+            Alignment = taCenter
+            Caption = 'peak-to-peak'
+            ParentColor = False
+          end
+        end
+        object bvVoltage: TBevel
+          Left = 4
+          Height = 2
+          Top = 125
+          Width = 856
+          Constraints.MaxHeight = 2
+          Shape = bsTopLine
+        end
+        object lbFrequency: TLabel
+          Left = 4
+          Height = 36
+          Top = 136
+          Width = 856
+          Alignment = taCenter
+          Caption = 'Frequency meter'
+          Font.Height = 36
+          ParentColor = False
+          ParentFont = False
+        end
+        object pFreqFT: TPanel
+          Left = 4
+          Height = 62
+          Top = 181
+          Width = 856
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.HorizontalSpacing = 64
+          ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+          ChildSizing.Layout = cclLeftToRightThenTopToBottom
+          ChildSizing.ControlsPerLine = 2
+          ClientHeight = 62
+          ClientWidth = 856
+          FullRepaint = False
+          ParentBackground = False
+          TabOrder = 1
+          object pFrequency: TPanel
+            Left = 87
+            Height = 62
+            Top = 0
+            Width = 254
+            AutoSize = True
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            BevelOuter = bvNone
+            ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+            ChildSizing.Layout = cclTopToBottomThenLeftToRight
+            ChildSizing.ControlsPerLine = 2
+            ClientHeight = 62
+            ClientWidth = 254
+            FullRepaint = False
+            ParentBackground = False
+            TabOrder = 0
+            object lbValueF: TLabel
+              Left = 0
+              Height = 42
+              Top = 0
+              Width = 254
+              Alignment = taRightJustify
+              Caption = '12 345 678,901 Hz'
+              Font.Height = 44
+              ParentColor = False
+              ParentFont = False
+            end
+            object lbLabelF: TLabel
+              Left = 0
+              Height = 20
+              Top = 42
+              Width = 254
+              Alignment = taRightJustify
+              Caption = 'frequency'
+              ParentColor = False
+            end
+          end
+          object pPeriod: TPanel
+            Left = 579
+            Height = 62
+            Top = 0
+            Width = 190
+            AutoSize = True
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            BevelOuter = bvNone
+            ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+            ChildSizing.Layout = cclTopToBottomThenLeftToRight
+            ChildSizing.ControlsPerLine = 2
+            ClientHeight = 62
+            ClientWidth = 190
+            FullRepaint = False
+            ParentBackground = False
+            TabOrder = 1
+            object lbValueT: TLabel
+              Left = 0
+              Height = 42
+              Top = 0
+              Width = 190
+              Caption = '123,456 78 us'
+              Font.Height = 44
+              ParentColor = False
+              ParentFont = False
+            end
+            object lbLabelT: TLabel
+              Left = 0
+              Height = 20
+              Top = 42
+              Width = 190
+              Caption = 'period'
+              ParentColor = False
+            end
+          end
+        end
+        object pFreqDN: TPanel
+          Left = 4
+          Height = 62
+          Top = 251
+          Width = 856
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.HorizontalSpacing = 48
+          ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ChildSizing.ControlsPerLine = 2
+          ClientHeight = 62
+          ClientWidth = 856
+          FullRepaint = False
+          ParentBackground = False
+          TabOrder = 2
+          object lbValueD: TLabel
+            Left = 108
+            Height = 42
+            Top = 0
+            Width = 91
+            Alignment = taRightJustify
+            BorderSpacing.CellAlignHorizontal = ccaRightBottom
+            Caption = '12.3 %'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelD: TLabel
+            Left = 0
+            Height = 20
+            Top = 42
+            Width = 199
+            Alignment = taRightJustify
+            Caption = 'duty cycle'
+            ParentColor = False
+          end
+          object pSpace1: TPanel
+            Left = 247
+            Height = 0
+            Top = 0
+            Width = 109
+            BevelOuter = bvNone
+            ParentBackground = False
+            TabOrder = 0
+          end
+          object pSpace2: TPanel
+            Left = 247
+            Height = 0
+            Top = 42
+            Width = 109
+            BevelOuter = bvNone
+            ParentBackground = False
+            TabOrder = 1
+          end
+          object sbRstCnt: TSpeedButton
+            Left = 458
+            Height = 42
+            Top = 0
+            Width = 36
+            Action = acResetCounter
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            Flat = True
+            Images = imActive
+            ImageIndex = 15
+            ShowCaption = False
+          end
+          object lbLabelRS: TLabel
+            Left = 404
+            Height = 20
+            Top = 42
+            Width = 144
+            Alignment = taCenter
+            Caption = 'reset'
+            ParentColor = False
+          end
+          object lbValueN: TLabel
+            Left = 596
+            Height = 42
+            Top = 0
+            Width = 260
+            Caption = '12 345 678'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelN: TLabel
+            Left = 596
+            Height = 20
+            Top = 42
+            Width = 260
+            Caption = 'pulse counter'
+            ParentColor = False
+          end
+        end
+        object bvFrequency: TBevel
+          Left = 4
+          Height = 2
+          Top = 321
+          Width = 856
+          Constraints.MaxHeight = 2
+          Shape = bsTopLine
+        end
+        object lbHintV: TLabel
+          Left = 4
+          Height = 60
+          Top = 331
+          Width = 856
+          Alignment = taCenter
+          Caption = 'Click Reset button [ R ] to clear pulse counter'#13#10'Press Space to freeze current values'#13#10'Click on the value to copy it to clipboard'
+          ParentColor = False
+        end
+        object pCalUF: TPanel
+          Left = 47
+          Height = 225
+          Top = 399
+          Width = 770
+          BorderSpacing.CellAlignHorizontal = ccaCenter
+          BevelOuter = bvNone
+          ChildSizing.LeftRightSpacing = 20
+          ChildSizing.TopBottomSpacing = 6
+          ChildSizing.HorizontalSpacing = 20
+          ChildSizing.VerticalSpacing = 6
+          ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+          ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclLeftToRightThenTopToBottom
+          ChildSizing.ControlsPerLine = 3
+          ClientHeight = 225
+          ClientWidth = 770
+          Color = clForm
+          ParentBackground = False
+          ParentColor = False
+          TabOrder = 3
+          Visible = False
+          object gbCalUlow: TGroupBox
+            Left = 20
+            Height = 213
+            Top = 6
+            Width = 230
+            Caption = 'Voltmeter zero point'
+            ChildSizing.LeftRightSpacing = 10
+            ChildSizing.TopBottomSpacing = 6
+            ChildSizing.HorizontalSpacing = 6
+            ChildSizing.VerticalSpacing = 6
+            ChildSizing.EnlargeHorizontal = crsScaleChilds
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ChildSizing.ControlsPerLine = 1
+            ClientHeight = 188
+            ClientWidth = 226
+            Constraints.MaxWidth = 230
+            Constraints.MinWidth = 230
+            ParentBackground = False
+            TabOrder = 0
+            object lbCalUlow: TLabel
+              Left = 10
+              Height = 100
+              Top = 40
+              Width = 206
+              Align = alClient
+              AutoSize = False
+              Caption = '1. Short tweezers tips.'#13#10'2. Wait a few seconds.'#13#10'3. Press button below.'
+              Font.Color = clGrayText
+              ParentFont = False
+              WordWrap = True
+            end
+            object sbCalUlow: TSpeedButton
+              Left = 10
+              Height = 36
+              Top = 146
+              Width = 206
+              Action = acCalUlow
+              Align = alBottom
+              AutoSize = True
+              Flat = True
+              Images = imActive
+              ImageIndex = 18
+            end
+            object edCalUlow: TEdit
+              Left = 10
+              Height = 28
+              Top = 6
+              Width = 206
+              Align = alTop
+              ReadOnly = True
+              TabOrder = 0
+              Text = '0 V'
+            end
+          end
+          object gbCalUhigh: TGroupBox
+            Left = 270
+            Height = 213
+            Top = 6
+            Width = 230
+            Caption = 'Voltmeter high point'
+            ChildSizing.LeftRightSpacing = 10
+            ChildSizing.TopBottomSpacing = 6
+            ChildSizing.HorizontalSpacing = 6
+            ChildSizing.VerticalSpacing = 6
+            ChildSizing.EnlargeHorizontal = crsScaleChilds
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ChildSizing.ControlsPerLine = 1
+            ClientHeight = 188
+            ClientWidth = 226
+            Constraints.MaxWidth = 230
+            Constraints.MinWidth = 230
+            ParentBackground = False
+            TabOrder = 1
+            object lbCalUhigh: TLabel
+              Left = 10
+              Height = 100
+              Top = 40
+              Width = 206
+              Align = alClient
+              AutoSize = False
+              Caption = '1. Apply external voltage specified above in range of 5–27 V to tweezers tips.'#13#10'2. Wait a few seconds.'#13#10'3. Press button below.'
+              Font.Color = clGrayText
+              ParentFont = False
+              WordWrap = True
+            end
+            object sbCalUhigh: TSpeedButton
+              Left = 10
+              Height = 36
+              Top = 146
+              Width = 206
+              Action = acCalUhigh
+              Align = alBottom
+              AutoSize = True
+              Flat = True
+              Images = imActive
+              ImageIndex = 18
+            end
+            object pCalUVoltage: TPanel
+              Left = 10
+              Height = 28
+              Top = 6
+              Width = 206
+              Align = alTop
+              AutoSize = True
+              BevelOuter = bvNone
+              ChildSizing.HorizontalSpacing = 10
+              ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+              ClientHeight = 28
+              ClientWidth = 206
+              ParentBackground = False
+              TabOrder = 0
+              object fseCalUhigh: TFloatSpinEdit
+                Left = 0
+                Height = 28
+                Top = 0
+                Width = 120
+                Align = alClient
+                DecimalPlaces = 0
+                MaxValue = 27
+                MinValue = 5
+                OnChange = actionCalibrateExecute
+                TabOrder = 0
+                Value = 26
+              end
+              object cbCalU26Out: TCheckBox
+                Left = 130
+                Height = 28
+                Hint = 'This check box enables the output of voltage of 26 V'#13#10'at constant current of 1 mA. This can be used to calibrate'#13#10'against reference voltmeter (using potentiometer if necessary)'
+                Top = 0
+                Width = 76
+                Align = alRight
+                Caption = '26 V out'
+                TabOrder = 1
+                OnChange = actionCalibrateExecute
+              end
+            end
+          end
+          object gbCalXtal: TGroupBox
+            Left = 520
+            Height = 213
+            Top = 6
+            Width = 230
+            Caption = 'Xtal frequency'
+            ChildSizing.LeftRightSpacing = 10
+            ChildSizing.TopBottomSpacing = 6
+            ChildSizing.HorizontalSpacing = 6
+            ChildSizing.VerticalSpacing = 6
+            ChildSizing.EnlargeHorizontal = crsScaleChilds
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ChildSizing.ControlsPerLine = 1
+            ClientHeight = 188
+            ClientWidth = 226
+            Constraints.MaxWidth = 230
+            Constraints.MinWidth = 230
+            ParentBackground = False
+            TabOrder = 2
+            object sbCalXtal: TSpeedButton
+              Left = 10
+              Height = 36
+              Top = 146
+              Width = 206
+              Action = acCalXtal
+              Align = alBottom
+              AutoSize = True
+              Flat = True
+              Images = imActive
+              ImageIndex = 18
+            end
+            object lbCalXtal: TLabel
+              Left = 10
+              Height = 100
+              Top = 40
+              Width = 206
+              Align = alClient
+              AutoSize = False
+              Caption = 'Set reference Xtal true frequency in 7990–8010 kHz range'
+              Font.Color = clGrayText
+              ParentFont = False
+              WordWrap = True
+            end
+            object fseCalXtal: TFloatSpinEdit
+              Left = 10
+              Height = 28
+              Top = 6
+              Width = 206
+              Align = alTop
+              DecimalPlaces = 4
+              Increment = 0.0001
+              MaxValue = 8010
+              MinValue = 7990
+              OnChange = actionCalibrateExecute
+              TabOrder = 0
+              Value = 8000
+            end
+          end
+        end
+      end
+      object tsDiodeTest: TTabSheet
+        Caption = 'Diode'
+        ChildSizing.LeftRightSpacing = 4
+        ChildSizing.TopBottomSpacing = 16
+        ChildSizing.HorizontalSpacing = 4
+        ChildSizing.VerticalSpacing = 16
+        ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+        ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ClientHeight = 648
+        ClientWidth = 864
+        object lbDiode: TLabel
+          Left = 4
+          Height = 36
+          Top = 49
+          Width = 856
+          Alignment = taCenter
+          Caption = 'Semiconductor tester'
+          Font.Height = 36
+          ParentColor = False
+          ParentFont = False
+        end
+        object imgDiode: TImage
+          Tag = 3
+          Left = 368
+          Height = 90
+          Top = 134
+          Width = 128
+          BorderSpacing.CellAlignHorizontal = ccaCenter
+          Center = True
+          Constraints.MaxHeight = 90
+          Constraints.MaxWidth = 128
+          Constraints.MinHeight = 90
+          Constraints.MinWidth = 128
+          Proportional = True
+          StretchOutEnabled = False
+          StretchInEnabled = False
+        end
+        object pDiode: TPanel
+          Left = 4
+          Height = 62
+          Top = 273
+          Width = 856
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.HorizontalSpacing = 32
+          ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ChildSizing.ControlsPerLine = 2
+          ClientHeight = 62
+          ClientWidth = 856
+          FullRepaint = False
+          ParentBackground = False
+          TabOrder = 0
+          object lbValueVd: TLabel
+            Left = 357
+            Height = 42
+            Top = 0
+            Width = 143
+            Alignment = taCenter
+            Caption = '-12.345 V'
+            Font.Height = 44
+            ParentColor = False
+            ParentFont = False
+          end
+          object lbLabelVd: TLabel
+            Left = 357
+            Height = 20
+            Top = 42
+            Width = 143
+            Alignment = taCenter
+            Caption = 'junction voltage drop'
+            ParentColor = False
+          end
+        end
+        object pSwitchOffsetX: TPanel
+          Left = 4
+          Height = 60
+          Top = 384
+          Width = 856
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.TopBottomSpacing = 4
+          ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ClientHeight = 60
+          ClientWidth = 856
+          ParentBackground = False
+          TabOrder = 1
+          object pSwitchOffset: TPanel
+            Left = 301
+            Height = 52
+            Top = 4
+            Width = 255
+            AutoSize = True
+            BevelOuter = bvNone
+            ChildSizing.HorizontalSpacing = 10
+            ChildSizing.VerticalSpacing = 4
+            ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ClientHeight = 52
+            ClientWidth = 255
+            ParentBackground = False
+            TabOrder = 0
+            object tbSwitchOffset: TToolBar
+              Left = 68
+              Height = 28
+              Top = 0
+              Width = 119
+              Align = alNone
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              ButtonHeight = 28
+              ButtonWidth = 0
+              Caption = 'ToolBar1'
+              EdgeBorders = []
+              ShowCaptions = True
+              TabOrder = 0
+              Transparent = True
+              object ToolButton17: TToolButton
+                Left = 1
+                Top = 0
+                Action = acDiodeBiasOff
+              end
+              object ToolButton18: TToolButton
+                Left = 31
+                Top = 0
+                Action = acDiodeBias6V
+              end
+              object ToolButton25: TToolButton
+                Left = 71
+                Top = 0
+                Action = acDiodeBias26V
+              end
+            end
+            object lbOffset: TLabel
+              Left = 0
+              Height = 20
+              Top = 32
+              Width = 255
+              Alignment = taCenter
+              Caption = 'Constant current (+1 mA) voltage limit'
+              Layout = tlCenter
+              ParentColor = False
+            end
+          end
+        end
+        object bvDiode: TBevel
+          Left = 4
+          Height = 2
+          Top = 493
+          Width = 856
+          Constraints.MaxHeight = 2
+          Shape = bsTopLine
+        end
+        object lbHintD: TLabel
+          Left = 4
+          Height = 60
+          Top = 544
+          Width = 856
+          Alignment = taCenter
+          Caption = 'Set preferred offset voltage limit to correctly test sc device'#13#10'Press Space to freeze current values. Shortcuts [ A-S-D ]'#13#10'Click on the value to copy it to clipboard'
+        end
+      end
+      object tsGenerator: TTabSheet
+        Caption = 'Generator'
+        ChildSizing.LeftRightSpacing = 4
+        ChildSizing.TopBottomSpacing = 16
+        ChildSizing.HorizontalSpacing = 4
+        ChildSizing.VerticalSpacing = 16
+        ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+        ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ClientHeight = 648
+        ClientWidth = 864
+        object lbGenerator: TLabel
+          Left = 4
+          Height = 36
+          Top = 39
+          Width = 856
+          Alignment = taCenter
+          Caption = 'Simple functional generator'
+          Font.Height = 36
+          ParentColor = False
+          ParentFont = False
+        end
+        object imgGen: TImage
+          Tag = 8
+          Left = 368
+          Height = 90
+          Top = 114
+          Width = 128
+          BorderSpacing.CellAlignHorizontal = ccaCenter
+          Center = True
+          Constraints.MaxHeight = 90
+          Constraints.MaxWidth = 128
+          Constraints.MinHeight = 90
+          Constraints.MinWidth = 128
+          Proportional = True
+          StretchOutEnabled = False
+          StretchInEnabled = False
+        end
+        object pGenParamX: TPanel
+          Left = 4
+          Height = 74
+          Top = 243
+          Width = 856
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.HorizontalSpacing = 32
+          ChildSizing.VerticalSpacing = 4
+          ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ChildSizing.ControlsPerLine = 2
+          ClientHeight = 74
+          ClientWidth = 856
+          FullRepaint = False
+          ParentBackground = False
+          TabOrder = 0
+          object pGenParam: TPanel
+            Left = 170
+            Height = 50
+            Top = 0
+            Width = 517
+            BevelOuter = bvNone
+            ChildSizing.TopBottomSpacing = 4
+            ChildSizing.HorizontalSpacing = 16
+            ChildSizing.Layout = cclTopToBottomThenLeftToRight
+            ClientHeight = 50
+            ClientWidth = 517
+            ParentBackground = False
+            TabOrder = 0
+            object lbGenDec: TLabel
+              Left = 0
+              Height = 42
+              Top = 4
+              Width = 59
+              Alignment = taCenter
+              Caption = 'decrease'
+              Layout = tlCenter
+              ParentColor = False
+            end
+            object lbGenDec10: TLabel
+              Cursor = crHandPoint
+              Left = 75
+              Height = 42
+              Top = 4
+              Width = 60
+              Alignment = taCenter
+              Caption = '-10 steps'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+              OnClick = linkActionExecute
+            end
+            object sbGenDec: TSpeedButton
+              Left = 151
+              Height = 42
+              Top = 4
+              Width = 36
+              Action = acGenDec
+              Flat = True
+              Images = imActive
+              ImageIndex = 17
+              ShowCaption = False
+            end
+            object lbValueGV: TLabel
+              Left = 203
+              Height = 42
+              Top = 4
+              Width = 112
+              Alignment = taCenter
+              BorderSpacing.CellAlignVertical = ccaCenter
+              Caption = '1234 Hz'
+              Font.Height = 44
+              ParentColor = False
+              ParentFont = False
+            end
+            object sbGenInc: TSpeedButton
+              Left = 331
+              Height = 42
+              Top = 4
+              Width = 36
+              Action = acGenInc
+              Flat = True
+              Images = imActive
+              ImageIndex = 16
+              ShowCaption = False
+            end
+            object lbGenInc10: TLabel
+              Cursor = crHandPoint
+              Left = 383
+              Height = 42
+              Top = 4
+              Width = 64
+              Alignment = taCenter
+              Caption = '+10 steps'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+              OnClick = linkActionExecute
+            end
+            object lbGenInc: TLabel
+              Left = 463
+              Height = 42
+              Top = 4
+              Width = 54
+              Alignment = taCenter
+              Caption = 'increase'
+              Layout = tlCenter
+              ParentColor = False
+            end
+          end
+          object lbValueGP: TLabel
+            Left = 170
+            Height = 20
+            Top = 54
+            Width = 517
+            Alignment = taCenter
+            Caption = 'frequency'
+            ParentColor = False
+          end
+        end
+        object pSwitchGen: TPanel
+          Left = 4
+          Height = 54
+          Top = 356
+          Width = 856
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.VerticalSpacing = 6
+          ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclLeftToRightThenTopToBottom
+          ChildSizing.ControlsPerLine = 1
+          ClientHeight = 54
+          ClientWidth = 856
+          ParentBackground = False
+          TabOrder = 1
+          object tbSwitchGen: TToolBar
+            Left = 246
+            Height = 28
+            Top = 0
+            Width = 364
+            Align = alNone
+            ButtonHeight = 28
+            ButtonWidth = 28
+            Caption = 'ToolBar1'
+            EdgeBorders = []
+            ShowCaptions = True
+            TabOrder = 0
+            Transparent = True
+            object ToolButton10: TToolButton
+              Left = 1
+              Top = 0
+              Action = acGenSine30
+            end
+            object ToolButton6: TToolButton
+              Left = 52
+              Top = 0
+              Action = acGenSine300
+            end
+            object ToolButton30: TToolButton
+              Left = 111
+              Top = 0
+              Action = acGenSine3000
+            end
+            object ToolButton11: TToolButton
+              Left = 141
+              Top = 0
+              Action = acGenPwm50
+            end
+            object ToolButton31: TToolButton
+              Left = 188
+              Top = 0
+              Action = acGenPwm2k
+            end
+            object ToolButton32: TToolButton
+              Left = 234
+              Top = 0
+              Action = acGenPwm50k
+            end
+            object ToolButton12: TToolButton
+              Left = 288
+              Top = 0
+              Action = acGenSerial
+            end
+            object ToolButton13: TToolButton
+              Left = 319
+              Top = 0
+              Action = acGenNoise
+            end
+          end
+          object pSwitchGenL: TPanel
+            Left = 246
+            Height = 20
+            Top = 34
+            Width = 364
+            BevelOuter = bvNone
+            ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+            ChildSizing.Layout = cclTopToBottomThenLeftToRight
+            ChildSizing.ControlsPerLine = 1
+            ClientHeight = 20
+            ClientWidth = 364
+            ParentBackground = False
+            TabOrder = 1
+            object lbSwitchGL1: TLabel
+              Left = 0
+              Height = 20
+              Top = 0
+              Width = 55
+              Alignment = taRightJustify
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Caption = '└────'
+              Font.Name = 'Arial'
+              ParentFont = False
+            end
+            object lbSwitchGL2: TLabel
+              Left = 55
+              Height = 20
+              Top = 0
+              Width = 31
+              Alignment = taCenter
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Caption = 'SINE'
+            end
+            object lbSwitchGL3: TLabel
+              Left = 86
+              Height = 20
+              Top = 0
+              Width = 55
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Caption = '────┘'
+              Font.Name = 'Arial'
+              ParentFont = False
+            end
+            object lbSwitchGL4: TLabel
+              Left = 141
+              Height = 20
+              Top = 0
+              Width = 55
+              Alignment = taRightJustify
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Caption = '└────'
+              Font.Name = 'Arial'
+              ParentFont = False
+            end
+            object lbSwitchGL5: TLabel
+              Left = 196
+              Height = 20
+              Top = 0
+              Width = 35
+              Alignment = taCenter
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Caption = 'PWM'
+            end
+            object lbSwitchGL6: TLabel
+              Left = 231
+              Height = 20
+              Top = 0
+              Width = 55
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Caption = '────┘'
+              Font.Name = 'Arial'
+              ParentFont = False
+            end
+            object lbSwitchGL7: TLabel
+              Left = 286
+              Height = 20
+              Top = 0
+              Width = 36
+              Alignment = taCenter
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Caption = 'UART'
+            end
+            object lbSwitchGL8: TLabel
+              Left = 322
+              Height = 20
+              Top = 0
+              Width = 42
+              Alignment = taCenter
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Caption = 'NOISE'
+            end
+          end
+        end
+        object lbGenHint: TLabel
+          Left = 4
+          Height = 20
+          Top = 449
+          Width = 856
+          Alignment = taCenter
+          Caption = 'lbGenHint'
+          Font.Color = clGrayText
+          ParentFont = False
+        end
+        object bvGenerator: TBevel
+          Left = 4
+          Height = 2
+          Top = 508
+          Width = 856
+          Constraints.MaxHeight = 2
+          Shape = bsTopLine
+        end
+        object lbHintG: TLabel
+          Left = 4
+          Height = 60
+          Top = 549
+          Width = 856
+          Alignment = taCenter
+          Caption = 'Select generator mode and set variable parameter by +/- buttons'#13#10'Press Space to freeze current values. Shortcuts [ A-S-D-F-G-H-J-K | M-<->-? ]'#13#10'Click on the value to copy it to clipboard'
+        end
+      end
+      object tsSettings: TTabSheet
+        Caption = 'Settings'
+        ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+        ChildSizing.EnlargeVertical = crsHomogenousChildResize
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ChildSizing.ControlsPerLine = 1
+        ClientHeight = 648
+        ClientWidth = 864
+        object pSettings: TPanel
+          Left = 0
+          Height = 537
+          Top = 0
+          Width = 864
+          BevelOuter = bvNone
+          ChildSizing.LeftRightSpacing = 20
+          ChildSizing.TopBottomSpacing = 30
+          ChildSizing.HorizontalSpacing = 30
+          ChildSizing.VerticalSpacing = 30
+          ChildSizing.EnlargeHorizontal = crsScaleChilds
+          ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclLeftToRightThenTopToBottom
+          ChildSizing.ControlsPerLine = 2
+          ClientHeight = 537
+          ClientWidth = 864
+          ParentBackground = False
+          TabOrder = 0
+          object pSettingsT1: TPanel
+            Left = 20
+            Height = 186
+            Top = 54
+            Width = 412
+            AutoSize = True
+            BevelOuter = bvNone
+            ChildSizing.VerticalSpacing = 6
+            ChildSizing.EnlargeHorizontal = crsScaleChilds
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ClientHeight = 186
+            ClientWidth = 412
+            ParentBackground = False
+            TabOrder = 0
+            object pSettingsTC1: TPanel
+              Left = 0
+              Height = 24
+              Top = 0
+              Width = 412
+              BevelOuter = bvNone
+              ChildSizing.LeftRightSpacing = 4
+              ChildSizing.TopBottomSpacing = 2
+              ChildSizing.Layout = cclLeftToRightThenTopToBottom
+              ClientHeight = 24
+              ClientWidth = 412
+              Color = clForm
+              ParentBackground = False
+              ParentColor = False
+              TabOrder = 0
+              object lbSettingsTC1: TLabel
+                Left = 4
+                Height = 20
+                Top = 2
+                Width = 63
+                Caption = 'Interface'
+                Font.Style = [fsBold]
+                ParentFont = False
+              end
+            end
+            object pSBlock1: TPanel
+              Left = 0
+              Height = 156
+              Top = 30
+              Width = 412
+              BevelOuter = bvNone
+              ChildSizing.HorizontalSpacing = 10
+              ChildSizing.VerticalSpacing = 6
+              ChildSizing.Layout = cclLeftToRightThenTopToBottom
+              ChildSizing.ControlsPerLine = 2
+              ClientHeight = 156
+              ClientWidth = 412
+              ParentBackground = False
+              TabOrder = 1
+              object cbLanguage: TComboBox
+                Left = 0
+                Height = 28
+                Top = 0
+                Width = 125
+                ItemHeight = 20
+                ItemIndex = 0
+                Items.Strings = (
+                  'English'
+                )
+                Style = csDropDownList
+                TabOrder = 0
+                Text = 'English'
+              end
+              object lbLanguage: TLabel
+                Left = 135
+                Height = 28
+                Top = 0
+                Width = 198
+                Caption = 'Language'
+                Layout = tlCenter
+              end
+              object cbTheme: TComboBox
+                Left = 0
+                Height = 28
+                Top = 34
+                Width = 125
+                ItemHeight = 20
+                Style = csDropDownList
+                TabOrder = 1
+              end
+              object lbTheme: TLabel
+                Left = 135
+                Height = 28
+                Hint = 'Theme will be applied on next app startup!'
+                Top = 34
+                Width = 198
+                Caption = 'Theme (Windows 1809+ only)'
+                Layout = tlCenter
+              end
+              object seScale: TSpinEdit
+                Left = 0
+                Height = 28
+                Top = 68
+                Width = 125
+                Increment = 10
+                MaxValue = 200
+                MinValue = 70
+                OnChange = actionExecute
+                TabOrder = 2
+                Value = 100
+              end
+              object lbScale: TLabel
+                Left = 135
+                Height = 28
+                Top = 68
+                Width = 198
+                Caption = 'Scale'
+                Layout = tlCenter
+              end
+              object pSpace3: TPanel
+                Left = 0
+                Height = 24
+                Top = 102
+                Width = 125
+                BevelOuter = bvNone
+                ParentBackground = False
+                TabOrder = 3
+              end
+              object cbSticky: TCheckBox
+                Left = 135
+                Height = 24
+                Hint = 'If checked then window will "stick" to edges of desktop'
+                Top = 102
+                Width = 198
+                Caption = '"Sticky" window'
+                TabOrder = 4
+                OnChange = actionExecute
+              end
+              object pSpace4: TPanel
+                Left = 0
+                Height = 24
+                Top = 132
+                Width = 125
+                BevelOuter = bvNone
+                ParentBackground = False
+                TabOrder = 5
+              end
+              object cbTooltips: TCheckBox
+                Left = 135
+                Height = 24
+                Hint = 'If checked then tooltips are shown at bottom of mode pages'
+                Top = 132
+                Width = 198
+                Caption = 'Show page tooltips'
+                Checked = True
+                State = cbChecked
+                TabOrder = 6
+                OnChange = actionExecute
+              end
+            end
+          end
+          object pSettingsT2: TPanel
+            Left = 462
+            Height = 186
+            Top = 54
+            Width = 382
+            AutoSize = True
+            BevelOuter = bvNone
+            ChildSizing.VerticalSpacing = 6
+            ChildSizing.EnlargeHorizontal = crsScaleChilds
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ClientHeight = 186
+            ClientWidth = 382
+            ParentBackground = False
+            TabOrder = 1
+            object pSettingsTC2: TPanel
+              Left = 0
+              Height = 24
+              Top = 0
+              Width = 382
+              BevelOuter = bvNone
+              ChildSizing.LeftRightSpacing = 4
+              ChildSizing.TopBottomSpacing = 2
+              ChildSizing.Layout = cclLeftToRightThenTopToBottom
+              ClientHeight = 24
+              ClientWidth = 382
+              Color = clForm
+              ParentBackground = False
+              ParentColor = False
+              TabOrder = 0
+              object lbSettingsTC2: TLabel
+                Left = 4
+                Height = 20
+                Top = 2
+                Width = 98
+                Caption = 'Miscellaneous'
+                Font.Style = [fsBold]
+                ParentFont = False
+              end
+            end
+            object cbHoldOnSpace: TCheckBox
+              Left = 0
+              Height = 24
+              Hint = 'Freeze current values when spacebar pressed'#13#10'Press spacebar again to continue'
+              Top = 30
+              Width = 382
+              Caption = 'Hold by Spacebar click'
+              Checked = True
+              State = cbChecked
+              TabOrder = 1
+              OnChange = actionExecute
+            end
+            object cbHintShow: TCheckBox
+              Left = 0
+              Height = 24
+              Hint = 'Show popup hints when value was copied to clipboard'
+              Top = 60
+              Width = 382
+              Caption = 'Show copying popup hints'
+              Checked = True
+              State = cbChecked
+              TabOrder = 2
+            end
+            object cbTableShow: TCheckBox
+              Left = 0
+              Height = 24
+              Hint = 'Show RLC table when specific measuring frequency is set'
+              Top = 90
+              Width = 382
+              Caption = 'Always show RLC table'
+              Checked = True
+              State = cbChecked
+              TabOrder = 3
+            end
+          end
+          object pSettingsT3: TPanel
+            Left = 20
+            Height = 190
+            Top = 294
+            Width = 412
+            AutoSize = True
+            BevelOuter = bvNone
+            ChildSizing.VerticalSpacing = 6
+            ChildSizing.EnlargeHorizontal = crsScaleChilds
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ClientHeight = 190
+            ClientWidth = 412
+            ParentBackground = False
+            TabOrder = 2
+            object pSettingsTC3: TPanel
+              Left = 0
+              Height = 24
+              Top = 0
+              Width = 412
+              BevelOuter = bvNone
+              ChildSizing.LeftRightSpacing = 4
+              ChildSizing.TopBottomSpacing = 2
+              ChildSizing.Layout = cclLeftToRightThenTopToBottom
+              ClientHeight = 24
+              ClientWidth = 412
+              Color = clForm
+              ParentBackground = False
+              ParentColor = False
+              TabOrder = 0
+              object lbSettingsTC3: TLabel
+                Left = 4
+                Height = 20
+                Top = 2
+                Width = 101
+                Caption = 'Values && units'
+                Font.Style = [fsBold]
+                ParentFont = False
+              end
+            end
+            object pSBlock2: TPanel
+              Left = 0
+              Height = 160
+              Top = 30
+              Width = 412
+              BevelOuter = bvNone
+              ChildSizing.HorizontalSpacing = 10
+              ChildSizing.VerticalSpacing = 6
+              ChildSizing.Layout = cclLeftToRightThenTopToBottom
+              ChildSizing.ControlsPerLine = 2
+              ClientHeight = 160
+              ClientWidth = 412
+              ParentBackground = False
+              TabOrder = 1
+              object cbFonts: TComboBox
+                Left = 0
+                Height = 28
+                Top = 0
+                Width = 125
+                DropDownCount = 12
+                ItemHeight = 20
+                Style = csDropDownList
+                TabOrder = 0
+                OnChange = actionExecute
+                OnEditingDone = actionExecute
+              end
+              object lbFonts: TLabel
+                Left = 135
+                Height = 28
+                Top = 0
+                Width = 133
+                Caption = 'Values font'
+                Layout = tlCenter
+              end
+              object cbUnits: TComboBox
+                Left = 0
+                Height = 28
+                Top = 34
+                Width = 125
+                ItemHeight = 20
+                ItemIndex = 1
+                Items.Strings = (
+                  'Original'
+                  'International'
+                  'Cyrillic'
+                  'Localized'
+                )
+                Style = csDropDownList
+                TabOrder = 1
+                Text = 'International'
+              end
+              object lbUnits: TLabel
+                Left = 135
+                Height = 28
+                Top = 34
+                Width = 133
+                Caption = 'Units and prefixes'
+                Layout = tlCenter
+              end
+              object lbSeparation: TLabel
+                Left = 0
+                Height = 24
+                Top = 68
+                Width = 125
+                Caption = 'Separation:'
+                Layout = tlCenter
+              end
+              object cbUnitsSep: TCheckBox
+                Left = 135
+                Height = 24
+                Hint = 'Show space between value and its unit'
+                Top = 68
+                Width = 133
+                Caption = 'units from values'
+                Checked = True
+                State = cbChecked
+                TabOrder = 2
+              end
+              object cbDecimal: TComboBox
+                Left = 0
+                Height = 28
+                Top = 98
+                Width = 125
+                ItemHeight = 20
+                ItemIndex = 0
+                Items.Strings = (
+                  'Dot'
+                  'Comma'
+                )
+                Style = csDropDownList
+                TabOrder = 3
+                Text = 'Dot'
+              end
+              object lbDecimal: TLabel
+                Left = 135
+                Height = 28
+                Top = 98
+                Width = 133
+                Caption = 'Integer / fraction'
+                Layout = tlCenter
+              end
+              object cbThousand: TComboBox
+                Left = 0
+                Height = 28
+                Top = 132
+                Width = 125
+                ItemHeight = 20
+                ItemIndex = 0
+                Items.Strings = (
+                  'Original'
+                  'None'
+                  'Comma'
+                  'Dot'
+                  'Space'
+                )
+                Style = csDropDownList
+                TabOrder = 4
+                Text = 'Original'
+              end
+              object lbThousand: TLabel
+                Left = 135
+                Height = 28
+                Top = 132
+                Width = 133
+                Caption = 'Thousands'
+                Layout = tlCenter
+              end
+            end
+          end
+          object pSettingsT4: TPanel
+            Left = 462
+            Height = 190
+            Top = 294
+            Width = 382
+            AutoSize = True
+            BevelOuter = bvNone
+            ChildSizing.VerticalSpacing = 6
+            ChildSizing.EnlargeHorizontal = crsScaleChilds
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ClientHeight = 190
+            ClientWidth = 382
+            ParentBackground = False
+            TabOrder = 3
+            object pSettingsTC4: TPanel
+              Left = 0
+              Height = 24
+              Top = 0
+              Width = 382
+              BevelOuter = bvNone
+              ChildSizing.LeftRightSpacing = 4
+              ChildSizing.TopBottomSpacing = 2
+              ChildSizing.Layout = cclLeftToRightThenTopToBottom
+              ClientHeight = 24
+              ClientWidth = 382
+              Color = clForm
+              ParentBackground = False
+              ParentColor = False
+              TabOrder = 0
+              object lbSettingsTC4: TLabel
+                Left = 4
+                Height = 20
+                Top = 2
+                Width = 57
+                Caption = 'Logging'
+                Font.Style = [fsBold]
+                ParentFont = False
+              end
+            end
+            object cbLogEnable: TCheckBox
+              Left = 0
+              Height = 24
+              Top = 30
+              Width = 382
+              Caption = 'Log by Enter click'
+              TabOrder = 1
+              OnChange = actionExecute
+            end
+            object cbLogContinuous: TCheckBox
+              Left = 0
+              Height = 24
+              Hint = 'If checked then Enter click starts log writing with timeout or finishes it.'#13#10'Otherwise each Enter click logs only one current record'
+              Top = 60
+              Width = 382
+              Caption = 'Continuous log writing'
+              TabOrder = 2
+              OnChange = actionExecute
+            end
+            object pSBlock3: TPanel
+              Left = 0
+              Height = 28
+              Top = 90
+              Width = 382
+              BevelOuter = bvNone
+              ChildSizing.HorizontalSpacing = 10
+              ChildSizing.VerticalSpacing = 10
+              ChildSizing.Layout = cclLeftToRightThenTopToBottom
+              ChildSizing.ControlsPerLine = 2
+              ClientHeight = 28
+              ClientWidth = 382
+              ParentBackground = False
+              TabOrder = 3
+              object pLogTimeout: TPanel
+                Left = 0
+                Height = 28
+                Top = 0
+                Width = 141
+                BevelOuter = bvNone
+                ChildSizing.HorizontalSpacing = 6
+                ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+                ChildSizing.Layout = cclTopToBottomThenLeftToRight
+                ClientHeight = 28
+                ClientWidth = 141
+                ParentBackground = False
+                TabOrder = 0
+                object seLogTimeoutMM: TSpinEdit
+                  Left = 0
+                  Height = 28
+                  Top = 0
+                  Width = 63
+                  MaxValue = 999
+                  OnChange = actionExecute
+                  TabOrder = 0
+                end
+                object lbLogTimeColon: TLabel
+                  Left = 69
+                  Height = 28
+                  Top = 0
+                  Width = 3
+                  Caption = ':'
+                  Layout = tlCenter
+                end
+                object seLogTimeoutSS: TSpinEdit
+                  Left = 78
+                  Height = 28
+                  Top = 0
+                  Width = 63
+                  Increment = 5
+                  MaxValue = 59
+                  OnChange = actionExecute
+                  TabOrder = 1
+                  Value = 10
+                end
+              end
+              object lbLogTime: TLabel
+                Left = 151
+                Height = 28
+                Top = 0
+                Width = 159
+                Caption = 'Logging timeout, mm:ss'
+                Layout = tlCenter
+              end
+            end
+            object dlgFileLog: TFileNameEdit
+              Left = 0
+              Height = 28
+              Top = 124
+              Width = 382
+              FileName = 'dlgFileLog'
+              DialogKind = dkSave
+              Filter = 'Log text files|*.log; *.txt|All files|*.*'
+              FilterIndex = 0
+              HideDirectories = False
+              ButtonHint = 'Set log file'
+              ButtonWidth = 29
+              DirectInput = False
+              NumGlyphs = 1
+              Color = clForm
+              MaxLength = 0
+              TabOrder = 4
+              OnChange = actionExecute
+              Text = 'dlgFileLog'
+            end
+            object lbLogOpen: TLabel
+              Cursor = crHandPoint
+              Left = 0
+              Height = 20
+              Top = 158
+              Width = 382
+              Caption = 'Open log file (if it exists)'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+              OnClick = linkActionExecute
+            end
+          end
+        end
+        object pSettingsLinks: TPanel
+          Left = 0
+          Height = 111
+          Top = 537
+          Width = 864
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.LeftRightSpacing = 30
+          ChildSizing.TopBottomSpacing = 10
+          ChildSizing.HorizontalSpacing = 30
+          ChildSizing.VerticalSpacing = 10
+          ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+          ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ClientHeight = 111
+          ClientWidth = 864
+          ParentBackground = False
+          TabOrder = 1
+          object lbKeyMap: TLabel
+            Cursor = crHandPoint
+            Left = 74
+            Height = 20
+            Hint = 'Show map of shortcuts'
+            Top = 46
+            Width = 132
+            Alignment = taCenter
+            Caption = 'Shortcuts map (F12)'
+            Font.Color = clHighlight
+            Font.Style = [fsUnderline]
+            Layout = tlCenter
+            ParentColor = False
+            ParentFont = False
+            OnClick = linkActionExecute
+          end
+          object lbCalibration: TLabel
+            Cursor = crHandPoint
+            Left = 280
+            Height = 20
+            Top = 46
+            Width = 269
+            Alignment = taCenter
+            Caption = 'Device debug && calibration (Ctrl+Alt+A)'
+            Font.Color = clHighlight
+            Font.Style = [fsUnderline]
+            Layout = tlCenter
+            ParentColor = False
+            ParentFont = False
+            OnClick = linkActionExecute
+          end
+          object lbResetSettings: TLabel
+            Cursor = crHandPoint
+            Left = 623
+            Height = 20
+            Top = 46
+            Width = 170
+            Alignment = taCenter
+            Caption = 'Reset application settings'
+            Font.Color = clHighlight
+            Font.Style = [fsUnderline]
+            Layout = tlCenter
+            ParentColor = False
+            ParentFont = False
+            OnClick = linkActionExecute
+          end
+        end
+      end
+      object tsAbout: TTabSheet
+        Caption = 'About'
+        ChildSizing.LeftRightSpacing = 10
+        ChildSizing.TopBottomSpacing = 10
+        ChildSizing.HorizontalSpacing = 10
+        ChildSizing.VerticalSpacing = 10
+        ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+        ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ClientHeight = 648
+        ClientWidth = 864
+        object pAbout: TPanel
+          Left = 166
+          Height = 300
+          Top = 66
+          Width = 533
+          BevelOuter = bvNone
+          ChildSizing.HorizontalSpacing = 20
+          ClientHeight = 300
+          ClientWidth = 533
+          ParentBackground = False
+          TabOrder = 0
+          object mmAbout: TMemo
+            Left = 133
+            Height = 300
+            Top = 0
+            Width = 400
+            Align = alClient
+            BorderStyle = bsNone
+            Constraints.MinHeight = 300
+            Constraints.MinWidth = 400
+            Lines.Strings = (
+              'Memo1'
+              'some'
+              'info'
+              'about'
+              'app'
+            )
+            ParentColor = True
+            ReadOnly = True
+            TabOrder = 1
+          end
+          object pAboutImg: TPanel
+            Left = 0
+            Height = 300
+            Top = 0
+            Width = 113
+            Align = alLeft
+            AutoSize = True
+            BevelOuter = bvNone
+            ChildSizing.HorizontalSpacing = 10
+            ChildSizing.VerticalSpacing = 10
+            ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+            ChildSizing.EnlargeVertical = crsHomogenousChildResize
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ClientHeight = 300
+            ClientWidth = 113
+            ParentBackground = False
+            TabOrder = 0
+            object imgIcon: TImage
+              Left = 0
+              Height = 128
+              Top = 0
+              Width = 113
+              AntialiasingMode = amOn
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Center = True
+              Constraints.MaxHeight = 128
+              Constraints.MaxWidth = 128
+              Proportional = True
+            end
+            object imgLogo: TImage
+              Left = 0
+              Height = 128
+              Top = 155
+              Width = 113
+              AntialiasingMode = amOn
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Center = True
+              Constraints.MaxHeight = 128
+              Constraints.MaxWidth = 128
+              OnDblClick = actionExecute
+              Proportional = True
+            end
+          end
+        end
+        object pLinks: TPanel
+          Left = 166
+          Height = 64
+          Top = 432
+          Width = 533
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclLeftToRightThenTopToBottom
+          ClientHeight = 64
+          ClientWidth = 533
+          ParentBackground = False
+          TabOrder = 1
+          object pLinks1: TPanel
+            Left = 95
+            Height = 32
+            Top = 0
+            Width = 344
+            AutoSize = True
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            BevelOuter = bvNone
+            ChildSizing.TopBottomSpacing = 6
+            ChildSizing.HorizontalSpacing = 20
+            ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+            ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+            ChildSizing.Layout = cclTopToBottomThenLeftToRight
+            ClientHeight = 32
+            ClientWidth = 344
+            ParentBackground = False
+            TabOrder = 1
+            object lbLinkHelp: TLabel
+              Cursor = crHandPoint
+              Left = 0
+              Height = 20
+              Top = 6
+              Width = 29
+              Alignment = taCenter
+              Caption = 'help'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+            end
+            object lbLinkPage: TLabel
+              Cursor = crHandPoint
+              Left = 49
+              Height = 20
+              Top = 6
+              Width = 72
+              Alignment = taCenter
+              Caption = 'homepage'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+            end
+            object lbLinkRep: TLabel
+              Cursor = crHandPoint
+              Left = 141
+              Height = 20
+              Top = 6
+              Width = 67
+              Alignment = taCenter
+              Caption = 'repository'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+            end
+            object lbLinkLic: TLabel
+              Cursor = crHandPoint
+              Left = 228
+              Height = 20
+              Top = 6
+              Width = 45
+              Alignment = taCenter
+              Caption = 'license'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+            end
+            object lbLinkReadme: TLabel
+              Cursor = crHandPoint
+              Left = 293
+              Height = 20
+              Top = 6
+              Width = 51
+              Alignment = taCenter
+              Caption = 'readme'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+            end
+          end
+          object pLinks2: TPanel
+            Left = 131
+            Height = 32
+            Top = 32
+            Width = 272
+            AutoSize = True
+            BorderSpacing.CellAlignHorizontal = ccaCenter
+            BevelOuter = bvNone
+            ChildSizing.TopBottomSpacing = 6
+            ChildSizing.HorizontalSpacing = 20
+            ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+            ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+            ChildSizing.Layout = cclTopToBottomThenLeftToRight
+            ClientHeight = 32
+            ClientWidth = 272
+            ParentBackground = False
+            TabOrder = 0
+            object lbLinkAndr: TLabel
+              Cursor = crHandPoint
+              Left = 0
+              Height = 20
+              Top = 6
+              Width = 84
+              Alignment = taCenter
+              Caption = 'Android app'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+            end
+            object lbLinkDriver: TLabel
+              Cursor = crHandPoint
+              Left = 104
+              Height = 20
+              Top = 6
+              Width = 86
+              Alignment = taCenter
+              Caption = 'CH341 driver'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+            end
+            object lbLinkDev: TLabel
+              Cursor = crHandPoint
+              Left = 210
+              Height = 20
+              Top = 6
+              Width = 62
+              Alignment = taCenter
+              Caption = 'hardware'
+              Font.Color = clHighlight
+              Font.Style = [fsUnderline]
+              Layout = tlCenter
+              ParentColor = False
+              ParentFont = False
+            end
+          end
+        end
+        object lbSysInfo: TLabel
+          Left = 166
+          Height = 20
+          Top = 562
+          Width = 533
+          Alignment = taCenter
+          Caption = 'lbSysInfo'
+          Font.Color = clGrayText
+          Layout = tlCenter
+          ParentFont = False
+        end
+      end
+      object tsConnect: TTabSheet
+        AutoSize = True
+        Caption = 'Connect'
+        ChildSizing.TopBottomSpacing = 10
+        ChildSizing.HorizontalSpacing = 10
+        ChildSizing.VerticalSpacing = 10
+        ChildSizing.EnlargeHorizontal = crsScaleChilds
+        ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ClientHeight = 648
+        ClientWidth = 864
+        object lbWelcome: TLabel
+          Left = 0
+          Height = 72
+          Top = 112
+          Width = 864
+          Alignment = taCenter
+          Caption = 'Welcome to BM8232 Tweezers Control Panel'#13#10'Connect your hardware to the computer via USB cable'
+          Font.Height = 36
+          ParentFont = False
+        end
+        object pPortX: TPanel
+          Left = 0
+          Height = 240
+          Top = 296
+          Width = 864
+          AutoSize = True
+          BevelOuter = bvNone
+          ChildSizing.HorizontalSpacing = 10
+          ChildSizing.VerticalSpacing = 10
+          ChildSizing.EnlargeHorizontal = crsHomogenousChildResize
+          ChildSizing.Layout = cclTopToBottomThenLeftToRight
+          ClientHeight = 240
+          ClientWidth = 864
+          ParentBackground = False
+          TabOrder = 0
+          object imgX1: TImage
+            Tag = 1
+            Left = 0
+            Height = 240
+            Top = 0
+            Width = 209
+            Center = True
+            Proportional = True
+          end
+          object pPort: TPanel
+            Left = 219
+            Height = 240
+            Top = 0
+            Width = 428
+            AutoSize = True
+            BevelOuter = bvNone
+            ChildSizing.HorizontalSpacing = 10
+            ChildSizing.VerticalSpacing = 10
+            ChildSizing.EnlargeHorizontal = crsScaleChilds
+            ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ClientHeight = 240
+            ClientWidth = 428
+            ParentBackground = False
+            TabOrder = 0
+            object lbHintPort: TLabel
+              Left = 0
+              Height = 40
+              Top = 0
+              Width = 428
+              Alignment = taCenter
+              Caption = 'Select port to which your hardware connected'#13#10'Use Auto search for automatic port detection'
+            end
+            object pNoPorts: TPanel
+              Left = 0
+              Height = 100
+              Top = 50
+              Width = 428
+              AutoSize = True
+              BevelOuter = bvNone
+              Caption = 'No ports detected'
+              ClientHeight = 100
+              ClientWidth = 428
+              Color = clBtnFace
+              ParentBackground = False
+              ParentColor = False
+              TabOrder = 0
+              object lsPort: TListBox
+                Cursor = crHandPoint
+                Left = 0
+                Height = 100
+                Top = 0
+                Width = 428
+                Align = alClient
+                BorderStyle = bsNone
+                Items.Strings = (
+                  'Auto'
+                  'COM1 ?'
+                  'COM2 ?'
+                )
+                ItemHeight = 0
+                ParentColor = True
+                Style = lbOwnerDrawFixed
+                TabOrder = 0
+                OnDrawItem = lsPortDrawItem
+                OnKeyPress = lsPortKeyPress
+                OnSelectionChange = lsPortSelectionChange
+              end
+            end
+            object pbPort: TProgressBar
+              Left = 0
+              Height = 12
+              Top = 160
+              Width = 428
+              Constraints.MaxHeight = 12
+              Max = 1
+              TabOrder = 1
+            end
+            object cbModeGo: TCheckBox
+              Left = 48
+              Height = 24
+              Hint = 'RLC-meter mode is default at startup'
+              Top = 182
+              Width = 332
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Caption = 'Go to current mode after successful connection'
+              Checked = True
+              State = cbChecked
+              TabOrder = 2
+            end
+            object sbStop: TSpeedButton
+              Left = 149
+              Height = 24
+              Top = 216
+              Width = 129
+              Action = acStop
+              AutoSize = True
+              BorderSpacing.CellAlignHorizontal = ccaCenter
+              Flat = True
+              Spacing = 8
+            end
+          end
+          object imgX2: TImage
+            Tag = 2
+            Left = 657
+            Height = 240
+            Top = 0
+            Width = 207
+            Center = True
+            Proportional = True
+          end
+        end
+      end
+      object tsShortcuts: TTabSheet
+        Caption = 'Shortcuts'
+        ClientHeight = 648
+        ClientWidth = 864
+        object pShortcuts: TPanel
+          Left = 0
+          Height = 648
+          Top = 0
+          Width = 864
+          Align = alClient
+          BevelOuter = bvNone
+          ChildSizing.LeftRightSpacing = 10
+          ChildSizing.TopBottomSpacing = 10
+          ChildSizing.VerticalSpacing = 30
+          ClientHeight = 648
+          ClientWidth = 864
+          ParentBackground = False
+          TabOrder = 0
+          object svgKeymap: TBCSVGViewer
+            Left = 10
+            Height = 562
+            Top = 76
+            Width = 844
+            Align = alClient
+            SVGString = '<?xml version="1.0" encoding="utf-8"?>'#13#10'<svg width="100%" xmlns="http://www.w3.org/2000/svg" height="100%"/>'#13#10
+            Color = clWhite
+            ColorOpacity = 0
+            Caption = 'svgKeymap'
+          end
+          object lbKeymapCaption: TLabel
+            Left = 10
+            Height = 36
+            Top = 10
+            Width = 844
+            Align = alTop
+            Alignment = taCenter
+            Caption = 'Shortcuts map'
+            Font.Height = 36
+            ParentColor = False
+            ParentFont = False
+          end
+        end
+      end
+      object tsCalibration: TTabSheet
+        Caption = 'Calibration'
+        ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+        ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+        ChildSizing.Layout = cclLeftToRightThenTopToBottom
+        ChildSizing.ControlsPerLine = 1
+        ClientHeight = 648
+        ClientWidth = 864
+        object pCalSettings: TPanel
+          Left = 70
+          Height = 390
+          Top = 44
+          Width = 724
+          BevelOuter = bvNone
+          ChildSizing.HorizontalSpacing = 24
+          ChildSizing.VerticalSpacing = 6
+          ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+          ChildSizing.EnlargeVertical = crsHomogenousSpaceResize
+          ChildSizing.Layout = cclLeftToRightThenTopToBottom
+          ChildSizing.ControlsPerLine = 2
+          ClientHeight = 390
+          ClientWidth = 724
+          ParentBackground = False
+          TabOrder = 0
+          object pCalR: TPanel
+            Left = 0
+            Height = 24
+            Top = 0
+            Width = 200
+            BevelOuter = bvNone
+            ChildSizing.LeftRightSpacing = 4
+            ChildSizing.TopBottomSpacing = 2
+            ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ClientHeight = 24
+            ClientWidth = 200
+            Color = clForm
+            ParentBackground = False
+            ParentColor = False
+            TabOrder = 0
+            object lbCalRCaption: TLabel
+              Left = 16
+              Height = 20
+              Top = 2
+              Width = 169
+              Caption = 'RLC calibrating resistors'
+              Font.Style = [fsBold]
+              ParentFont = False
+            end
+          end
+          object pCalTools: TPanel
+            Left = 224
+            Height = 24
+            Top = 0
+            Width = 500
+            BevelOuter = bvNone
+            ChildSizing.LeftRightSpacing = 4
+            ChildSizing.TopBottomSpacing = 2
+            ChildSizing.EnlargeHorizontal = crsHomogenousSpaceResize
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ClientHeight = 24
+            ClientWidth = 500
+            Color = clForm
+            ParentBackground = False
+            ParentColor = False
+            TabOrder = 1
+            object lbCalToolsCaption: TLabel
+              Left = 160
+              Height = 20
+              Top = 2
+              Width = 180
+              Caption = 'Debug && calibration tools'
+              Font.Style = [fsBold]
+              ParentFont = False
+            end
+          end
+          object gbCalRlow: TGroupBox
+            Left = 0
+            Height = 181
+            Top = 30
+            Width = 200
+            Caption = 'Low Band Resistor'
+            ChildSizing.LeftRightSpacing = 10
+            ChildSizing.TopBottomSpacing = 6
+            ChildSizing.HorizontalSpacing = 6
+            ChildSizing.VerticalSpacing = 6
+            ChildSizing.EnlargeHorizontal = crsScaleChilds
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ChildSizing.ControlsPerLine = 1
+            ClientHeight = 156
+            ClientWidth = 196
+            Constraints.MinWidth = 200
+            ParentBackground = False
+            TabOrder = 2
+            object lbCalRlow: TLabel
+              Left = 10
+              Height = 68
+              Top = 40
+              Width = 176
+              Align = alClient
+              AutoSize = False
+              Caption = 'Band 1 && 2 calibrating resistor value, should be in range of 130–170 Ω'
+              Font.Color = clGrayText
+              ParentFont = False
+              WordWrap = True
+            end
+            object sbCalRlow: TSpeedButton
+              Left = 10
+              Height = 36
+              Top = 114
+              Width = 176
+              Action = acCalRlow
+              Align = alBottom
+              AutoSize = True
+              Flat = True
+              Images = imActive
+              ImageIndex = 12
+            end
+            object fseCalRes12: TFloatSpinEdit
+              Left = 10
+              Height = 28
+              Top = 6
+              Width = 176
+              Align = alTop
+              DecimalPlaces = 1
+              Increment = 0.1
+              MaxValue = 170
+              MinValue = 130
+              OnChange = actionCalibrateExecute
+              TabOrder = 0
+              Value = 150
+            end
+          end
+          object gbCalToolsRLC: TGroupBox
+            Left = 224
+            Height = 181
+            Top = 30
+            Width = 500
+            Caption = 'RLC-meter'
+            ChildSizing.LeftRightSpacing = 10
+            ChildSizing.TopBottomSpacing = 6
+            ChildSizing.HorizontalSpacing = 10
+            ChildSizing.VerticalSpacing = 6
+            ClientHeight = 156
+            ClientWidth = 496
+            Constraints.MaxWidth = 500
+            Constraints.MinWidth = 500
+            ParentBackground = False
+            TabOrder = 3
+            object cbCalAutoClose: TCheckBox
+              Left = 10
+              Height = 24
+              Hint = 'If checked then RLC calibration window will be automatically closed'#13#10'after successful finish of calibration procedure'
+              Top = 126
+              Width = 476
+              Align = alBottom
+              Caption = 'Close calibration window automatically'
+              TabOrder = 1
+              OnChange = actionExecute
+            end
+            object cbCalRLC: TCheckBox
+              Left = 10
+              Height = 24
+              Top = 6
+              Width = 476
+              Align = alTop
+              Caption = 'Enable debug && calibration tools'
+              TabOrder = 0
+            end
+            object lbCalToolsRLC: TLabel
+              Left = 30
+              Height = 84
+              Top = 36
+              Width = 456
+              Align = alClient
+              AutoSize = False
+              BorderSpacing.Left = 30
+              Caption = 'If checked then debug && calibration tools will be shown on RLC page.'#13#10'Warning. Make sure you have set RLC calibrating resistors before starting Open-Short-Load calibration procedure.'
+              Font.Color = clGrayText
+              ParentFont = False
+              WordWrap = True
+            end
+          end
+          object gbCalRhigh: TGroupBox
+            Left = 0
+            Height = 173
+            Top = 217
+            Width = 200
+            Caption = 'High Band Resistor'
+            ChildSizing.LeftRightSpacing = 10
+            ChildSizing.TopBottomSpacing = 6
+            ChildSizing.HorizontalSpacing = 6
+            ChildSizing.VerticalSpacing = 6
+            ChildSizing.EnlargeHorizontal = crsScaleChilds
+            ChildSizing.Layout = cclLeftToRightThenTopToBottom
+            ChildSizing.ControlsPerLine = 1
+            ClientHeight = 148
+            ClientWidth = 196
+            Constraints.MinWidth = 200
+            ParentBackground = False
+            TabOrder = 4
+            object sbCalRhigh: TSpeedButton
+              Left = 10
+              Height = 36
+              Top = 106
+              Width = 176
+              Action = acCalRhigh
+              Align = alBottom
+              AutoSize = True
+              Flat = True
+              Images = imActive
+              ImageIndex = 12
+            end
+            object lbCalRhigh: TLabel
+              Left = 10
+              Height = 60
+              Top = 40
+              Width = 176
+              Align = alClient
+              AutoSize = False
+              Caption = 'Band 3 calibrating resistor value, should be in range of 18–22 kΩ'
+              Font.Color = clGrayText
+              ParentFont = False
+              WordWrap = True
+            end
+            object fseCalRes3: TFloatSpinEdit
+              Left = 10
+              Height = 28
+              Top = 6
+              Width = 176
+              Align = alTop
+              DecimalPlaces = 3
+              Increment = 0.001
+              MaxValue = 22
+              MinValue = 18
+              OnChange = actionCalibrateExecute
+              TabOrder = 0
+              Value = 20
+            end
+          end
+          object gbCalToolsUF: TGroupBox
+            Left = 224
+            Height = 173
+            Top = 217
+            Width = 500
+            Caption = 'Voltmeter && frequency meter'
+            ChildSizing.LeftRightSpacing = 10
+            ChildSizing.TopBottomSpacing = 6
+            ChildSizing.HorizontalSpacing = 10
+            ChildSizing.VerticalSpacing = 6
+            ClientHeight = 148
+            ClientWidth = 496
+            Constraints.MaxWidth = 500
+            Constraints.MinWidth = 500
+            ParentBackground = False
+            TabOrder = 5
+            object cbCalUF: TCheckBox
+              Left = 10
+              Height = 24
+              Top = 6
+              Width = 476
+              Align = alTop
+              Caption = 'Enable calibration tools'
+              TabOrder = 0
+            end
+            object lbCalToolsUF: TLabel
+              Left = 30
+              Height = 106
+              Top = 36
+              Width = 456
+              Align = alClient
+              AutoSize = False
+              BorderSpacing.Left = 30
+              Caption = 'If checked then calibration tools will be shown on Voltmeter page.'
+              Font.Color = clGrayText
+              ParentFont = False
+              WordWrap = True
+            end
+          end
+        end
+        object cbCalRead: TCheckBox
+          Left = 238
+          Height = 24
+          Top = 478
+          Width = 388
+          BorderSpacing.CellAlignHorizontal = ccaCenter
+          Caption = 'Read device calibration info after successful connection'
+          TabOrder = 1
+          OnClick = actionCalibrateExecute
+        end
+        object lbCalNotice: TLabel
+          Left = 70
+          Height = 60
+          Top = 546
+          Width = 724
+          Alignment = taCenter
+          AutoSize = False
+          Caption = 'Warning. YOU CANNOT UNDO CALIBRATION ACTIONS AND CANNOT RESTORE DEFAULT VALUES!'#13#10'Notice that all checkboxes set on this page have effect only in current work session.'#13#10'They will be reset to unchecked state on application next startup.'
+          Font.Color = clRed
+          ParentFont = False
+          WordWrap = True
+        end
+      end
+    end
+    object nbPages: TNotebook
+      Left = 800
+      Height = 48
+      Top = 8
+      Width = 62
+      TabOrder = 1
+    end
+  end
+  object bvTop: TBevel
+    Left = 0
+    Height = 2
+    Top = 40
+    Width = 872
+    Align = alTop
+    Constraints.MaxHeight = 2
+    Shape = bsTopLine
+  end
+  object alActions: TActionList
+    Images = imActive
+    Left = 32
+    Top = 448
+    object acModeRLC: TAction
+      Category = 'Modes'
+      AutoCheck = True
+      Caption = 'RLC-meter mode'
+      Checked = True
+      GroupIndex = 10
+      Hint = 'Measure R, L, C'
+      ImageIndex = 8
+      OnExecute = actionCommandExecute
+      ShortCut = 90
+    end
+    object acModeVoltmeter: TAction
+      Tag = 1
+      Category = 'Modes'
+      AutoCheck = True
+      Caption = 'Voltmeter mode'
+      GroupIndex = 10
+      Hint = 'Voltmeter and frequency meter'
+      ImageIndex = 9
+      OnExecute = actionCommandExecute
+      ShortCut = 88
+    end
+    object acModeDiode: TAction
+      Tag = 2
+      Category = 'Modes'
+      AutoCheck = True
+      Caption = 'Semiconductor tester mode'
+      GroupIndex = 10
+      Hint = 'Semiconductor tester'
+      ImageIndex = 10
+      OnExecute = actionCommandExecute
+      ShortCut = 67
+    end
+    object acModeGenerator: TAction
+      Tag = 3
+      Category = 'Modes'
+      AutoCheck = True
+      Caption = 'Generator mode'
+      GroupIndex = 10
+      Hint = 'Simple functional generator'
+      ImageIndex = 11
+      OnExecute = actionCommandExecute
+      ShortCut = 86
+    end
+    object acRelative: TAction
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = 'RELATIVE MODE'
+      Hint = 'Set relative measurement mode'
+      OnExecute = actionCommandExecute
+      ShortCut = 82
+    end
+    object acEqAuto: TAction
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = 'AUTO'
+      Checked = True
+      GroupIndex = 1
+      Hint = 'Set automatic selection of equivalent circuit'
+      OnExecute = actionCommandExecute
+      ShortCut = 74
+    end
+    object acEqPar: TAction
+      Tag = 1
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = 'PARALLEL'
+      GroupIndex = 1
+      Hint = 'Set parallel equivalent circuit'
+      OnExecute = actionCommandExecute
+      ShortCut = 75
+    end
+    object acEqSer: TAction
+      Tag = 2
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = 'SERIAL'
+      GroupIndex = 1
+      Hint = 'Set serial equivalent circuit'
+      OnExecute = actionCommandExecute
+      ShortCut = 76
+    end
+    object acMFAuto: TAction
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = 'AUTO'
+      Checked = True
+      GroupIndex = 2
+      Hint = 'Measure by cycling through all frequencies'
+      OnExecute = actionCommandExecute
+      ShortCut = 65
+    end
+    object acMF95: TAction
+      Tag = 1
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = '95'
+      GroupIndex = 2
+      Hint = 'Measure permanently on 95 Hz'
+      OnExecute = actionCommandExecute
+      ShortCut = 83
+    end
+    object acMF1k: TAction
+      Tag = 2
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = '1k'
+      GroupIndex = 2
+      Hint = 'Measure permanently on 1 kHz'
+      OnExecute = actionCommandExecute
+      ShortCut = 68
+    end
+    object acMF10k: TAction
+      Tag = 3
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = '10k'
+      GroupIndex = 2
+      Hint = 'Measure permanently on 10 kHz'
+      OnExecute = actionCommandExecute
+      ShortCut = 70
+    end
+    object acResetCounter: TAction
+      Category = 'Voltmeter'
+      Caption = 'RESET COUNTER'
+      Hint = 'Reset pulse counter'
+      ImageIndex = 15
+      OnExecute = actionCommandExecute
+      ShortCut = 81
+    end
+    object acDiodeBiasOff: TAction
+      Category = 'Doide'
+      AutoCheck = True
+      Caption = '0 V'
+      Checked = True
+      GroupIndex = 20
+      Hint = 'Do not apply voltage'
+      OnExecute = actionCommandExecute
+      ShortCut = 73
+    end
+    object acDiodeBias6V: TAction
+      Tag = 1
+      Category = 'Doide'
+      AutoCheck = True
+      Caption = '+6 V'
+      GroupIndex = 20
+      Hint = 'Apply 6V voltage limit'
+      OnExecute = actionCommandExecute
+      ShortCut = 79
+    end
+    object acDiodeBias26V: TAction
+      Tag = 2
+      Category = 'Doide'
+      AutoCheck = True
+      Caption = '+26 V'
+      GroupIndex = 20
+      Hint = 'Apply 26V voltage limit'
+      OnExecute = actionCommandExecute
+      ShortCut = 80
+    end
+    object acConnect: TAction
+      Category = 'Sys'
+      AutoCheck = True
+      Caption = 'Connection'
+      GroupIndex = 10
+      Hint = 'Go to connection page'
+      ImageIndex = 1
+      OnExecute = actionExecute
+      ShortCut = 113
+    end
+    object acGenSine30: TAction
+      Category = 'Gen'
+      AutoCheck = True
+      Caption = '30 mV'
+      Checked = True
+      GroupIndex = 30
+      Hint = 'Generate sine wave with amplitude of 30 mV'
+      OnExecute = actionCommandExecute
+      ShortCut = 49
+    end
+    object acGenSine300: TAction
+      Tag = 1
+      Category = 'Gen'
+      AutoCheck = True
+      Caption = '300 mV'
+      GroupIndex = 30
+      Hint = 'Generate sine wave with amplitude of 300 mV'
+      OnExecute = actionCommandExecute
+      ShortCut = 50
+    end
+    object acGenSine3000: TAction
+      Tag = 2
+      Category = 'Gen'
+      AutoCheck = True
+      Caption = '3 V'
+      GroupIndex = 30
+      Hint = 'Generate sine wave with amplitude of 3 V'
+      OnExecute = actionCommandExecute
+      ShortCut = 51
+    end
+    object acGenPwm50: TAction
+      Tag = 3
+      Category = 'Gen'
+      AutoCheck = True
+      Caption = '50 Hz'
+      GroupIndex = 30
+      Hint = 'Generate 50 Hz PWM signal'
+      OnExecute = actionCommandExecute
+      ShortCut = 52
+    end
+    object acGenPwm2k: TAction
+      Tag = 4
+      Category = 'Gen'
+      AutoCheck = True
+      Caption = '2 kHz'
+      GroupIndex = 30
+      Hint = 'Generate 2 kHz PWM signal'
+      OnExecute = actionCommandExecute
+      ShortCut = 53
+    end
+    object acGenPwm50k: TAction
+      Tag = 5
+      Category = 'Gen'
+      AutoCheck = True
+      Caption = '50 kHz'
+      GroupIndex = 30
+      Hint = 'Generate 50 kHz PWM signal'
+      OnExecute = actionCommandExecute
+      ShortCut = 54
+    end
+    object acGenSerial: TAction
+      Tag = 6
+      Category = 'Gen'
+      AutoCheck = True
+      Caption = 'ON'
+      GroupIndex = 30
+      Hint = 'Generate UART sample packet "Rlc + \n\r"'
+      OnExecute = actionCommandExecute
+      ShortCut = 55
+    end
+    object acGenNoise: TAction
+      Tag = 7
+      Category = 'Gen'
+      AutoCheck = True
+      Caption = 'ON'
+      GroupIndex = 30
+      Hint = 'Generate white noise'
+      OnExecute = actionCommandExecute
+      ShortCut = 56
+    end
+    object acGenInc: TAction
+      Tag = 1
+      Category = 'Gen'
+      Caption = '+1 step'
+      Hint = 'Increase the parameter by 1 step'
+      ImageIndex = 16
+      OnExecute = actionCommandExecute
+      ShortCut = 190
+    end
+    object acGenDec: TAction
+      Tag = -1
+      Category = 'Gen'
+      Caption = '-1 step'
+      Hint = 'Decrease the parameter by 1 step'
+      ImageIndex = 17
+      OnExecute = actionCommandExecute
+      ShortCut = 188
+    end
+    object acGenInc10: TAction
+      Tag = 10
+      Category = 'Gen'
+      Caption = '+10 steps'
+      Hint = 'Increase the parameter by 10 steps'
+      OnExecute = actionCommandExecute
+      ShortCut = 191
+    end
+    object acGenDec10: TAction
+      Tag = -10
+      Category = 'Gen'
+      Caption = '-10 steps'
+      Hint = 'Decrease the parameter by 10 steps'
+      OnExecute = actionCommandExecute
+      ShortCut = 77
+    end
+    object acCalibrate: TAction
+      Category = 'Cal'
+      Caption = 'Device debug && calibration'
+      OnExecute = actionCalibrateExecute
+      ShortCut = 49217
+    end
+    object acCalRlow: TAction
+      Category = 'Cal'
+      Caption = 'SET'
+      ImageIndex = 12
+      OnExecute = actionCalibrateExecute
+    end
+    object acCalRhigh: TAction
+      Tag = 1
+      Category = 'Cal'
+      Caption = 'SET'
+      ImageIndex = 12
+      OnExecute = actionCalibrateExecute
+    end
+    object acCalUlow: TAction
+      Tag = 2
+      Category = 'Cal'
+      Caption = 'SET'
+      ImageIndex = 18
+      OnExecute = actionCalibrateExecute
+    end
+    object acCalUhigh: TAction
+      Tag = 3
+      Category = 'Cal'
+      Caption = 'SET'
+      ImageIndex = 18
+      OnExecute = actionCalibrateExecute
+    end
+    object acCalXtal: TAction
+      Tag = 4
+      Category = 'Cal'
+      Caption = 'SET'
+      ImageIndex = 18
+      OnExecute = actionCalibrateExecute
+    end
+    object acCalOS: TAction
+      Tag = 5
+      Category = 'Cal'
+      Caption = 'OPEN-SHORT'
+      OnExecute = actionCalibrateExecute
+    end
+    object acCalOSL: TAction
+      Tag = 6
+      Category = 'Cal'
+      Caption = 'OPEN-SHORT-LOAD'
+      OnExecute = actionCalibrateExecute
+    end
+    object acMF95k: TAction
+      Tag = 4
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = '95k'
+      GroupIndex = 2
+      Hint = 'Measure permanently on 95 kHz'
+      OnExecute = actionCommandExecute
+      ShortCut = 71
+    end
+    object acMF160k: TAction
+      Tag = 5
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = '160k'
+      GroupIndex = 2
+      Hint = 'Measure permanently on 160 kHz'
+      OnExecute = actionCommandExecute
+      ShortCut = 72
+    end
+    object acBandAuto: TAction
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = 'AUTO'
+      Checked = True
+      GroupIndex = 3
+      OnExecute = actionCommandExecute
+    end
+    object acBand1: TAction
+      Tag = 1
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = '1'
+      GroupIndex = 3
+      OnExecute = actionCommandExecute
+    end
+    object acBand2: TAction
+      Tag = 2
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = '2'
+      GroupIndex = 3
+      OnExecute = actionCommandExecute
+    end
+    object acBand3: TAction
+      Tag = 3
+      Category = 'RLC'
+      AutoCheck = True
+      Caption = '3'
+      GroupIndex = 3
+      OnExecute = actionCommandExecute
+    end
+    object acSettings: TAction
+      Category = 'Sys'
+      AutoCheck = True
+      Caption = 'Settings'
+      GroupIndex = 10
+      Hint = 'Go to settings page'
+      ImageIndex = 4
+      OnExecute = actionExecute
+      ShortCut = 114
+    end
+    object acSettingsReset: TAction
+      Category = 'Sys'
+      Caption = 'Settings reset'
+      OnExecute = actionExecute
+    end
+    object acAbout: TAction
+      Category = 'Sys'
+      AutoCheck = True
+      Caption = 'About'
+      GroupIndex = 10
+      Hint = 'About this application'
+      ImageIndex = 3
+      OnExecute = actionExecute
+      ShortCut = 112
+    end
+    object acKeyMap: TAction
+      Category = 'Sys'
+      AutoCheck = True
+      Caption = 'Shortcuts map'
+      GroupIndex = 10
+      OnExecute = actionExecute
+      ShortCut = 123
+    end
+    object acOnTop: TAction
+      Category = 'Sys'
+      AutoCheck = True
+      Caption = 'Show on top'
+      Hint = 'Show window on top of others'
+      ImageIndex = 5
+      OnExecute = actionExecute
+      ShortCut = 118
+    end
+    object acQuit: TAction
+      Category = 'Sys'
+      Caption = 'Quit'
+      Hint = 'Quit the application'
+      ImageIndex = 19
+      OnExecute = actionExecute
+      ShortCut = 16465
+    end
+    object acHelp: TAction
+      Category = 'Sys'
+      Caption = 'Help'
+      ImageIndex = 2
+      OnExecute = actionExecute
+    end
+    object acZoomIn: TAction
+      Category = 'Sys'
+      Caption = 'Zoom in'
+      Hint = 'Increase values font size'
+      ImageIndex = 16
+      OnExecute = actionExecute
+      ShortCut = 187
+    end
+    object acZoomOut: TAction
+      Category = 'Sys'
+      Caption = 'Zoom out'
+      Hint = 'Decrease values font size'
+      ImageIndex = 17
+      OnExecute = actionExecute
+      ShortCut = 189
+    end
+    object acStop: TAction
+      Category = 'Sys'
+      Caption = 'DISCONNECT (Esc)'
+      Hint = 'Disconnect from current port'#13#10'Stop automatic port searching'
+      OnExecute = actionExecute
+      ShortCut = 27
+    end
+    object acHold: TAction
+      Category = 'Sys'
+      AutoCheck = True
+      Caption = 'Hold'
+      Hint = 'Freeze current values'
+      OnExecute = actionExecute
+      ShortCut = 32
+    end
+    object acLogOpen: TAction
+      Category = 'Sys'
+      Caption = 'Open log file (if it exists)'
+      OnExecute = actionExecute
+    end
+    object acLogWrite: TAction
+      Category = 'Sys'
+      AutoCheck = True
+      Caption = 'Write to log'
+      OnExecute = actionExecute
+    end
+    object acBorderless: TAction
+      Category = 'Sys'
+      AutoCheck = True
+      Caption = 'Borderless window'
+      OnExecute = actionExecute
+      ShortCut = 120
+    end
+    object acAllowDrag: TAction
+      Category = 'Sys'
+      AutoCheck = True
+      Caption = 'Allow drag by mouse'
+      OnExecute = actionExecute
+      ShortCut = 119
+    end
+  end
+  object imSVGList: TImageSVGList
+    RenderSize = 32
+    DisabledLevel = 180
+    ImagesActive = imActive
+    ImagesDisabled = imDisabled
+    List.Strings = (
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle transform="scale(-1,1)" cx="-8" cy="8" r="6"/><path d="m8 5-3 3 3 3"/><path d="m5.5242 8h8.4008"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle transform="scale(-1,1)" cx="-8" cy="8" r="6"/><path d="m8 5-3 3 3 3"/><path d="m5.5242 8h8.4008"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="m9 5 3 3-3 3"/><path d="m6 5 3 3-3 3"/><path d="m9 8h-7"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle cx="8" cy="8" r="6"/><path d="m9 5 3 3-3 3"/><path d="m6 5 3 3-3 3"/><path d="m9 8h-7"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="8" cy="8" r="6" fill="none"/><path d="m5.0005 5.9645a3 2 0 0 1 2.564-1.9433 3 2 0 0 1 3.2933 1.3703 3 2 0 0 1-1.4922 2.3893" fill="none"/><path d="m8.0362 8.9506a3 1.7978 0 0 1 1.3294-1.1698" fill="none"/><circle cx="8" cy="11" r=".5"/></g><g transform="translate(-1 -1)" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle cx="8" cy="8" r="6" fill="none"/><path d="m5.0005 5.9645a3 2 0 0 1 2.564-1.9433 3 2 0 0 1 3.2933 1.3703 3 2 0 0 1-1.4922 2.3893" fill="none"/><path d="m8.0362 8.9506a3 1.7978 0 0 1 1.3294-1.1698" fill="none"/><circle cx="8" cy="11" r=".5"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="8" cy="8" r="6" fill="none"/><path d="m8 12v-4" fill="none"/><circle cx="8" cy="5" r=".5"/></g><g transform="translate(-1 -1)" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle cx="8" cy="8" r="6" fill="none"/><path d="m8 12v-4" fill="none"/><circle cx="8" cy="5" r=".5"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m13.197 5.0019a6 6 0 0 1 0.59763 1.4427"/><path d="m12.245 3.7594a6 6 0 0 1 0.95013 1.2383"/><path d="m8.0026 2a6 6 0 0 1 1.5477 0.20374"/><path d="m6.4498 2.2037a6 6 0 0 1 1.5476-0.20371"/><path d="m2.8052 4.9976a6 6 0 0 1 0.95031-1.2384"/><path d="m2.2051 6.4447a6 6 0 0 1 0.5975-1.4425"/><path d="m2.8023 10.997a6 6 0 0 1-0.59725-1.4421"/><path d="m3.7557 12.241a6 6 0 0 1-0.95067-1.2389"/><path d="m7.9974 14a6 6 0 0 1-1.5476-0.20371"/><path d="m9.5502 13.796a6 6 0 0 1-1.5477 0.20373"/><path d="m13.195 11.002a6 6 0 0 1-0.9504 1.2388"/><path d="m13.795 9.5553a6 6 0 0 1-0.59713 1.4418"/><path d="m12.831 6.7099a5 5 0 0 1 0.16931 1.286"/><path d="m10.503 3.6719a5 5 0 0 1 1.0292 0.78973"/><path d="m9.2978 3.1714a5 5 0 0 1 1.1984 0.49634"/><path d="m5.5037 3.6678a5 5 0 0 1 1.1987-0.49644"/><path d="m4.4676 4.4614a5 5 0 0 1 1.0291-0.78956"/><path d="m3 7.9958a5 5 0 0 1 0.16924-1.2857"/><path d="m3.1692 9.2899a5 5 0 0 1-0.16924-1.2857"/><path d="m5.4966 12.328a5 5 0 0 1-1.029-0.78952"/><path d="m6.7024 12.829a5 5 0 0 1-1.1985-0.49635"/><path d="m10.496 12.332a5 5 0 0 1-1.1987 0.49643"/><path d="m11.532 11.539a5 5 0 0 1-1.0293 0.78967"/><path d="m13 8.0042a5 5 0 0 1-0.16925 1.2857"/><path d="m9.5503 2.2037-0.25244 0.96764"/><path d="m6.4498 2.2037 0.25254 0.96761"/><path d="m12.245 3.7594-0.71202 0.70219"/><path d="m13.795 6.4447-0.96422 0.26519"/><path d="m12.831 9.2899 0.96415 0.26545"/><path d="m12.245 12.241-0.71228-0.70194"/><path d="m9.2976 12.829 0.25261 0.96759"/><path d="m6.4498 13.796 0.25252-0.96761"/><path d="m3.7557 12.241 0.71189-0.70232"/><path d="m2.2051 9.5553 0.96415-0.26547"/><path d="m2.2051 6.4447 0.96417 0.26539"/><path d="m3.7555 3.7592 0.71202 0.70219"/><circle cx="8" cy="8" r="3"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m13.197 5.0019a6 6 0 0 1 0.59763 1.4427"/><path d="m12.245 3.7594a6 6 0 0 1 0.95013 1.2383"/><path d="m8.0026 2a6 6 0 0 1 1.5477 0.20374"/><path d="m6.4498 2.2037a6 6 0 0 1 1.5476-0.20371"/><path d="m2.8052 4.9976a6 6 0 0 1 0.95031-1.2384"/><path d="m2.2051 6.4447a6 6 0 0 1 0.5975-1.4425"/><path d="m2.8023 10.997a6 6 0 0 1-0.59725-1.4421"/><path d="m3.7557 12.241a6 6 0 0 1-0.95067-1.2389"/><path d="m7.9974 14a6 6 0 0 1-1.5476-0.20371"/><path d="m9.5502 13.796a6 6 0 0 1-1.5477 0.20373"/><path d="m13.195 11.002a6 6 0 0 1-0.9504 1.2388"/><path d="m13.795 9.5553a6 6 0 0 1-0.59713 1.4418"/><path d="m12.831 6.7099a5 5 0 0 1 0.16931 1.286"/><path d="m10.503 3.6719a5 5 0 0 1 1.0292 0.78973"/><path d="m9.2978 3.1714a5 5 0 0 1 1.1984 0.49634"/><path d="m5.5037 3.6678a5 5 0 0 1 1.1987-0.49644"/><path d="m4.4676 4.4614a5 5 0 0 1 1.0291-0.78956"/><path d="m3 7.9958a5 5 0 0 1 0.16924-1.2857"/><path d="m3.1692 9.2899a5 5 0 0 1-0.16924-1.2857"/><path d="m5.4966 12.328a5 5 0 0 1-1.029-0.78952"/><path d="m6.7024 12.829a5 5 0 0 1-1.1985-0.49635"/><path d="m10.496 12.332a5 5 0 0 1-1.1987 0.49643"/><path d="m11.532 11.539a5 5 0 0 1-1.0293 0.78967"/><path d="m13 8.0042a5 5 0 0 1-0.16925 1.2857"/><path d="m9.5503 2.2037-0.25244 0.96764"/><path d="m6.4498 2.2037 0.25254 0.96761"/><path d="m12.245 3.7594-0.71202 0.70219"/><path d="m13.795 6.4447-0.96422 0.26519"/><path d="m12.831 9.2899 0.96415 0.26545"/><path d="m12.245 12.241-0.71228-0.70194"/><path d="m9.2976 12.829 0.25261 0.96759"/><path d="m6.4498 13.796 0.25252-0.96761"/><path d="m3.7557 12.241 0.71189-0.70232"/><path d="m2.2051 9.5553 0.96415-0.26547"/><path d="m2.2051 6.4447 0.96417 0.26539"/><path d="m3.7555 3.7592 0.71202 0.70219"/><circle cx="8" cy="8" r="3"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m7.8181 4.148a3.325 3.325 0 0 1 4.7023 2e-7 3.325 3.325 0 0 1 0 4.7023"/><path d="m6.4746 12.209a2.375 2.375 0 0 1-3.3588 0 2.375 2.375 0 0 1 0-3.3588"/><path d="m8.4898 6.1633a1.425 1.425 0 0 1 2.0153 0 1.425 1.425 0 0 1 0 2.0153"/><path d="m7.8181 4.148-4.7023 4.7023"/><path d="m8.4898 6.1633-2.3511 2.3511"/><path d="m10.505 8.1784-4.0307 4.0307"/><path d="m12.52 8.8502-2.3512 2.3512"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m7.8181 4.148a3.325 3.325 0 0 1 4.7023 2e-7 3.325 3.325 0 0 1 0 4.7023"/><path d="m6.4746 12.209a2.375 2.375 0 0 1-3.3588 0 2.375 2.375 0 0 1 0-3.3588"/><path d="m8.4898 6.1633a1.425 1.425 0 0 1 2.0153 0 1.425 1.425 0 0 1 0 2.0153"/><path d="m7.8181 4.148-4.7023 4.7023"/><path d="m8.4898 6.1633-2.3511 2.3511"/><path d="m10.505 8.1784-4.0307 4.0307"/><path d="m12.52 8.8502-2.3512 2.3512"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="5" cy="3.5" r="1.5"/><circle cx="11.5" cy="4.5" r="1.5"/><circle cx="5" cy="12.5" r="1.5"/><path d="m5 5v6"/><path d="m5 10.271c1.2728-2.2684 4.1081-1.8554 5.7181-4.4913"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle cx="5" cy="3.5" r="1.5"/><circle cx="11.5" cy="4.5" r="1.5"/><circle cx="5" cy="12.5" r="1.5"/><path d="m5 5v6"/><path d="m5 10.271c1.2728-2.2684 4.1081-1.8554 5.7181-4.4913"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m9 2h5v5"/><path d="m14 2-7 7"/><path d="m12 9v3"/><path d="m10 14h-6"/><path d="m2 12v-6"/><path d="m4 4h3"/><path transform="rotate(90)" d="m12-12a2 2 0 0 1 2 2"/><path transform="scale(-1)" d="m-4-14a2 2 0 0 1 2 2"/><path transform="rotate(-90)" d="m-6 2a2 2 0 0 1 2 2"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m9 2h5v5"/><path d="m14 2-7 7"/><path d="m12 9v3"/><path d="m10 14h-6"/><path d="m2 12v-6"/><path d="m4 4h3"/><path transform="rotate(90)" d="m12-12a2 2 0 0 1 2 2"/><path transform="scale(-1)" d="m-4-14a2 2 0 0 1 2 2"/><path transform="rotate(-90)" d="m-6 2a2 2 0 0 1 2 2"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path transform="matrix(0,1,1,0,0,0)" d="m6 12a2 2 0 0 1-1 1.7321 2 2 0 0 1-2 0 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="matrix(0,1,1,0,0,0)" d="m10 12a2 2 0 0 1-1 1.7321 2 2 0 0 1-2 0 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="matrix(0,1,1,0,0,0)" d="m14 12a2 2 0 0 1-1 1.7321 2 2 0 0 1-2 0 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><rect x="2" y="4" width="2" height="8" style="paint-order:stroke fill markers"/><path d="m3 2v2" style="paint-order:stroke fill markers"/><path d="m3 12v2" style="paint-order:stroke fill markers"/><path d="m6 7h4" style="paint-order:stroke fill markers"/><path d="m8 7v-5" style="paint-order:stroke fill markers"/><path d="m6 9h4" style="paint-order:stroke fill markers"/><path d="m8 9v5" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path transform="matrix(0,1,1,0,0,0)" d="m6 12a2 2 0 0 1-1 1.7321 2 2 0 0 1-2 0 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="matrix(0,1,1,0,0,0)" d="m10 12a2 2 0 0 1-1 1.7321 2 2 0 0 1-2 0 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="matrix(0,1,1,0,0,0)" d="m14 12a2 2 0 0 1-1 1.7321 2 2 0 0 1-2 0 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><rect x="2" y="4" width="2" height="8" style="paint-order:stroke fill markers"/><path d="m3 2v2" style="paint-order:stroke fill markers"/><path d="m3 12v2" style="paint-order:stroke fill markers"/><path d="m6 7h4" style="paint-order:stroke fill markers"/><path d="m8 7v-5" style="paint-order:stroke fill markers"/><path d="m6 9h4" style="paint-order:stroke fill markers"/><path d="m8 9v5" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="m5 5 3 7 3-7" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle cx="8" cy="8" r="6"/><path d="m5 5 3 7 3-7" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m2 8h12" style="paint-order:stroke fill markers"/><path d="m5 4v8l6-4z" style="paint-order:stroke fill markers"/><path d="m11 4-1e-6 8" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m2 8h12" style="paint-order:stroke fill markers"/><path d="m5 4v8l6-4z" style="paint-order:stroke fill markers"/><path d="m11 4-1e-6 8" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m2 8h2v-6h4l1e-7 6"/><path d="m14 8h-2v6h-4v-6"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m2 8h2v-6h4l1e-7 6"/><path d="m14 8h-2v6h-4v-6"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><rect x="4" y="6" width="8" height="4" style="paint-order:stroke fill markers"/><path d="m2 8h2" style="paint-order:stroke fill markers"/><path d="m12 8h2" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><rect x="4" y="6" width="8" height="4" style="paint-order:stroke fill markers"/><path d="m2 8h2" style="paint-order:stroke fill markers"/><path d="m12 8h2" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m9 8h5" style="paint-order:stroke fill markers"/><path d="m9 4-1e-6 8" style="paint-order:stroke fill markers"/><path d="m7 8h-5" style="paint-order:stroke fill markers"/><path d="m7 4 1e-6 8" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m9 8h5" style="paint-order:stroke fill markers"/><path d="m9 4-1e-6 8" style="paint-order:stroke fill markers"/><path d="m7 8h-5" style="paint-order:stroke fill markers"/><path d="m7 4 1e-6 8" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m2 6h12" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-10-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2 0 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-6-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2-1e-7 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-2-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2-1e-7 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m2 6h12" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-10-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2 0 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-6-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2-1e-7 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-2-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2-1e-7 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m3 8a5 5 0 0 1 5-5 5 5 0 0 1 4.4721 2.7638"/><path d="m2 6 1 2 3-2"/><path d="m13 8a5 5 0 0 1-5 5 5 5 0 0 1-4.4721-2.7638"/><path d="m14 10-1-2-3 2"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m3 8a5 5 0 0 1 5-5 5 5 0 0 1 4.4721 2.7638"/><path d="m2 6 1 2 3-2"/><path d="m13 8a5 5 0 0 1-5 5 5 5 0 0 1-4.4721-2.7638"/><path d="m14 10-1-2-3 2"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="m5 8h6"/><path d="m8 5v6"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle cx="8" cy="8" r="6"/><path d="m5 8h6"/><path d="m8 5v6"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="m5 8h6"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle cx="8" cy="8" r="6"/><path d="m5 8h6"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m14 4-8 8"/><path d="m2 7 4 5"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m14 4-8 8"/><path d="m2 7 4 5"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m3 3 10 10"/><path d="m13 3-10 10"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m3 3 10 10"/><path d="m13 3-10 10"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="m4 8 3 3 5-5"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle cx="8" cy="8" r="6"/><path d="m4 8 3 3 5-5"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="m5 5 6 6"/><path d="m11 5-6 6"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle cx="8" cy="8" r="6"/><path d="m5 5 6 6"/><path d="m11 5-6 6"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><circle cx="8" cy="8" r="6"/><path d="m12.243 3.7574-8.4853 8.4853"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><circle cx="8" cy="8" r="6"/><path d="m12.243 3.7574-8.4853 8.4853"/></g></svg>'
+    )
+    List.SVGNames = (
+      'arrow-left-circle'
+      'connect-right'
+      'help'
+      'info'
+      'gear'
+      'pin-on-top'
+      'git-branch'
+      'link'
+      'rcl'
+      'voltmeter'
+      'diode'
+      'meandr-signal'
+      'resistor'
+      'capacitor'
+      'inductance'
+      'update-circle-arrows'
+      'plus'
+      'minus'
+      'ok'
+      'cross-small'
+      'ok-circle'
+      'cross-circle'
+      'cancel-circle'
+    )
+    Left = 32
+    Top = 72
+  end
+  object imActive: TImageList
+    Height = 32
+    Width = 32
+    Left = 32
+    Top = 152
+    Bitmap = {
+      4C7A170000002000000020000000FF2600000000000078DAED9D09FC4F55FAC7
+      7FCA92A490165108A55052D9B254C4489892B4CB5892112D1A2A535A9436A9A8
+      A422CB8F44CBCC106AA66D32156DD3326A2284FAB790886CBFFB3FEFF37BCED7
+      75DD7BBFF7DEEFFD7EBFBFA97B5FAFE7F5FBFEEE3DE77CCE3DF79CE73CCF39CF
+      F39C8282E0D7D35F5BE514B5517495A207154D127A40EEB5254D41CC972AB385
+      A2A98A363EF4CE97D655139EB62EB8E14EEBCC7E57599D2FBFC6BAE0FA3BF4BD
+      07DF5A66A9341B144D53D43206DCA3152D78E2D31FACF3878FB2AAD7AD6FA9DB
+      BE441AEA36F1E3EFA8CB8B8A8E8D88FDC7C255DB7EA1ACF2FB55D465EFBBFF01
+      56AB732EB4FADD3DC1BAF9D957ADBB5E7ADFBAEFB54FF4EFBE773DA29F5538A0
+      924E4B1EDA4595B14595352804EE5E8A1E1EB7788575E4F127E9B2AA563F4263
+      4E5BB1A5483D5BA4E836453DE57B9F26BFB9B768EA979B8BFADFF39875E06135
+      745ECAA02CCAA4EC00F88FDCFBEAC756A5830FD5F93BF6FEA33565D9A69DEAFE
+      E38AEA05C87F1469A72CFF79077929A3F221D5AC7B5EF9883A8C4F9377D0F8C5
+      2BAD030E3AC4DA6BEFBDAD2BC64E22CF7245CD227CBFE68A960DB8FF496BEFD2
+      A5751DE8BB7C578FF4F5F956471E77A2AEB360BFABA8AA47FA63153D2B54C323
+      CD418A965007CAACD3F8646BFACAADBFA87BC7B8A49D4F7F316D4EDDC9EF51EE
+      7133D7167DDB73F8EDD61FEE1847DA453EED401D96996F417F664C39D2B47CFC
+      93EFADF215F7D77D4D7DEF1DB49F1F76A7BE8375794DDA77D6754DF32D9AD187
+      0EAC7EB8B54F85FD2CC6333CC5F67CAA7977FA2EFD270836EDF9E4D2F58C898B
+      02F487C7299B7CF0127894DC2F0B5F3BACEED17AEC327EDCFA39D88ABEEDD46F
+      480A7BD2673F92B65FC0FE588FF10B0FA95EEF18C327F7610C3FF4F6725DE629
+      675FE0FA2D7DB0FB861C138BE0519401A6FABFB5A221F06EEEF5BBFB51EEDD1A
+      E77B3BCABA0D0CCA19F2E84CB0AE661EE37B706FE473AF71AFA72DFD31EA7B7F
+      EFF8DEA4F959D1BA08B4095E6D1B070F297AEAAC01D7EA7BF03DF8A90DFFD98B
+      FE7CB77E56A66C393D360E3ABC564654E5D0EABABC36E75E02D6EB25003F3FED
+      AFC6BBB4FF90AB1E9B65EF7FB7051CF371F5BF4CC65FBF0CC75F9B18F84FDF4C
+      F84F58FEEB5187C8FCB724CC3FF99E7F4B82FC916FF9AB24C89F2541FE8EAA7F
+      C0D776D33FD458B2E91F57C6A17FC1A372A57F39E5D33DF44FF56EF021BBFE29
+      3C3536FDD343FF6E9D6BFDDB81DF56B01EB0E13F28F7DA6449FF6F296DBA011D
+      DFB43F6DCF1A00DF5BB77FF1F8DE28DFAA450CB8F0B817E94B6004D5FFE9ABC2
+      E317D08723620F62ECF09E66FC31B61863E8FA8C39C61E63B078FC4DD0CF18A3
+      29FD5FD599319C8EE7A5E33FF012788AC80676FE739AF48714FF814751177856
+      44FD7F3CBC129E99E2BF8A970AFF3D2A889CA1F9AFE2D986FFC2CB45B67D241D
+      CFA30F81CD9CC1DC21F370F308DFAF19731773187319731A739BD75A0C732273
+      2373247516EC254606507F872BFABB9397AAFF4B2BBA5FD14245E73A9E55650E
+      A70EFA5BA8B95DF8717D17FC05F41737F943FDBD907147FF926F39DA96EFA6DB
+      FEBAC83AF5FCDEAE72F11EF247B1DC3DDFB9BEC7784136424692F9B699EDF955
+      3714CEB74A952AA575087B1DD4DF71C8407EB239DF0F998E3EC9BC84AC67E7CF
+      F016A383B8C99FEAFF2A8A3EEB7DFB837BD481FE16443FB0CB9FD20653E53E3A
+      F8066462C6AECCF16EF27775671DA43F8D0EA21F5026E3171EC23C2A7C12D9BF
+      B5D13FF8BE6964C9C33CEA704710FD80B2D1716CFA07BCE36A74212FFD2BCE76
+      606DC1E85FCC17E87E8A1E33FD1E3E8A8E18408FFC51D14E97FEB0D0475FEC05
+      9F44C7B5E920CC9BFF3EA963377D0FDD38AC3EBD5FE52AC5FA79B972EA5D3750
+      E649CE3A1CDBF254EEFFA4A83D7C907BE8FCE8FE2500FF31A3F7E4A9FD33EE7F
+      365EE0BB5660D7FF597390FED726C4F8CB9407B88DBFA0FC27D3B1EFCA7FA2F2
+      5FDB7BD70BB236E2C57F4BC2FC93EFF9B724C81FF996BF4A82FC5912E46F5B3D
+      AE4CE91FAACFDAF50F7858B6F48F4CF52F784B1CFA9797FE09DFB4EB9FF09D94
+      FEBFBBFE992DFDDF4FFF6E9DE8FF89FE9F43FDBF5D8EF5FF8E2233FD55E44923
+      577E2573D5758A4ECE82FEDF8AFEFED4171B8B863EF99CAE137CA6629503AD43
+      6A1E69D56E7482D5FCAC73ADEB0B5FB466AED9C9FCF684A20E31E9FFC72B7AFB
+      D6BFBC995AD3852A56A9AAE7D36A47D6B30EA87AB0964DB87F48AD3AD6D5139F
+      31796B65AAFF534E9FD10F5B7B972963952E5BD6EA7ECD4DD6E885EFF19E7C93
+      158AD6F31DC6BCFE1FEB777DAED47305EF7BDDE41728E325458746D5FFB93FF1
+      E36F352EF7EF78F11DF2FE53D1D98A2AD9F29741F6603FF19E7FFC5B8F93B2E5
+      CB5B77FFFD43D25F1C55FF577F275C32F23E7DFFF2FB1EE7FE0CE49D34636796
+      D1272EBD650C79EE8AAAFFABBFAFB24FCAFB4CFEEF4FE4691060FC9C095F0007
+      DEA8FE9F1E55FFA7ED549FDC3EE1C3AF77DB2FF3C1AE888C78F14DF7E8F2E82B
+      EAFF2999E8FFD27FE80BA57C704BCB7CB4FE86190BAC72FB56D06345B5D94E87
+      9D879BFE3FD6A1FFF70CC9A7E149DF8D98F5B27574D35374398C95E1D3E652D6
+      A38EB46EFAA7E7FE7B00EC2BD43BEE687B5E2FAB40C67F9333CEB2EEFFE76796
+      F0E9031CE94F73D1BF23E1C367153FDC09EF236FED464DACBE8A4FA8FBCC3797
+      B9F17A0FFCB10EFDBF6740FCBF9C73D588627EF5874196D2BBB10998EDB55FE9
+      D3FEA1F47F5B596FB7BBB89F75C4318DD8D3DCA6FE6F1C66FF3F8AFEEF28EB77
+      F43B45DB150D0EBAFF1F55FF77598758044F527D8072DE52542D9D5E1455FF77
+      296BDE80314FE835A7D265CA5AFC76D369E3D2FF1DE5C0337732E79AB998DFF2
+      1DCA7BED4567A2FF3BD2EDAD68738DA38E4D8DF91A4737307250E9B4FBFF11F5
+      7F47DA7B903B1BB569AF89DFEADE18977459D1FF65BEBF496C03962A1A49BB24
+      FA7FA2FF27FA7FA2FF27FA7FB2FF9FCDFDFF6CCC3FF99E7FF3297FE45BFECAA7
+      FC996FF93BCCFEBFC758AB13227DC6FBFF19F2F3D8F47F99EB3E146A13304F6C
+      FABF4AF731739FACF17C1C304F9CFAFF7AD61E217E67801F55FF5F7F68EDBA16
+      14023F4EFD3F0A7E9CFA7F14FC58F4FF28F871EAFF11F163D1FFA3E0C7A9FF87
+      C5CF86FE1F143F9BFBFFC856CD3A77B7207EE77AFF5F64DE8D423D13FD3FD1FF
+      7F03FA3FF26237EC91148DB2C93FB7CBBD6E86A76701BBA1A26DE8FF37CD7945
+      F38666679DAB89DFDC13FF7FD6E21B66017F26FE56E9FA1F69489B05FC07864E
+      7E5E63D46FD6DA1AFCC80C35EE5ED3C46FEEF18C34A4CD00A7147B86C8948ABA
+      2BAA0D0F9EBE6A9BF6598497EE7FE041603047F617DAC93D9E9186B4C2B7C97B
+      8E9435DD6F0FCFAE5BDD3873A17562C7AED6D415BF50CE96AE83865965F7299F
+      6A63F69AF8CEB63CDB6A1FD724F59CB4E4212F6560DF4A99F09234D85DF02FDD
+      AF52B14DEB716DCFB04EED7999FE5D6AAFBDAC332FBFDAF0D2CD769EC66FEEF1
+      0C9E405AF290F7B8533BE8DF9429BEAB5D3CB09BCE5C5BB4F524F5DE5AA746BF
+      96F7615FF191F7D7185FB8F3140D14D9F90D45FF5054A86880A2F349F3C87BAB
+      537B91463FE72F658301960BFE9A56DD2F4AA59BB672AB6EE7C6A7FD0E1ECEBC
+      7339631EFB06F63ABB0CBC4EDB3C34EFD243FFA67DD5B39FC526B33F79C84B19
+      9465DEABD53917F11E6B1CD8474EFD728BFE6EEC9D4A3B8D135FAAEFA40F2D46
+      76474EF51A7B87ABF71CF9DCEBE47D47510FC94B19E32873EFD26534065860DA
+      E7FC3F3E34A578FC0EBB8D671F3878EEBB031F7C4AF76FEAC7BC7EFBDFFEA575
+      EF499FFD68619BD1E1B2817A3D00B945FC16DFB6AF47502665830196F10594F2
+      77306F51FEC3EADB890DF479F2FCCE5B9E7F433F438E90B59EC5F8BC8AAF615D
+      F9BDF8CE05EF5A950F3D4CD74174A95152067D66D3C3EF7EA5CB11F97B87609F
+      36F193EF526D88AD45A336679879AC0AFBAAB439F7B1FB604FDBB9D665DB839F
+      401AD21E5EBFA13563F50EC6C9C1944599DC3738608AFCC25ADAE6410F4DD5F6
+      23D8B154A956DD8CB181F42BD2D3BEF2DE7EF617AC4D2D212D79E8A7C29F3653
+      2665833168DC34537E69C9578931F4E8076BEDBEE9C8BE53BA293EC23D6C6C03
+      FA195F445AF274B962A8257C6F499B1E97EA7B60C878ADE4C877F3B54F3CABD3
+      B4BBA89FF18D7F0DF9967B62FF11442FAB37E9F30D3A0FE3131B12CAA24CEE81
+      01964BBEBCE1EFD1FEAAAD626F7FF54DDDDA3F2FFD4F6149F9654AC0F8D3FCA7
+      5A1DE13F8A476481FFF4B0F31FB00CFFC929FF15F9CDCE7FF7987F4A6771FE29
+      B3DBFC53678FF9F79C1CCCBFDDF79C7F63973F54DADDE40F29CB4FFE08227FB1
+      666893BF06B9C95FC86851E4AFC0F2A71AC3AEF267236FF993B244FE9C9789FC
+      8D9C1F44FE2EFC6ABB5DFEEE1E46FE0EAD7FCC79D51AFC70616CFA4709D6BF7C
+      F54FF8DD83FFFA226BFA67BEF5EFE42A9997F08BCEF8512AFAC8E623F99EACF9
+      9D9645EC53985759573DEF4FB75AC79FDAD1AAD5B0B126E2E25C34E22E4B6C87
+      1705B18F0C893D69DA8A2D7ADE675E65ECC3FF0EAA5153AFE19B39003B706448
+      C5139933CE8F6B2D66EC3F3FD336F8C5EB1127689B7BD98B456EDB845C829C61
+      6296E003AB9E23F374C8107B186D8A9D7F81B6F7EDC2BB6D173FCCA36C7D027E
+      3556B5D1B6D6DD2F4EC9E36AFE45263938136C23039D3B74A4D9776FE793A7B5
+      924B7E6A7C7A279D477C134647C2FEF737296CFA1B728CF859CC1699C012DFE0
+      B18A2ADBF29E3F7EC92A2DFFF2AD244DB90CB15721432A19DBEA73E778FD0CDF
+      50CA171DE7FFF0DDB07D8F0F5A743D4FE71719BB4586D8574E59FEB396B7F5DA
+      7CA5CA7ADCD1DFF91FDB68B10B2865E478E3A77ACD137378363043ECEDF469EE
+      D76AD0D87AE23FEB78F635BC803E4F5B3F503C1F9E23650D4666B0C9DFD7C681
+      8D8CA7FA177DF00AC9F710FA3DCFF82EEAFF5BE4FE48B3FF277BFF83A3604FFD
+      72F3EED86B8B7E74F8188C1E3AA9584EEA3DEAA1543C43646523CB3EB0E8BF9E
+      FBEC3ED88302603757F78ACC7A1F3A12FEC060B11FC29E0C7C43C64A0517EC59
+      1ED827A04B3638E5347B9B6F70603756D8EB4FBFA86F4AE6173D927DB8ADF827
+      DBF67727B8609F885E84EF8603BB0E72EC53CB36E9BE7EFA857DBCB0BFC30F80
+      BC358F3DDEE8F9F731179EDAB318BBDE89CDD1A5B6DAD7FE6C65BC64EC108E57
+      7A93C418AC63FFAE2273AFB1EF473AB1EB366966FCCFEF56F4DF5EB7DC9FD209
+      643C0C73C1EE407D53FBCF6A5C33A77BECE596B1FD8F6FD877AC2918ECC99F6F
+      A08E43EDD8071F51DBEC7DCEF7E873238D5D42FF7B2792EEB100BCC11FFBD6B1
+      BBB015EF356B015E76398C15D20F9F3E8FB4BD7285ED817F7904EC3EAC759972
+      6C6D3E2A405B5E8B5FA15E7BBB58AFBD7D62FFCEF6B994F504376C79BE8EFD5E
+      7C1283624BBE6A6A4C6D242F3294ACF1CC5154D3A677DC066F3945E2473AB125
+      DD75C83DF8491ABE1B628EBD9E751CD6C890ABB071553C679B89DB396ADEDB8A
+      2FD5973DDEFA7ADDC78E6D2BA741103B51977CD8C17C862E875F6781C4DD634E
+      C5C747FB572A3AEAA416D6A3C56B21B1DBA9895DDF2CE6526288F01D4D9C15EC
+      3CEF9CBF04DC1FD2CD9D31D4A3ADC8ECF6982B2B155DE3D62F93EB57A957EE2B
+      EBBAE365CD19DFEA4372848DBFF5F23BE62FD6EBC1670FB951FB132B7EF04B98
+      58F611B18F465F810F3BD796D863167DF6F200E51C2E3EC99DDDE40DBFF54723
+      87C06B883B831C67EAC33A9BF0804A1EF98F503477DA8A5FACDBE7BE65C137C5
+      6E682ECFD26057516DBC1D5B29F62BC47FF63A59D75D6D6C072997F56D97FC35
+      D00198038DCF825E7BAD5CC522768FF8E9D7F6C13F8EF6B5EDC1FDDDF66CA8D1
+      1FC417FB4697FC2F1A1D07FBADDF0FBEDEEAFAC73FA57424A9C35FFCF6AED8E7
+      620F416256AD11998B7D9D672FBC7174F11AE724BDC639C0D9EED356FEA2ED1B
+      C17BECA3FF3373E86C646AEAC3B329CBB46C57DB672D67D909EDCEB4CBCAE836
+      BFDCF5F2077ADD97B694B9EF7847DEDFD34FC8D7AD78ED798EEDD99C6E570ED7
+      CFE80FAC13FAB4C1006C9CCCDA4625556FEACE7A0AB2016BBDB4854B3E3FFCD9
+      41F125FD447464FA00F6F5E46BD8BA9D75D3EC7F9898C46E7E096EEDFF5E98F6
+      7794874DDD26F650C097B5057480FD7CF22C34FD8F7D24F600C2F43F97F2169B
+      7513C13FD8272DFB7F73473CFD929655CCFA5798F117155FDD3F90B1C7B7C5FE
+      8F3508F621C3F29FB0F8322EF135FF9A3D557447D61D864DFD9BD977EE1196FF
+      06C197B666BDFD93FBDF58AAD73A0B242607EDCFBEB95F3FC900FF108967F1F9
+      7DAF7FAAC70763D2ECADC9BAD214E6EE98E64227FEBBAC5DB4ECD633D5BFD003
+      E49DD7D22631CFC5297CD6D97A0C1D99DAC3661E145C64D33F2BDA3F0BB2400A
+      DFEC2356AB73948EF3227BBBD76703D786FFE1F1C27F20DA5D62D3DF9D4D5C1B
+      FEF7662DE9E44EBFE71BB026727A8E6440F8EF4E741FF0C59EF79938C655006C
+      BFF967899F5D7E0CD891E6DF18F79222C91F31E14796BF62C2CF48FE8C013F23
+      F93BA63A64A47F9414FDEB7F55FF2C09FA77C87AEE25E7D8CC52F45C007A4D6C
+      5366B9D9B145C01F826F0D7E90F862A423D6E9EB376D6511278AF92406FC3197
+      DC7C6F5ABB14271D7DF229E07F1103FEC98C176C9FF03FF1A2FBDFFCCC6AD4F6
+      8C14BED8332EF429F70089BB5BC9834AD9D2569631D3D68586167EB57DDB49BF
+      2B8E31DDA8757BFD97356CE2A939308F125B9655226FFA117DA86E9AB6E9A0B0
+      B7186CFE12A7CE0D9FBAAAF1BD09DB41F6C98D5CED46CCC53207DC13069B7640
+      7E76E2E303AA9E6D42BEDBA5B31DA87DB7C8E7466267382204367E775739F165
+      6E5DAD6388B1F7756A47A3476C97D87E1F891E6DA725625BB26F086CF6E95BBA
+      E09F8C7E8ECE8A2E316DC596ADA25B958E30163CB1E5B91BFE33BD456797B394
+      1E8C380E7DB17DF0BFA8DBA4B9DDFF797036B07DF05F3DA3D7007D6FEC9B9F5B
+      417DD9C362FBE0CF30FB59B22FDE321BD892BE05F67BA4652E109BC848F861B1
+      0D9F8457135352FC41AF8E821F05DB3E5F306789EFF95E61F17DB03B7AC83023
+      E0935EBC3A0CBE693F7451833D7DE556576C493F1E3E29F13996B9D9BF86C46F
+      64FCC4A9831FB6A47F87B521E60B99B3AA6688CFF77A9A3AD00EE9BEB75EBFD8
+      7DFDF2E04CF06D7538D66E5F95C9FA6126E3FF5782FF4C16F13F0880FF5153F1
+      F1C19F3BDDDA7C48FC1F6A36686CC73FD425CDC72776E852ACD73FF99CA74C13
+      011BDF9AEDC8517BED5DDAE0577649772DFE2DE0B3562FFA49D918F02F448EA2
+      5C7C3490693DD255C357837515F6CC6E7DE19FA60E23C476BF6D086A67CE8643
+      8E42962BD87596A39FFDCD33E84365F6D947D7017F12D658D019FC740A371AA9
+      DA12390A59CEAC5922DBFAF98EC93CF13275C08E31AC2EE52AA32B79129956B0
+      DB06D4B767F32D9833E893D8F607D1290D75E83DD0AAA76439E449D97F5A1D41
+      9E22DEF1B5E2B3F11F8975FE5C405A64D3AD4F0EAB5FABF49DE42C8F4B02A43D
+      587C1046F9EC0B5590D8688F89ACD3D8A7BC06AC6D13BB417C8DD2F9E92CA48F
+      CA5AE0428F34F7E1B3C5FA0D6B77933FDF5024711C0E71497B09FDCFA607DC92
+      067F1D76AEE24BBBCE23CDFC7617F7DF2D4ED995E3A71BFB2E676CE64BD957B0
+      ED13A63B87286DFC256C6F894DCCFA1DB6F88C2DC6C5358FCF26CF73CE75676C
+      DF6CF8F7F8C50B09117FA69AC46B7F1EFD023EC71EA1ECC3D613FBCECFE1CF0E
+      7CE81B2F3BE908F17F58DB7EC1C4D8A13FB0868B6FDEC00726EB356727FF90F8
+      E5F3E3C0973CDDCD1EB9943DDE2E7F1CD3A28D55B5C611568356A7EBFF1B17DB
+      A12E8E11FF0FEC6114ECB2AF1D67C717FD8F3D9ED8F1658DE8D3F6975C6ED775
+      FBB9C85FBF4FE12BD925137C59DB78547C41D763778E2C8E9FE6CCB5459BA54E
+      8559C47F75D8D4B9DAFFCFF8073206253EFB084913085FE6A796B6B97EA30D7F
+      A3ED7E4BB32EC31EA5F11381F6AD788075D58459665C950B8A2F3645AB9167EC
+      73BDB14DB4DF93B5A3D59267C69837965AE75E7BB3F6E9668CE1A38B9D27EB47
+      21F0AF60FD3DE8DC2F674F187F80BEB227BE14390F7CF656D43CBF43CE340B82
+      DF993909FF53FB7C4FAC7DC87E8F34327F7576F4056C68DF3476307F9AF257A3
+      FF07FDFE97C87A8999EBE761AF2A34CF767F86D7FCADEE5F6064DD1EC5BE3BE3
+      FE17F0F3DDFE25A0FF798CBFDA9AD28EBF6B321B7F71F19FF29AFF3C1D9AFF64
+      CA7FB18DA92DE7DA47E5BF599C7F9CF3DFCF71E1879D7FF3247FE45BFE4AC99F
+      0EF93B27F267BEE56FBBFEE1C04FAB7F04E8FF61F48F7CEB5F79D53FF3AD7F07
+      1C3F49FCFF24FEFF6F3EFE7FC0768C23FEFF8732BEE6635F11D27E893C4F72BE
+      7706F1FFE7E02B2E71B4BE75F319F6E039DF9247FCCCE76470FEDF02E34F2C32
+      EB8000F803484B1EF2CA188C7AFE5F1FCE1C34EBD8B2265B2ACD1CFFB1B1E390
+      F30A8D6F6694F3FF78F61D7ECBC4B8109FE6F63EF8ED49435AF2888DF23E665C
+      4489FF4FDC006C4E0B76C51478DE07FF7973269BD8A9DEE9781EE5FCBFC3559F
+      DDCE9864FE9EBE6AEB4E371F06EEF18C34A4250F791D6922C5FF677FA4C775B7
+      E834C42153FFDFEB92E65E9E69DD56A575B32D8B1AFF9F76623F01DD8D312C36
+      EF151C636E1DCF48237B0F6D5DCA891CFF5FDD7FDFC4D0738E45FB9813BBD9F7
+      3DCA881CFFDF6D2CDAF710DDC65CC0F60F14FFDF6B2CFA8D399732328AFFEF36
+      16D38DB900E32F70FC7FD6149C63D165CC1DE1352FC711FFDF3916D38D395BBE
+      B8CEFF6B8BBD9A198B66CC71CF6B9F31EEF8FF8C2F13D307E2B7CF98CBC6F97F
+      A9B1E837E6B278FE5F79C659D34E675B908CB9F299C85F61E54FD1A9D70B9D1D
+      87FC1941FEEE203C2889FF9FC4FFCF7AFCFFE4FA6D5EF98A2929362CAB654CDD
+      1F44FF947CF8CA6C159DB55506F82F205B616321F15BFF9BCE9E47E6A6ADC481
+      C38E0A1E94017ECA7E9375537CA2640DF101AFB69075C1B4EBF761F1916D0B24
+      268E5F5BEC86EFB37F11161FFF5FCE95C746CDD6163BA52DF6CD1AFEEEF6934B
+      F0F7F66B8B2CE3E3FF7DE5CC353B37EDDE16FDF11534FDA25616F18DFF3B7B26
+      AF7AB4C5F26CE3DBE424AFB6088C2FDF6BA1F834AE73D00E87FDF48F2E698845
+      B71DBF227B5BD8F077BAE4F94130C1BE1DBB57F6498D3D859DCA48DC69B7674E
+      AA5AA3A692D12AA7CEE52406855B3AB0C4D6F6F612809FD7F60FCA7FBCFA1F3E
+      634EBE64CE3FF8158EBF7CF39FBCF1DF196B765A3EEF5C21DBF35FBEE7DF48F2
+      47E6F8F996BFF22A7FE65BFE4EAEDFACBE57476C7382F81CDC15773C14EC7158
+      D70DE273317CDADC40E76A84C066CD720F7B24CFFDFE7AC7E8781831E2A7F8E7
+      B12DDAFAFADA204B85397F392CBEE88F4B3D7C8D36863DFF39347E8CF66F097E
+      829FE027F801F4FFF501F177B37FF648433C9337A3E8FF05E9ED6F77B21F03F1
+      DB23CDB3ECCB108B3CACFE4F1EF27AC51A0373DFFD2B59900F7E4A7F88A8FFBF
+      E965F3E5987F3606D4DFD787D1FFD3F49B20F6AF81E37726F8097E829FE047C4
+      DFE821A32FCD263EBCD7E9FFE72474982CE1FFE07716A79DD0E5BCE2AF64803F
+      0FDD33888E2A36839FC7AC231F24BA77101D7D9CF3BCD1E44AAEE44AAE12BAFE
+      58496C636F8E89868489578BBF2667BC728E541C44599419101B3F4DAB5CF97D
+      63898303519657FC233FFD9B78BBC6C72D2A514698F9DF65FD91FDCC5E116979
+      80F8674EFDF34787FEFF5106FDF82387FCF56318FD5FD696D76580BFCEC84861
+      F5FF1CE2E7B5FD03AC3F65D6FF42CADF2560FCE595FFE49BFF9684F927B9922B
+      B9922BB9922BB9F6989BC78B4DA78EFF2FB44CEE8DCF3276FD2797AED73678E2
+      2B4A5DC6F39B7B3CF3F26D8B09BF25315C0A3CE2A74BFCBE96D9C48F337E7B82
+      9FE0E71B3FCDFEB3937E72E0EBF57507FE4F01CA096CFFEFA42A8756D75827B4
+      EB6CE2187DC26FEEF12C481961ECFF73809FD7F64FC65F829FE0FFCFE0E755FE
+      CAB7FC995CC9955CC9955CC9F52B5BD3392BC6BD96A07496605F42BCD7DEA31E
+      8A6DBF291D8125316689A97E7FCFE1B7C7B6D71694C0149FC64E4F7DB171C7B0
+      A97FCB78AF3128810526D8F20D1A485BF42666AEA237E4EC9B4F24B6FC08C7BE
+      2A7AE3CBC4B3167A59EED9D38C90BC9F48596F48D9BD05AB81A30FE2B7FC01F1
+      65894DCDD941A7F6BC4C9FF329E75D4F96B3791612EBEBD25BC6E83410BF25FE
+      D7424933993CE4A50CD2502665830196039B9851DF1023D9EDDC51CE0297D878
+      9B89235CB67CF93DD2704F624A6F26AD393FDC4E940D86C4B5B6C77E5E806F33
+      69B027BD7AE2333A7E12B1E439DB96B24B972D6B5D7CD3BDDA0F98B239538F38
+      8310BFB9C733D290963CE4A50CCAA24CCA06032CE3974BCC22DACEC45E7BFCD3
+      EF8BE47C42FAC4297C5BF66F29BB4CD9727A2F59D6390B1535112AE41ECF4803
+      86ECF9BE2C6550D618CA06032CF95EC44B1A6E62C8115797B3DF1DDF86984BDF
+      1CDDB4954ED3FED201AE3E19DC3BA3D715C567FB363D65B718F7B63413C128D8
+      154772B8A227CC9904A317BEB7C7B90592EF5FE68C36897337C925CDA41E438B
+      E3E2355369C9E392A63318A401136CE21FDEF7FAA7FA9BC899826E67A4DD7AE7
+      8277AD466DDA9BD892DD5CD274E31969484B1E9734FAFC46B0C09498D4C4C81F
+      2036AA4D7DE68887251EEE8D3E696E94340FFBA4692A5803E2387F3AB9922BB9
+      922BB97E53FA4A755BDCCDF3E4DCCD1A59C66C24F2FACA692B7EB188518A8C63
+      E270724F6C15C7C6B9064A0C6DE42B25AFEBB8A2F59BB5D6F16E9DB22571718E
+      69DEC6EA7FEF44E2E716C9DA70B50CB1BBCC5C5BF43DB8C46F0507D9121C626F
+      5E78E3684D9C0151BF592BFDCCC8CBC48E5579F1F73C3322762FE2CB71761065
+      726E0A720BB148A59D6712F35B64557EAF20AE2FF23569C9C319A2C4FDF58A47
+      EDF7DE601F75528BE273AE551D249EE99C34325273D24CFCF85BCBD49B78BE52
+      874E41BF376D6EF223D3AAFFD933EB1AA2FE5D959CB7A1C3650353E774CBB738
+      CC233DE7860C9333AB0AF9DEE6BD05BB89A4B95E51C38075684C1DCC7BC819E0
+      852EE92E456E95B30ABE55FD5CF735BEA1B4F9F9C8C97C5BCE6F5265AE733BC7
+      D8AB1DF8169C7BB3FF8107112FBBC879F60B6577BFFACFBA8E3714CEB7CCBB8B
+      8E84FFF32AF64A4DFF1F35EF6DEE9F1BE25BCCBEF68967F55908AAEE9B5DCEBD
+      E9C97958E886C498627C338EE8E7BCB389178ECE24FAD1D761E2BDA8B4552476
+      2EFA773B97E7C8FF9F9A78D6C451677CDBDFB961ABD34D6CDDB9D9E0B39C4BA7
+      DB60AF62DDFBB03A47A7DEB9CFE8874DDFED9D41F9EC11AD244E9D9CE756CAA5
+      0D56376A73468A9FC6F5CED49BB3C638DB9A38CE72BEF4289774A378461AD2CA
+      F96499BC730DEACE3B3494F3C420DE51626AEDED485F4ADA66BBB455DD0CDF79
+      3DDF8E6F68FFA67C6339FFED822CF423FDCEC4DB36EF4C1FA62FD3A7E9DB05BB
+      CE48F8D44DFF1459E20D1933554260E30FFA3563D4BC33639731CC58664C33B6
+      19E38C7569839E8E320E8047C02BE019F08E10F8E7C29BECEF0CEF828799B525
+      781B3C8EDFF03C789FA38C43E091F04A7826BC33E8BC034F8637C3A325BE3E6B
+      1BE7C3C3E1E5D409DE0E8F87D7CB3AC6A52EE5143257A4E61F3587043D378BB9
+      49E628E6AA26CC5D66FE91581A8532C70DF38A63C71C49DF65CE241F73A8D421
+      DCFCABB0CD7A94CCA3DF3BCF43F1C9DF0999C19C05407EF91673FCCE4292B595
+      39B4B9796F641889D3DB25E458EA431D90A18CFC856C25DF7685C85C634406E3
+      F772FA397DCDC85FD441B07B451CCF67F22D9025CD7A6AF1386AA5654E237F22
+      8B32BE8DFC495FE37B4B9B77C990A7707EDF0C646A646B7090B5F790BF954CCE
+      F80617595DFADAE131F2B6FAA25B2C47D740E740F74007411711FD63A5E8288D
+      B2AC0BD5103E799EE860E862D513CD34EB7A6F72FE5F72FE5F72FE5FB0768CE3
+      FCBF253E6700D5171E5FE8739E4EE0F377C29C3F24E9DFE29C5639ABF5AD3472
+      69A4F3FFD2B4EFFAA0F127A39EFF1717BEA40F7DFE5F3AFC90E70F473AFF2F2E
+      7CC913FAFCBF98F1439DFF2763EC6D0F1BF2221B7E91479AB7ED632DECF97FC8
+      B59CC5EC8CDF67081E05B93D238F9CE33CD3565EA8F3FF7284EF79FE5F8EDA3F
+      97FD2FA3F3FFB234FEF2CA7F32E1BF21F16339FF2F1BF34FBEE7DF92207FE45B
+      FE2A09F2674990BF6DF548CEFF73D13F7FCBE7FF25FA7FA2FF27FA7FC9D0FF03
+      D6216BFA7FC87DA9D8F5FF9075885DFF8F508758F5FF08F8B1EAFF11EB109BFE
+      1F113F4EFD3F086555FFF7A35CE8FF31E147D5FFE36AFF5CF6BFD8F4FF18C75F
+      5EF94FBEF96F49987FF23DFF9604F923D1FF13FD3FD1FF4BB6FE9F5CC915533F
+      AE108617C5885B1A1F4CCE9516FBCB1A39C69E79C7FCC57A3E107BF471B9C686
+      8763A73662D6CBE08FCC07F675935FB0C4C6B5422EB0EF9CBFC40DBB6296B1B1
+      E99EE181BD9F236D65F1EF299507EC1366AE2DFA4664D297323D6B380CB6A47F
+      4C9FAB5DAE9CB14D9F902B6CC973357D137CC6E523EFAD267DFF5C604BBE329C
+      E58EAC8BFC52B749336C29B786911FA2623B748495465E3DFDC23EE45D13C4CF
+      25536C5B3927167EB57D0B36AC05BB7CF1F17F29936D6C5B79DA1708799BB2A4
+      3F3E9A0B6C5BB963B1A34FF5C7E23821FD73816DE399AFD8FBA3D20BB79AFD94
+      6C6207E88F87651B3B4D7FFC2E17D8B63AF4B2F747E289E4611E7B90FE082631
+      38F061C915B68D3F7ED16DD070AB40E1E3D323315DB28E6DABC3911257D4F4C3
+      2A0579B89CBE83C9955CC915EBF8AA2AFEBE35B350764D29BBAA0FF6E777BCF8
+      8EA5E69D9FD5EF8E316277A44CCA06C3AD0EEA5E0F9E1788BFB69AF3B7C45107
+      CAA02CE3CF2675E8E1D63ED4D1A48BA30E4E6CFE4ADBD60C9A3E6A1DA296A59E
+      7740EE70D4997C1D426067544626F9E3A87FD472E2C28E525EDCD861CACD1676
+      90F2B38D9DA60EDBA06C637BD501DFD4133B74CD09B6A30EDB8C5F6C713DBAEA
+      B6C836F6EEF85D6DF85D7282BF67FB77B54C3BE4FADBE7B2FFE573FCE593FFE4
+      93FFE673FEC9E7FC9B4FF923CE6F18B6AC7CCB9F2540FECEABFE916FFD2BB902
+      B56162FF9FD8FF27F6FFC1DA31B1FF2FC8AFFDBFF4E58BD953A3CC5CDAFF1BDB
+      03E25CDF34FB1F3A6E5EAEECFF9D3617C4D262EF428D5F2BDBF6FF3EF61E73B3
+      6DFF9FC6D6A46250FB7FE25F29FA52D13B41631905B1350968FF7F067B4D2DBA
+      9EA763B4CF5C5BF4ADFAFFB84CDEDB962E88FD3FF81B8961CFBD4E7D07FBD621
+      28B60FFE1EF6FF8A2E7B72E9FA22C30BBDEA1006DBA7FD5DFB9FFADB6FD2673F
+      EEAA43BF213A769CA94314DBA2B0F6FFEA775F8F3A3489686B12DAFEDFA31DB6
+      87B5A9CAC4FE9F3AD8FB03EF10761F3C53FB7F671D4262C762FF6FEA405CBF1B
+      662C088A1DABFDBFFAFF1C457F97B153312EF923DFF25749903F4B82FC6DAB47
+      62FFEFA27F26FEFF89FE9FE8FF89FE9F23FDFF7D454FCB3966AD4360B7963CE4
+      FD2003FD7F16B192196341D7A3CD7A337924A6FEACA8FA3F7582BF065D1377AE
+      758BACBA20AAFF3FFC2CA80D878FBD471B3FF93380FCDDD1631FA363C83491FD
+      FFE3DA7FCC44FF8F63FF35ACFF7FDCFBFF61FDFFE3DEFF0FEBFF1FF7FE7F58FF
+      FFB8F7FF33F1FF8FA9FF45F2FFCFF2F84BC77F62D9FF8FA2FFD336E9F85A001E
+      D826AAFE9FABF927DFF36F49903F12FD3FD1FF13FD3FD1FF13FDFF57ABFFBF92
+      2FFD9F79FDFAC217A9C3AB39D4FF874C5FB5D5AAD5E884541D72B5FFEF94436A
+      353C2167FBFFAE72D8AA6D562EF6FF5DE5D0E2F71D92EDF87F3ED81D33D1FFE3
+      C0CE54FFCF143B0EFD3F53EC38F4FF4CB0E3D2FFA362C7ACFF87C6CE86FE1F06
+      3B2BFA7F08ECD8F5FF90D8B1EAFFD1B0A3E8FFB16047D4FF07C7881D5AFF57D8
+      564CD891F6FF8DCC902176A4FD7F23EFD66AD8983373F538C9A1FEFFCAF0E9F3
+      5275C893FEFF4AA2FF27FA7F2EF4FFFF073B3DF8A7
+    }
+  end
+  object imDisabled: TImageList
+    Height = 32
+    Width = 32
+    Left = 32
+    Top = 224
+  end
+  object tmrTimer: TTimer
+    Interval = 200
+    OnTimer = tmrTimerTimer
+    Left = 712
+    Top = 544
+  end
+  object tiTray: TTrayIcon
+    BalloonFlags = bfInfo
+    PopUpMenu = pmPopup
+    Visible = True
+    OnClick = tiTrayClick
+    Left = 632
+    Top = 544
+  end
+  object imSpecial: TImageList
+    Height = 90
+    Width = 90
+    Left = 208
+    Top = 544
+  end
+  object imSVGListSpec: TImageSVGList
+    RenderSize = 90
+    DisabledLevel = 180
+    ImagesActive = imSpecial
+    List.Strings = (
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><rect x="4" y="6" width="8" height="4" style="paint-order:stroke fill markers"/><path d="m2 8h2" style="paint-order:stroke fill markers"/><path d="m12 8h2" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><rect x="4" y="6" width="8" height="4" style="paint-order:stroke fill markers"/><path d="m2 8h2" style="paint-order:stroke fill markers"/><path d="m12 8h2" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m9 8h5" style="paint-order:stroke fill markers"/><path d="m9 4-1e-6 8" style="paint-order:stroke fill markers"/><path d="m7 8h-5" style="paint-order:stroke fill markers"/><path d="m7 4 1e-6 8" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m9 8h5" style="paint-order:stroke fill markers"/><path d="m9 4-1e-6 8" style="paint-order:stroke fill markers"/><path d="m7 8h-5" style="paint-order:stroke fill markers"/><path d="m7 4 1e-6 8" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m2 6h12" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-10-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2 0 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-6-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2-1e-7 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-2-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2-1e-7 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m2 6h12" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-10-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2 0 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-6-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2-1e-7 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-2-9.625a2 2 0 0 1-1 1.7321 2 2 0 0 1-2-1e-7 2 2 0 0 1-1-1.7321" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m2 8h12" style="paint-order:stroke fill markers"/><path d="m5 4v8l6-4z" style="paint-order:stroke fill markers"/><path d="m11 4-1e-6 8" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m2 8h12" style="paint-order:stroke fill markers"/><path d="m5 4v8l6-4z" style="paint-order:stroke fill markers"/><path d="m11 4-1e-6 8" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><rect x="6.16" y="9.08" width="3.68" height="1.84" style="paint-order:stroke fill markers"/><path d="m4 10 2.16 4e-7" style="paint-order:stroke fill markers"/><path d="m9.84 10 2.16 4e-7" style="paint-order:stroke fill markers"/><path d="m2 8h2" style="paint-order:stroke fill markers"/><path d="m12 8h2" style="paint-order:stroke fill markers"/><path d="m8.6875 6h3.3125" style="paint-order:stroke fill markers"/><path d="m4 6h3.3125" style="paint-order:stroke fill markers"/><path d="m4 6v4" style="paint-order:stroke fill markers"/><path d="m12 6v4" style="paint-order:stroke fill markers"/><path d="m8.6875 4.16v3.68" style="paint-order:stroke fill markers"/><path d="m7.3125 4.16v3.68" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><rect x="6.16" y="9.08" width="3.68" height="1.84" style="paint-order:stroke fill markers"/><path d="m4 10 2.16 4e-7" style="paint-order:stroke fill markers"/><path d="m9.84 10 2.16 4e-7" style="paint-order:stroke fill markers"/><path d="m2 8h2" style="paint-order:stroke fill markers"/><path d="m12 8h2" style="paint-order:stroke fill markers"/><path d="m8.6875 6h3.3125" style="paint-order:stroke fill markers"/><path d="m4 6h3.3125" style="paint-order:stroke fill markers"/><path d="m4 6v4" style="paint-order:stroke fill markers"/><path d="m12 6v4" style="paint-order:stroke fill markers"/><path d="m8.6875 4.16v3.68" style="paint-order:stroke fill markers"/><path d="m7.3125 4.16v3.68" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><rect x="2.92" y="7.08" width="3.68" height="1.84" style="paint-order:stroke fill markers"/><path d="m2 8h0.92" style="paint-order:stroke fill markers"/><path d="m11.375 8 2.625-1e-7" style="paint-order:stroke fill markers"/><path d="m11.375 6.16v3.68" style="paint-order:stroke fill markers"/><path d="m10 8-3.4 1e-7" style="paint-order:stroke fill markers"/><path d="m10 6.16v3.68" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><rect x="2.92" y="7.08" width="3.68" height="1.84" style="paint-order:stroke fill markers"/><path d="m2 8h0.92" style="paint-order:stroke fill markers"/><path d="m11.375 8 2.625-1e-7" style="paint-order:stroke fill markers"/><path d="m11.375 6.16v3.68" style="paint-order:stroke fill markers"/><path d="m10 8-3.4 1e-7" style="paint-order:stroke fill markers"/><path d="m10 6.16v3.68" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><rect x="6.16" y="9.08" width="3.68" height="1.84" style="paint-order:stroke fill markers"/><path d="m4 10 2.16 4e-7" style="paint-order:stroke fill markers"/><path d="m9.84 10 2.16 4e-7" style="paint-order:stroke fill markers"/><path d="m2 8h2" style="paint-order:stroke fill markers"/><path d="m12 8h2" style="paint-order:stroke fill markers"/><path d="m10.76 6h1.24" style="paint-order:stroke fill markers"/><path d="m4 6h1.24" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-8.92-6a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92-1e-7 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-7.08-6a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92 0 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-5.24-6a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92 0 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/><path d="m4 6v4" style="paint-order:stroke fill markers"/><path d="m12 6v4" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><rect x="6.16" y="9.08" width="3.68" height="1.84" style="paint-order:stroke fill markers"/><path d="m4 10 2.16 4e-7" style="paint-order:stroke fill markers"/><path d="m9.84 10 2.16 4e-7" style="paint-order:stroke fill markers"/><path d="m2 8h2" style="paint-order:stroke fill markers"/><path d="m12 8h2" style="paint-order:stroke fill markers"/><path d="m10.76 6h1.24" style="paint-order:stroke fill markers"/><path d="m4 6h1.24" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-8.92-6a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92-1e-7 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-7.08-6a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92 0 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-5.24-6a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92 0 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/><path d="m4 6v4" style="paint-order:stroke fill markers"/><path d="m12 6v4" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><rect x="2.92" y="7.08" width="3.68" height="1.84" style="paint-order:stroke fill markers"/><path d="m2 8h0.92" style="paint-order:stroke fill markers"/><path d="m13.04 8h0.92" style="paint-order:stroke fill markers"/><path d="m6.6 8h0.92" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-11.2-8a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92 0 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-9.36-8a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92 0 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-7.52-8a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92 0 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><rect x="2.92" y="7.08" width="3.68" height="1.84" style="paint-order:stroke fill markers"/><path d="m2 8h0.92" style="paint-order:stroke fill markers"/><path d="m13.04 8h0.92" style="paint-order:stroke fill markers"/><path d="m6.6 8h0.92" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-11.2-8a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92 0 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-9.36-8a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92 0 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/><path transform="scale(-1)" d="m-7.52-8a0.92 0.92 0 0 1-0.46 0.79674 0.92 0.92 0 0 1-0.92 0 0.92 0.92 0 0 1-0.46-0.79674" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" style="paint-order:normal"><path d="m2 8c6-7 6 7 12 0" style="paint-order:normal"/><path d="m14 8" style="paint-order:normal"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75" style="paint-order:normal"><path d="m2 8c6-7 6 7 12 0" style="paint-order:normal"/><path d="m14 8" style="paint-order:normal"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" style="paint-order:normal"><path d="m2 8c6-12 6 12 12 0" style="paint-order:normal"/><path d="m14 8v1e-7" style="paint-order:normal"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75" style="paint-order:normal"><path d="m2 8c6-12 6 12 12 0" style="paint-order:normal"/><path d="m14 8v1e-7" style="paint-order:normal"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" style="paint-order:normal"><path d="m2 8c6-18 6 18 12 0" style="paint-order:normal"/><path d="m14 8v1e-7" style="paint-order:normal"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75" style="paint-order:normal"><path d="m2 8c6-18 6 18 12 0" style="paint-order:normal"/><path d="m14 8v1e-7" style="paint-order:normal"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" style="paint-order:normal"><path d="m2 12 1 1e-6v-8h6v8" style="paint-order:normal"/><path d="m14 12h-5" style="paint-order:normal"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75" style="paint-order:normal"><path d="m2 12 1 1e-6v-8h6v8" style="paint-order:normal"/><path d="m14 12h-5" style="paint-order:normal"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m2 12 1 1e-6v-8h3v8h2" style="paint-order:stroke fill markers"/><path d="m8 12 1 1e-6v-8h3v8h2" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m2 12 1 1e-6v-8h3v8h2" style="paint-order:stroke fill markers"/><path d="m8 12 1 1e-6v-8h3v8h2" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m2 12 1 1e-6v-8h2v8h1" style="paint-order:stroke fill markers"/><path d="m6 12 1 1e-6v-8h2v8h1" style="paint-order:stroke fill markers"/><path d="m10 12 1 1e-6v-8h2v8h1" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m2 12 1 1e-6v-8h2v8h1" style="paint-order:stroke fill markers"/><path d="m6 12 1 1e-6v-8h2v8h1" style="paint-order:stroke fill markers"/><path d="m10 12 1 1e-6v-8h2v8h1" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m7 12 4-1e-6v-8h2v8h1" style="paint-order:stroke fill markers"/><path d="m2 4h1v8h2v-8h2v8" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m7 12 4-1e-6v-8h2v8h1" style="paint-order:stroke fill markers"/><path d="m2 4h1v8h2v-8h2v8" style="paint-order:stroke fill markers"/></g></svg>'
+      '<?xml version="1.0" encoding="UTF-8"?><svg width="14mm" height="14mm" version="1.1" viewBox="0 0 14 14" xmlns="http://www.w3.org/2000/svg"><g transform="translate(-1 -1)" fill="none" stroke="#ffe7a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="m2 8c2-12 2 15 4 0" style="paint-order:stroke fill markers"/><path d="m6 8c2-15 2 9 4 0" style="paint-order:stroke fill markers"/><path d="m10 8c2-9 1 13 4 0" style="paint-order:stroke fill markers"/></g><g transform="translate(-1 -1)" fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75"><path d="m2 8c2-12 2 15 4 0" style="paint-order:stroke fill markers"/><path d="m6 8c2-15 2 9 4 0" style="paint-order:stroke fill markers"/><path d="m10 8c2-9 1 13 4 0" style="paint-order:stroke fill markers"/></g></svg>'
+    )
+    List.SVGNames = (
+      'resistor'
+      'capacitor'
+      'inductance'
+      'diode'
+      'res-cap-parallel'
+      'res-cap-serial'
+      'res-ind-parallel'
+      'res-ind-serial'
+      'sin-low'
+      'sin-mid'
+      'sin-high'
+      'pwm-low-frequency'
+      'pwm-mid-frequency'
+      'pwm-high-frequency'
+      'signal-uart'
+      'signal-noise'
+    )
+    Left = 104
+    Top = 544
+  end
+  object pmPopup: TPopupMenu
+    Left = 32
+    Top = 315
+    object MenuItem1: TMenuItem
+      Action = acOnTop
+      AutoCheck = True
+    end
+    object MenuItem2: TMenuItem
+      Action = acAllowDrag
+      AutoCheck = True
+    end
+    object MenuItem3: TMenuItem
+      Action = acBorderless
+      AutoCheck = True
+    end
+    object Separator1: TMenuItem
+      Caption = '-'
+    end
+    object MenuItem6: TMenuItem
+      Action = acKeyMap
+      AutoCheck = True
+    end
+    object MenuItem7: TMenuItem
+      Action = acHelp
+    end
+    object Separator2: TMenuItem
+      Caption = '-'
+    end
+    object MenuItem5: TMenuItem
+      Action = acLogOpen
+    end
+    object Separator3: TMenuItem
+      Caption = '-'
+    end
+    object MenuItem4: TMenuItem
+      Action = acStop
+    end
+    object MenuItem8: TMenuItem
+      Action = acQuit
+    end
+  end
+end
