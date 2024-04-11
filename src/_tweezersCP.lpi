@@ -95,8 +95,8 @@
     <VersionInfo>
       <UseVersionInfo Value="True"/>
       <AutoIncrementBuild Value="True"/>
-      <RevisionNr Value="1"/>
-      <BuildNr Value="29"/>
+      <MajorVersionNr Value="1"/>
+      <BuildNr Value="30"/>
       <StringTable CompanyName="Riva Lab :: riva-lab.gitlab.io" FileDescription="Control Panel for measuring tweezers model BM8232. General idea and hardware developed by a_biv @ list.ru" InternalName="tweezersControlPanel" LegalCopyright="Riva, 2024" ProductName="BM8232 Tweezers Control Panel"/>
     </VersionInfo>
     <BuildModes>

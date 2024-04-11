@@ -1418,7 +1418,7 @@ procedure TfmMain.UpdateAbout;
     AssignAppIconTo(imgIcon.Picture);
 
     mmAbout.Lines.Text := appAbout.UpdateAboutAppInfo;
-    Caption            := appAbout.AppProductStr + ' [under construction]';
+    Caption            := appAbout.AppProductStr;
     Application.Title  := Caption;
     lbSysInfo.OnClick  := @OnValueClick;
 
